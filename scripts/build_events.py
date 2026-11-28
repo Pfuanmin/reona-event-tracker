@@ -19,7 +19,6 @@ OUTPUT_FILE = Path("site/suggested_events.json")
 
 # =====================================
 # 活動分類規則
-# 保留目前已確認正確的分類
 # =====================================
 
 TITLE_RULES = [
@@ -91,16 +90,6 @@ CONTENT_RULES = [
 
 # =====================================
 # 日期格式
-#
-# 支援：
-# 2026年10月3日
-# 2026/10/3
-# 2026.10.03
-# 10月3日
-# 10/3
-#
-# 無年份日期不接受「.」作為分隔符，
-# 避免把項目編號 1.7/22 誤認為 1月7日。
 # =====================================
 
 DATE_PATTERN = re.compile(
@@ -215,9 +204,7 @@ def clean_html(value):
 
     text = text.replace("\r\n", "\n").replace("\r", "\n")
 
-    # 移除獨立的項目編號前綴：
-    # 1.7/22 -> 7/22
-    # 2.8/26 -> 8/26
+    # 移除獨立的項目編號前綴
     text = re.sub(
         r"(?m)^(\s*)\d+\.(?=\d{1,2}/\d{1,2})",
         r"\1",
@@ -321,9 +308,6 @@ def identify_date_role(context):
 
 # =====================================
 # 判斷是否為標題或段落標籤
-#
-# 遇到新標題時，會重新設定用途，
-# 不再只繼承前面三行。
 # =====================================
 
 def is_heading(line):
@@ -332,21 +316,18 @@ def is_heading(line):
     if not line:
         return False
 
-    # 含日期的行不當成標題
     if DATE_PATTERN.search(line):
         return False
 
     if len(line) > 100:
         return False
 
-    # 日文常見標題格式
     if (
         line.startswith(("【", "＜", "<", "「", "『"))
         or line.endswith(("】", "＞", ">", "」", "』"))
     ):
         return True
 
-    # 簡短的段落標籤
     if len(line) <= 70:
         role = identify_date_role(line)
 
@@ -375,14 +356,8 @@ def build_explicit_year_map(text):
         if not year_text:
             continue
 
-        month = int(
-            match.group("month")
-        )
-
-        day = int(
-            match.group("day")
-        )
-
+        month = int(match.group("month"))
+        day = int(match.group("day"))
         year = int(year_text)
 
         try:
@@ -392,10 +367,7 @@ def build_explicit_year_map(text):
 
         key = (month, day)
 
-        year_map.setdefault(
-            key,
-            set(),
-        ).add(year)
+        year_map.setdefault(key, set()).add(year)
 
     return year_map
 
@@ -423,13 +395,6 @@ def identify_date_status(date_value):
 
 # =====================================
 # 建立日期上下文
-#
-# active_heading / active_role：
-# 持續繼承最近一個標題的用途。
-#
-# previous_role：
-# 只用最近一行的明確用途補充，
-# 避免整篇公告關鍵字污染所有日期。
 # =====================================
 
 def get_date_context(
@@ -445,7 +410,6 @@ def get_date_context(
     if active_heading:
         context_parts.append(active_heading)
 
-    # 只補充緊鄰前一行的明確用途
     if date_index > 0:
         previous = blocks[date_index - 1]
 
@@ -464,6 +428,7 @@ def get_date_context(
 
     current_role = identify_date_role(current)
 
+    # 日期所在行有明確用途時，優先使用該用途
     if current_role != "用途待確認":
         role = current_role
     elif active_role != "用途待確認":
@@ -500,14 +465,21 @@ def extract_dates(
     active_heading = ""
     active_role = "用途待確認"
 
+    # 公告標題若明確指出是延期／振替活動，
+    # 可協助判斷公告正文中沒有用途文字的日期。
+    is_reschedule_announcement = bool(
+        re.search(
+            r"振替日程|振替イベント|振替公演",
+            normalize_text(article_title),
+        )
+    )
+
     for block_index, block in enumerate(blocks):
 
-        # 遇到新標題，重新設定段落用途
         if is_heading(block):
             active_heading = block
             active_role = identify_date_role(block)
 
-        # 標題本身沒有日期時，繼續尋找下一行
         for match in DATE_PATTERN.finditer(block):
 
             year_text = match.group("year")
@@ -535,7 +507,6 @@ def extract_dates(
                     year = next(iter(possible_years))
                     year_inferred = True
                     year_corrected = True
-
                 else:
                     year = reference_year
                     year_inferred = True
@@ -561,15 +532,22 @@ def extract_dates(
                 active_role,
             )
 
+            # 振替公告的日期用途修正：
+            # 明確的通知期限仍保留原用途；
+            # 其他日期歸類為活動日期。
+            if is_reschedule_announcement:
+                if role != "通知或聯絡期限":
+                    role = "活動日期"
+
             status = identify_date_status(
                 date_value
             )
 
-            # 同一天不同用途必須保留
+            # 同一公告中，相同日期及相同用途只保留一筆。
+            # 同一天不同用途仍分別保留。
             key = (
                 date_value,
                 role,
-                block,
             )
 
             if key in seen:
@@ -723,8 +701,6 @@ def analyze_announcement(item, events):
 
     reference_year = get_reference_year(item)
 
-    # 日期從正文辨識，不把公告標題的關鍵字
-    # 無限制套用到正文所有日期。
     dates = extract_dates(
         content,
         reference_year,
@@ -972,9 +948,11 @@ def main():
             "本檔案僅供活動候選資料分析及人工確認。"
             "日期用途會依日期所在行、段落標題及相鄰上下文判斷。"
             "段落標題用途會持續沿用，直到遇到下一個標題。"
+            "延期或振替公告會優先將非通知期限日期判定為活動日期。"
+            "同一公告中相同日期及相同用途只保留一筆；"
+            "同一天不同用途會分別保留。"
             "無年份日期若同公告存在唯一相同月日的明確年份，"
             "會優先使用該年份。"
-            "同一天不同用途會分別保留。"
             "日期狀態區分已過期、今天及未來。"
             "本程式不會修改 events.json。"
         ),
