@@ -158,7 +158,7 @@ DATE_ROLE_RULES = [
         "振替公演", "リリースイベント",
         "開催日", "開催日時",
         "開催予定", "公演日",
-        "公演日時", "出演日",
+        "公演日時", "公演", "出演日",
         "イベント開催", "イベント実施",
         "開催",
     ]),
@@ -189,7 +189,6 @@ def clean_html(value):
         text,
         flags=re.IGNORECASE,
     )
-
     text = re.sub(
         r"<\s*(?:p|div|li|tr|h[1-6]|section|article)"
         r"\b[^>]*>",
@@ -210,7 +209,6 @@ def clean_html(value):
         r"\1",
         text,
     )
-
     text = re.sub(r"[ \t]+", " ", text)
     text = re.sub(r"\n[ \t]+", "\n", text)
     text = re.sub(r"\n{3,}", "\n\n", text)
@@ -330,7 +328,6 @@ def is_heading(line):
 
     if len(line) <= 70:
         role = identify_date_role(line)
-
         if role != "用途待確認":
             return True
 
@@ -414,7 +411,6 @@ def get_date_context(
         previous = blocks[date_index - 1]
 
         previous_role = identify_date_role(previous)
-
         if (
             previous_role != "用途待確認"
             and previous not in context_parts
@@ -497,7 +493,6 @@ def extract_dates(
                 day = int(match.group("day_only"))
 
                 key = (month, day)
-
                 possible_years = explicit_year_map.get(
                     key,
                     set(),
