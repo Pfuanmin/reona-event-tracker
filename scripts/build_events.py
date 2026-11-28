@@ -18,7 +18,8 @@ OUTPUT_FILE = Path("site/suggested_events.json")
 
 
 # =====================================
-# 活動分類規則（沿用目前版本）
+# 活動分類規則
+# 保留目前已確認正確的分類
 # =====================================
 
 TITLE_RULES = [
@@ -90,22 +91,34 @@ CONTENT_RULES = [
 
 # =====================================
 # 日期格式
+#
+# 支援：
+# 2026年10月3日
+# 2026/10/3
+# 2026.10.03
+# 10月3日
+# 10/3
+#
+# 無年份日期不接受「.」作為分隔符，
+# 避免把項目編號 1.7/22 誤認為 1月7日。
 # =====================================
 
 DATE_PATTERN = re.compile(
     r"(?<!\d)"
-    r"(?:(?P<year>20\d{2})\s*[./年-]\s*)?"
-    r"(?P<month>\d{1,2})"
-    r"\s*[./月-]\s*"
-    r"(?P<day>\d{1,2})"
-    r"\s*日?"
+    r"(?:"
+    r"(?P<year>20\d{2})\s*(?:年|[./-])\s*"
+    r"(?P<month>\d{1,2})\s*(?:月|[./-])\s*"
+    r"(?P<day>\d{1,2})\s*日?"
+    r"|"
+    r"(?P<month_only>\d{1,2})\s*(?:月|/|-)\s*"
+    r"(?P<day_only>\d{1,2})\s*日?"
+    r")"
     r"(?!\d)"
 )
 
 
 # =====================================
 # 日期用途規則
-# 注意：通知期限優先於一般活動日期
 # =====================================
 
 DATE_ROLE_RULES = [
@@ -158,7 +171,7 @@ DATE_ROLE_RULES = [
         "開催予定", "公演日",
         "公演日時", "出演日",
         "イベント開催", "イベント実施",
-        "開催", "OPEN", "START",
+        "開催",
     ]),
 ]
 
@@ -180,7 +193,6 @@ def clean_html(value):
 
     text = str(value)
 
-    # 區塊標籤轉換成換行
     text = re.sub(
         r"<\s*(?:br|/p|/div|/li|/tr|/h[1-6]|/section|/article)"
         r"\b[^>]*>",
@@ -202,6 +214,16 @@ def clean_html(value):
     text = normalize_text(text)
 
     text = text.replace("\r\n", "\n").replace("\r", "\n")
+
+    # 移除獨立的項目編號前綴：
+    # 1.7/22 -> 7/22
+    # 2.8/26 -> 8/26
+    text = re.sub(
+        r"(?m)^(\s*)\d+\.(?=\d{1,2}/\d{1,2})",
+        r"\1",
+        text,
+    )
+
     text = re.sub(r"[ \t]+", " ", text)
     text = re.sub(r"\n[ \t]+", "\n", text)
     text = re.sub(r"\n{3,}", "\n\n", text)
@@ -224,6 +246,26 @@ def normalize_url(value):
         value = match.group(2)
 
     return value.strip()
+
+
+# =====================================
+# JSON 讀取
+# =====================================
+
+def read_json(path, default):
+    if not path.exists():
+        print(f"找不到檔案：{path}")
+        return default
+
+    try:
+        return json.loads(
+            path.read_text(encoding="utf-8")
+        )
+
+    except Exception as error:
+        raise RuntimeError(
+            f"JSON 讀取失敗：{path}：{error}"
+        )
 
 
 # =====================================
@@ -251,8 +293,7 @@ def get_reference_year(item):
 
 
 # =====================================
-# 建立日期所在行
-# 保留原始段落與換行
+# 日期所在行
 # =====================================
 
 def split_blocks(text):
@@ -261,35 +302,6 @@ def split_blocks(text):
         for line in text.splitlines()
         if line.strip()
     ]
-
-
-# =====================================
-# 判斷是否為標題或段落標籤
-# =====================================
-
-def is_heading(line):
-    line = normalize_text(line).strip()
-
-    if not line:
-        return False
-
-    if DATE_PATTERN.search(line):
-        return False
-
-    if len(line) <= 55:
-        if (
-            line.startswith(("【", "＜", "<", "「", "『"))
-            or line.endswith(("】", "＞", ">", "」", "』"))
-        ):
-            return True
-
-        if re.search(
-            r"期間|日程|時間|対象|概要|詳細|販売|特典|開催",
-            line,
-        ):
-            return True
-
-    return False
 
 
 # =====================================
@@ -308,55 +320,50 @@ def identify_date_role(context):
 
 
 # =====================================
-# 建立有限範圍的日期上下文
+# 判斷是否為標題或段落標籤
 #
-# 1. 日期所在行一定納入
-# 2. 最近的標題可以繼承
-# 3. 只允許有限的前置行
-# 4. 不把整篇公告標題直接套用到每個日期
+# 遇到新標題時，會重新設定用途，
+# 不再只繼承前面三行。
 # =====================================
 
-def get_date_context(blocks, date_index, article_title=""):
-    current = blocks[date_index]
+def is_heading(line):
+    line = normalize_text(line).strip()
 
-    context_parts = [current]
+    if not line:
+        return False
 
-    # 只往前尋找最近的標題，最多三行
-    for index in range(date_index - 1, max(-1, date_index - 4), -1):
-        previous = blocks[index]
+    # 含日期的行不當成標題
+    if DATE_PATTERN.search(line):
+        return False
 
-        if is_heading(previous):
-            context_parts.insert(0, previous)
-            break
+    if len(line) > 100:
+        return False
 
-        # 前一行若直接描述日期用途，也允許繼承
-        previous_role = identify_date_role(previous)
-
-        if previous_role != "用途待確認":
-            context_parts.insert(0, previous)
-            break
-
-    context = "\n".join(context_parts)
-
-    # 特殊情況：
-    # 「対象期間」搭配 Pre-add / Pre-save 活動標題
-    # 只在局部上下文已出現対象期間時才使用標題輔助
+    # 日文常見標題格式
     if (
-        "対象期間" in context
-        and re.search(r"Pre-add|Pre-save|キャンペーン", article_title, re.I)
+        line.startswith(("【", "＜", "<", "「", "『"))
+        or line.endswith(("】", "＞", ">", "」", "』"))
     ):
-        context += "\n" + article_title
+        return True
 
-    return context
+    # 簡短的段落標籤
+    if len(line) <= 70:
+        role = identify_date_role(line)
+
+        if role != "用途待確認":
+            return True
+
+        if re.search(
+            r"概要|詳細|対象|日程|時間|内容|注意事項",
+            line,
+        ):
+            return True
+
+    return False
 
 
 # =====================================
 # 同公告明確年份對照表
-#
-# 同一公告中若有完整年份日期，
-# 相同月日的無年份日期優先使用明確年份。
-#
-# 若同月日出現多個不同年份，不強行套用。
 # =====================================
 
 def build_explicit_year_map(text):
@@ -368,8 +375,14 @@ def build_explicit_year_map(text):
         if not year_text:
             continue
 
-        month = int(match.group("month"))
-        day = int(match.group("day"))
+        month = int(
+            match.group("month")
+        )
+
+        day = int(
+            match.group("day")
+        )
+
         year = int(year_text)
 
         try:
@@ -378,7 +391,11 @@ def build_explicit_year_map(text):
             continue
 
         key = (month, day)
-        year_map.setdefault(key, set()).add(year)
+
+        year_map.setdefault(
+            key,
+            set(),
+        ).add(year)
 
     return year_map
 
@@ -405,6 +422,59 @@ def identify_date_status(date_value):
 
 
 # =====================================
+# 建立日期上下文
+#
+# active_heading / active_role：
+# 持續繼承最近一個標題的用途。
+#
+# previous_role：
+# 只用最近一行的明確用途補充，
+# 避免整篇公告關鍵字污染所有日期。
+# =====================================
+
+def get_date_context(
+    blocks,
+    date_index,
+    active_heading,
+    active_role,
+):
+    current = blocks[date_index]
+
+    context_parts = []
+
+    if active_heading:
+        context_parts.append(active_heading)
+
+    # 只補充緊鄰前一行的明確用途
+    if date_index > 0:
+        previous = blocks[date_index - 1]
+
+        previous_role = identify_date_role(previous)
+
+        if (
+            previous_role != "用途待確認"
+            and previous not in context_parts
+        ):
+            context_parts.append(previous)
+
+    if current not in context_parts:
+        context_parts.append(current)
+
+    context = "\n".join(context_parts)
+
+    current_role = identify_date_role(current)
+
+    if current_role != "用途待確認":
+        role = current_role
+    elif active_role != "用途待確認":
+        role = active_role
+    else:
+        role = identify_date_role(context)
+
+    return context, role
+
+
+# =====================================
 # 日期辨識
 # =====================================
 
@@ -421,25 +491,45 @@ def extract_dates(
     normalized = clean_html(text)
     blocks = split_blocks(normalized)
 
-    explicit_year_map = build_explicit_year_map(normalized)
+    explicit_year_map = build_explicit_year_map(
+        normalized
+    )
 
     seen = set()
 
-    for block_index, block in enumerate(blocks):
-        for match in DATE_PATTERN.finditer(block):
-            year_text = match.group("year")
-            month = int(match.group("month"))
-            day = int(match.group("day"))
+    active_heading = ""
+    active_role = "用途待確認"
 
-            year_inferred = False
-            year_corrected = False
+    for block_index, block in enumerate(blocks):
+
+        # 遇到新標題，重新設定段落用途
+        if is_heading(block):
+            active_heading = block
+            active_role = identify_date_role(block)
+
+        # 標題本身沒有日期時，繼續尋找下一行
+        for match in DATE_PATTERN.finditer(block):
+
+            year_text = match.group("year")
 
             if year_text:
                 year = int(year_text)
+                year_inferred = False
+                year_corrected = False
+
+                month = int(match.group("month"))
+                day = int(match.group("day"))
 
             else:
+                month = int(match.group("month_only"))
+                day = int(match.group("day_only"))
+
                 key = (month, day)
-                possible_years = explicit_year_map.get(key, set())
+
+                possible_years = explicit_year_map.get(
+                    key,
+                    set(),
+                )
 
                 if len(possible_years) == 1:
                     year = next(iter(possible_years))
@@ -449,6 +539,7 @@ def extract_dates(
                 else:
                     year = reference_year
                     year_inferred = True
+                    year_corrected = False
 
             if year is None:
                 continue
@@ -463,19 +554,22 @@ def extract_dates(
             except ValueError:
                 continue
 
-            context = get_date_context(
+            context, role = get_date_context(
                 blocks,
                 block_index,
-                article_title,
+                active_heading,
+                active_role,
             )
 
-            role = identify_date_role(context)
+            status = identify_date_status(
+                date_value
+            )
 
-            status = identify_date_status(date_value)
-
+            # 同一天不同用途必須保留
             key = (
                 date_value,
                 role,
+                block,
             )
 
             if key in seen:
@@ -492,12 +586,14 @@ def extract_dates(
                 "dateStatus": status,
                 "context": context,
                 "sourceLine": block,
+                "sectionHeading": active_heading,
             })
 
     results.sort(
         key=lambda item: (
             item["date"],
             item["role"],
+            item["sourceLine"],
         )
     )
 
@@ -524,8 +620,7 @@ def match_rules(text, rules):
 
 
 # =====================================
-# 分類建議
-# 保持原有分類優先順序
+# 活動分類
 # =====================================
 
 def suggest_category(title, content):
@@ -628,14 +723,10 @@ def analyze_announcement(item, events):
 
     reference_year = get_reference_year(item)
 
-    full_text = (
-        str(title)
-        + "\n"
-        + content
-    )
-
+    # 日期從正文辨識，不把公告標題的關鍵字
+    # 無限制套用到正文所有日期。
     dates = extract_dates(
-        full_text,
+        content,
         reference_year,
         str(title),
     )
@@ -669,21 +760,35 @@ def analyze_announcement(item, events):
 
 
 # =====================================
-# 統計工具
+# 統計
 # =====================================
 
-def count_values(candidates, field, nested=False):
+def count_category_statistics(candidates):
     statistics = {}
 
     for item in candidates:
-        values = (
-            item["dateCandidates"]
-            if nested
-            else [item]
+        key = item.get(
+            "categorySuggestion",
+            "未分類",
         )
 
-        for value in values:
-            key = value.get(field, "未分類")
+        statistics[key] = statistics.get(key, 0) + 1
+
+    return statistics
+
+
+def count_date_statistics(candidates, field):
+    statistics = {}
+
+    for item in candidates:
+        for date_item in item.get(
+            "dateCandidates",
+            [],
+        ):
+            key = date_item.get(
+                field,
+                "未分類",
+            )
 
             statistics[key] = statistics.get(key, 0) + 1
 
@@ -797,21 +902,18 @@ def main():
     # 統計
     # =================================
 
-    category_statistics = count_values(
-        candidates,
-        "categorySuggestion",
+    category_statistics = count_category_statistics(
+        candidates
     )
 
-    date_role_statistics = count_values(
+    date_role_statistics = count_date_statistics(
         candidates,
         "role",
-        nested=True,
     )
 
-    date_status_statistics = count_values(
+    date_status_statistics = count_date_statistics(
         candidates,
         "dateStatus",
-        nested=True,
     )
 
     inferred_count = sum(
@@ -836,7 +938,7 @@ def main():
     )
 
     # =================================
-    # 輸出資料
+    # 輸出
     # =================================
 
     output = {
@@ -868,13 +970,12 @@ def main():
 
         "note": (
             "本檔案僅供活動候選資料分析及人工確認。"
-            "完整日期使用公告明確標示的年份。"
-            "同一公告相同月日若存在唯一明確年份，"
-            "無年份日期會優先使用該年份。"
-            "日期用途依日期所在行及有限範圍的前置標題判斷。"
-            "不會將整篇公告標題用途套用到所有日期。"
+            "日期用途會依日期所在行、段落標題及相鄰上下文判斷。"
+            "段落標題用途會持續沿用，直到遇到下一個標題。"
+            "無年份日期若同公告存在唯一相同月日的明確年份，"
+            "會優先使用該年份。"
+            "同一天不同用途會分別保留。"
             "日期狀態區分已過期、今天及未來。"
-            "相同日期及用途的紀錄只保留一筆。"
             "本程式不會修改 events.json。"
         ),
     }
@@ -911,26 +1012,6 @@ def main():
 
     print(f"已產生：{OUTPUT_FILE}")
     print("原有 events.json 未作任何修改。")
-
-
-# =====================================
-# JSON 讀取
-# =====================================
-
-def read_json(path, default):
-    if not path.exists():
-        print(f"找不到檔案：{path}")
-        return default
-
-    try:
-        return json.loads(
-            path.read_text(encoding="utf-8")
-        )
-
-    except Exception as error:
-        raise RuntimeError(
-            f"JSON 讀取失敗：{path}：{error}"
-        )
 
 
 if __name__ == "__main__":
