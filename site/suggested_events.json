@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T16:08:30.222226+00:00",
+  "generatedAt": "2026-11-28T16:23:10.696647+00:00",
   "sourceFile": "site/discovered.json",
   "existingEventCount": 5,
   "announcementCount": 10,
@@ -15,19 +15,19 @@
     "報名或預約期間": 7,
     "音樂作品發售日": 12,
     "影片或節目公開日": 1,
-    "活動日期": 5,
+    "活動日期": 12,
     "通知或聯絡期限": 1,
-    "用途待確認": 10,
+    "用途待確認": 2,
     "特典或販售日期": 40
   },
   "dateStatusStatistics": {
-    "已過期": 51,
+    "已過期": 50,
     "未來": 25
   },
   "dateYearStatistics": {
     "explicitYear": 36,
-    "inferredYear": 40,
-    "correctedByExplicitDate": 19
+    "inferredYear": 39,
+    "correctedByExplicitDate": 18
   },
   "candidates": [
     {
@@ -626,9 +626,9 @@
           "yearCorrectedByExplicitDate": true,
           "role": "活動日期",
           "dateStatus": "已過期",
-          "context": "各会場のCDブースにてCD購入特典&購入抽選会が決定しました。\n7/22発売 「Amore」、8/26発売「Lv.1 職業:人間」ご購入特典\n10/3(土)より開催される、「ReoNa Concert Tour 2026 “De:TOUR -静脈-“」の会場にて、",
-          "sourceLine": "10/3(土)より開催される、「ReoNa Concert Tour 2026 “De:TOUR -静脈-“」の会場にて、",
-          "sectionHeading": "各会場のCDブースにてCD購入特典&購入抽選会が決定しました。"
+          "context": "【千葉公演】→ SOLD OUT\n10/3(土) 浦安市文化会館 大ホール",
+          "sourceLine": "10/3(土) 浦安市文化会館 大ホール",
+          "sectionHeading": "【千葉公演】→ SOLD OUT"
         },
         {
           "date": "2026-10-03",
@@ -642,14 +642,14 @@
           "sectionHeading": "【各会場先行販売時間】"
         },
         {
-          "date": "2026-10-03",
-          "originalText": "10/3",
+          "date": "2026-10-04",
+          "originalText": "10/4",
           "yearInferred": true,
           "yearCorrectedByExplicitDate": true,
-          "role": "用途待確認",
+          "role": "活動日期",
           "dateStatus": "已過期",
-          "context": "【千葉公演】→ SOLD OUT\n10/3(土) 浦安市文化会館 大ホール",
-          "sourceLine": "10/3(土) 浦安市文化会館 大ホール",
+          "context": "【千葉公演】→ SOLD OUT\n10/4(日) 浦安市文化会館 大ホール",
+          "sourceLine": "10/4(日) 浦安市文化会館 大ホール",
           "sectionHeading": "【千葉公演】→ SOLD OUT"
         },
         {
@@ -664,15 +664,15 @@
           "sectionHeading": "【各会場先行販売時間】"
         },
         {
-          "date": "2026-10-04",
-          "originalText": "10/4",
+          "date": "2026-10-20",
+          "originalText": "10/20",
           "yearInferred": true,
           "yearCorrectedByExplicitDate": true,
-          "role": "用途待確認",
+          "role": "活動日期",
           "dateStatus": "已過期",
-          "context": "【千葉公演】→ SOLD OUT\n10/4(日) 浦安市文化会館 大ホール",
-          "sourceLine": "10/4(日) 浦安市文化会館 大ホール",
-          "sectionHeading": "【千葉公演】→ SOLD OUT"
+          "context": "【福岡公演】\n10/20(火) 福岡国際会議場",
+          "sourceLine": "10/20(火) 福岡国際会議場",
+          "sectionHeading": "【福岡公演】"
         },
         {
           "date": "2026-10-20",
@@ -686,15 +686,15 @@
           "sectionHeading": "【各会場先行販売時間】"
         },
         {
-          "date": "2026-10-20",
-          "originalText": "10/20",
+          "date": "2026-10-24",
+          "originalText": "10/24",
           "yearInferred": true,
           "yearCorrectedByExplicitDate": true,
-          "role": "用途待確認",
+          "role": "活動日期",
           "dateStatus": "已過期",
-          "context": "【福岡公演】\n10/20(火) 福岡国際会議場",
-          "sourceLine": "10/20(火) 福岡国際会議場",
-          "sectionHeading": "【福岡公演】"
+          "context": "【兵庫公演】\n10/24(土) 神戸国際会館",
+          "sourceLine": "10/24(土) 神戸国際会館",
+          "sectionHeading": "【兵庫公演】"
         },
         {
           "date": "2026-10-24",
@@ -708,15 +708,15 @@
           "sectionHeading": "【各会場先行販売時間】"
         },
         {
-          "date": "2026-10-24",
-          "originalText": "10/24",
+          "date": "2026-10-29",
+          "originalText": "10/29",
           "yearInferred": true,
           "yearCorrectedByExplicitDate": true,
-          "role": "用途待確認",
+          "role": "活動日期",
           "dateStatus": "已過期",
-          "context": "【兵庫公演】\n10/24(土) 神戸国際会館",
-          "sourceLine": "10/24(土) 神戸国際会館",
-          "sectionHeading": "【兵庫公演】"
+          "context": "【東京公演】→ SOLD OUT\n10/29(木) LINE CUBE SHIBUYA",
+          "sourceLine": "10/29(木) LINE CUBE SHIBUYA",
+          "sectionHeading": "【東京公演】→ SOLD OUT"
         },
         {
           "date": "2026-10-29",
@@ -730,15 +730,15 @@
           "sectionHeading": "【各会場先行販売時間】"
         },
         {
-          "date": "2026-10-29",
-          "originalText": "10/29",
+          "date": "2026-11-23",
+          "originalText": "11/23 ",
           "yearInferred": true,
           "yearCorrectedByExplicitDate": true,
-          "role": "用途待確認",
+          "role": "活動日期",
           "dateStatus": "已過期",
-          "context": "【東京公演】→ SOLD OUT\n10/29(木) LINE CUBE SHIBUYA",
-          "sourceLine": "10/29(木) LINE CUBE SHIBUYA",
-          "sectionHeading": "【東京公演】→ SOLD OUT"
+          "context": "【宮城公演】\n11/23 (月・祝) トークネットホール仙台(仙台市民会館)大ホール",
+          "sourceLine": "11/23 (月・祝) トークネットホール仙台(仙台市民会館)大ホール",
+          "sectionHeading": "【宮城公演】"
         },
         {
           "date": "2026-11-23",
@@ -752,15 +752,15 @@
           "sectionHeading": "【各会場先行販売時間】"
         },
         {
-          "date": "2026-11-23",
-          "originalText": "11/23 ",
+          "date": "2026-12-05",
+          "originalText": "12/5",
           "yearInferred": true,
           "yearCorrectedByExplicitDate": true,
-          "role": "用途待確認",
-          "dateStatus": "已過期",
-          "context": "【宮城公演】\n11/23 (月・祝) トークネットホール仙台(仙台市民会館)大ホール",
-          "sourceLine": "11/23 (月・祝) トークネットホール仙台(仙台市民会館)大ホール",
-          "sectionHeading": "【宮城公演】"
+          "role": "活動日期",
+          "dateStatus": "未來",
+          "context": "【愛知公演】\n12/5(土) Nittera日本特殊陶業市民会館 フォレストホール",
+          "sourceLine": "12/5(土) Nittera日本特殊陶業市民会館 フォレストホール",
+          "sectionHeading": "【愛知公演】"
         },
         {
           "date": "2026-12-05",
@@ -774,15 +774,15 @@
           "sectionHeading": "【各会場先行販売時間】"
         },
         {
-          "date": "2026-12-05",
-          "originalText": "12/5",
+          "date": "2026-12-10",
+          "originalText": "12/10",
           "yearInferred": true,
           "yearCorrectedByExplicitDate": true,
-          "role": "用途待確認",
+          "role": "活動日期",
           "dateStatus": "未來",
-          "context": "【愛知公演】\n12/5(土) Nittera日本特殊陶業市民会館 フォレストホール",
-          "sourceLine": "12/5(土) Nittera日本特殊陶業市民会館 フォレストホール",
-          "sectionHeading": "【愛知公演】"
+          "context": "【北海道公演】\n12/10(木) 札幌市教育文化会館 大ホール",
+          "sourceLine": "12/10(木) 札幌市教育文化会館 大ホール",
+          "sectionHeading": "【北海道公演】"
         },
         {
           "date": "2026-12-10",
@@ -794,17 +794,6 @@
           "context": "【各会場先行販売時間】\n2026年12月10日(木) 札幌市教育文化会館 大ホール(北海道)",
           "sourceLine": "2026年12月10日(木) 札幌市教育文化会館 大ホール(北海道)",
           "sectionHeading": "【各会場先行販売時間】"
-        },
-        {
-          "date": "2026-12-10",
-          "originalText": "12/10",
-          "yearInferred": true,
-          "yearCorrectedByExplicitDate": true,
-          "role": "用途待確認",
-          "dateStatus": "未來",
-          "context": "【北海道公演】\n12/10(木) 札幌市教育文化会館 大ホール",
-          "sourceLine": "12/10(木) 札幌市教育文化会館 大ホール",
-          "sectionHeading": "【北海道公演】"
         }
       ],
       "publicationDate": "2026.10.02",
