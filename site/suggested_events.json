@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T15:33:45.623033+00:00",
+  "generatedAt": "2026-11-28T16:08:30.222226+00:00",
   "sourceFile": "site/discovered.json",
   "existingEventCount": 5,
   "announcementCount": 10,
@@ -12,22 +12,22 @@
     "演唱會及 Live": 1
   },
   "dateRoleStatistics": {
-    "報名或預約期間": 8,
-    "音樂作品發售日": 22,
-    "影片或節目公開日": 2,
-    "用途待確認": 12,
+    "報名或預約期間": 7,
+    "音樂作品發售日": 12,
+    "影片或節目公開日": 1,
+    "活動日期": 5,
     "通知或聯絡期限": 1,
-    "活動日期": 3,
-    "特典或販售日期": 48
+    "用途待確認": 10,
+    "特典或販售日期": 40
   },
   "dateStatusStatistics": {
-    "已過期": 63,
-    "未來": 33
+    "已過期": 51,
+    "未來": 25
   },
   "dateYearStatistics": {
-    "explicitYear": 48,
-    "inferredYear": 48,
-    "correctedByExplicitDate": 24
+    "explicitYear": 36,
+    "inferredYear": 40,
+    "correctedByExplicitDate": 19
   },
   "candidates": [
     {
@@ -36,17 +36,6 @@
       "categorySuggestion": "線上直播及配信",
       "categoryBasis": "標題判斷",
       "dateCandidates": [
-        {
-          "date": "2026-11-24",
-          "originalText": "11月24日",
-          "yearInferred": true,
-          "yearCorrectedByExplicitDate": false,
-          "role": "報名或預約期間",
-          "dateStatus": "已過期",
-          "context": "▼「あの頃死んでしまわなくてよかった」Pre-add/Pre-saveキャンペーン\n※11月24日(火) 20:00~12月9日(水) 23:59",
-          "sourceLine": "※11月24日(火) 20:00~12月9日(水) 23:59",
-          "sectionHeading": "▼「あの頃死んでしまわなくてよかった」Pre-add/Pre-saveキャンペーン"
-        },
         {
           "date": "2026-11-24",
           "originalText": "11月24日",
@@ -79,17 +68,6 @@
           "context": "ReoNaが、2026年12月10日(木)0時から先行配信する新曲「あの頃死んでしまわなくてよかった」の配信ジャケットを公開しました。",
           "sourceLine": "ReoNaが、2026年12月10日(木)0時から先行配信する新曲「あの頃死んでしまわなくてよかった」の配信ジャケットを公開しました。",
           "sectionHeading": ""
-        },
-        {
-          "date": "2026-12-11",
-          "originalText": "2026年12月11日",
-          "yearInferred": false,
-          "yearCorrectedByExplicitDate": false,
-          "role": "影片或節目公開日",
-          "dateStatus": "未來",
-          "context": "ReoNa × 傘村トータ「あの頃死んでしまわなくてよかった」-Lyric Video-\n2026年12月11日(金)22:00 YouTubeプレミア公開",
-          "sourceLine": "2026年12月11日(金)22:00 YouTubeプレミア公開",
-          "sectionHeading": "ReoNa × 傘村トータ「あの頃死んでしまわなくてよかった」-Lyric Video-"
         },
         {
           "date": "2026-12-11",
@@ -189,21 +167,10 @@
       "dateCandidates": [
         {
           "date": "2026-09-21",
-          "originalText": "2026年9月21日",
-          "yearInferred": false,
-          "yearCorrectedByExplicitDate": false,
-          "role": "用途待確認",
-          "dateStatus": "已過期",
-          "context": "★2026年9月21日(月・祝)",
-          "sourceLine": "★2026年9月21日(月・祝)",
-          "sectionHeading": ""
-        },
-        {
-          "date": "2026-09-21",
           "originalText": "9月21日",
           "yearInferred": true,
           "yearCorrectedByExplicitDate": true,
-          "role": "音樂作品發售日",
+          "role": "活動日期",
           "dateStatus": "已過期",
           "context": "台風第25号の接近により、開催の延期を発表しておりました9月21日(月・祝日)の「ReoNa 12thシングル『Amore』発売記念リリースイベント」ですが、振替日程が決定いたしました。",
           "sourceLine": "台風第25号の接近により、開催の延期を発表しておりました9月21日(月・祝日)の「ReoNa 12thシングル『Amore』発売記念リリースイベント」ですが、振替日程が決定いたしました。",
@@ -225,7 +192,7 @@
           "originalText": "2026年12月20日",
           "yearInferred": false,
           "yearCorrectedByExplicitDate": false,
-          "role": "用途待確認",
+          "role": "活動日期",
           "dateStatus": "未來",
           "context": "★2026年12月20日(日)",
           "sourceLine": "★2026年12月20日(日)",
@@ -253,17 +220,6 @@
       "categorySuggestion": "音樂作品及發售",
       "categoryBasis": "標題判斷",
       "dateCandidates": [
-        {
-          "date": "2026-11-02",
-          "originalText": "2026年11月2日",
-          "yearInferred": false,
-          "yearCorrectedByExplicitDate": false,
-          "role": "音樂作品發售日",
-          "dateStatus": "已過期",
-          "context": "ReoNa「Wake Me Up」\n2026年11月2日(月)配信リリース",
-          "sourceLine": "2026年11月2日(月)配信リリース",
-          "sectionHeading": "ReoNa「Wake Me Up」"
-        },
         {
           "date": "2026-11-02",
           "originalText": "11月2日",
@@ -331,28 +287,6 @@
           "sectionHeading": ""
         },
         {
-          "date": "2026-12-10",
-          "originalText": "12月10日",
-          "yearInferred": true,
-          "yearCorrectedByExplicitDate": true,
-          "role": "音樂作品發售日",
-          "dateStatus": "未來",
-          "context": "ReoNa ANIME & GAME SONG BEST ALBUM 『ハロー、アンハッピー -赤-』『ハロー、アンハッピー -青-』は、2018年8月にソロデビューして以降担当したアニメのOP、EDテーマをはじめ、ゲームのテーマソング、挿入歌、作品イベントのテーマソングなどを網羅した内容となっている『ハロー、アンハッピー -赤-』『ハロー、アンハッピー -青-』の2タイトルで構成され、コンプリートBOXを含む全5形態でリリースされる。\n今回先行配信が決定した「あの頃死んでしまわなくてよかった」は、『ハロー、アンハッピー -青-』に収録される新曲。2027年2月3日(水)のベストアルバム発売に先駆け、12月10日(木)0:00より各音楽配信サービスにて配信がスタートする。",
-          "sourceLine": "今回先行配信が決定した「あの頃死んでしまわなくてよかった」は、『ハロー、アンハッピー -青-』に収録される新曲。2027年2月3日(水)のベストアルバム発売に先駆け、12月10日(木)0:00より各音楽配信サービスにて配信がスタートする。",
-          "sectionHeading": ""
-        },
-        {
-          "date": "2026-12-10",
-          "originalText": "2026年12月10日",
-          "yearInferred": false,
-          "yearCorrectedByExplicitDate": false,
-          "role": "音樂作品發售日",
-          "dateStatus": "未來",
-          "context": "今回先行配信が決定した「あの頃死んでしまわなくてよかった」は、『ハロー、アンハッピー -青-』に収録される新曲。2027年2月3日(水)のベストアルバム発売に先駆け、12月10日(木)0:00より各音楽配信サービスにて配信がスタートする。\n配信開始:2026年12月10日(木)0:00",
-          "sourceLine": "配信開始:2026年12月10日(木)0:00",
-          "sectionHeading": ""
-        },
-        {
           "date": "2027-02-03",
           "originalText": "2027年2月3日",
           "yearInferred": false,
@@ -361,17 +295,6 @@
           "dateStatus": "未來",
           "context": "“絶望系アニソンシンガー”ReoNaが、2027年2月3日(水)にリリースする自身初のベストアルバム、ReoNa ANIME & GAME SONG BEST ALBUM『ハロー、アンハッピー -青-』に収録される新曲「あの頃死んでしまわなくてよかった」を、2026年12月10日(木)0:00より各音楽配信サービスにて先行配信することが決定した。",
           "sourceLine": "“絶望系アニソンシンガー”ReoNaが、2027年2月3日(水)にリリースする自身初のベストアルバム、ReoNa ANIME & GAME SONG BEST ALBUM『ハロー、アンハッピー -青-』に収録される新曲「あの頃死んでしまわなくてよかった」を、2026年12月10日(木)0:00より各音楽配信サービスにて先行配信することが決定した。",
-          "sectionHeading": ""
-        },
-        {
-          "date": "2027-02-03",
-          "originalText": "2027年2月3日",
-          "yearInferred": false,
-          "yearCorrectedByExplicitDate": false,
-          "role": "音樂作品發售日",
-          "dateStatus": "未來",
-          "context": "ReoNa ANIME & GAME SONG BEST ALBUM 『ハロー、アンハッピー -赤-』『ハロー、アンハッピー -青-』は、2018年8月にソロデビューして以降担当したアニメのOP、EDテーマをはじめ、ゲームのテーマソング、挿入歌、作品イベントのテーマソングなどを網羅した内容となっている『ハロー、アンハッピー -赤-』『ハロー、アンハッピー -青-』の2タイトルで構成され、コンプリートBOXを含む全5形態でリリースされる。\n今回先行配信が決定した「あの頃死んでしまわなくてよかった」は、『ハロー、アンハッピー -青-』に収録される新曲。2027年2月3日(水)のベストアルバム発売に先駆け、12月10日(木)0:00より各音楽配信サービスにて配信がスタートする。",
-          "sourceLine": "今回先行配信が決定した「あの頃死んでしまわなくてよかった」は、『ハロー、アンハッピー -青-』に収録される新曲。2027年2月3日(水)のベストアルバム発売に先駆け、12月10日(木)0:00より各音楽配信サービスにて配信がスタートする。",
           "sectionHeading": ""
         }
       ],
@@ -417,17 +340,6 @@
           "context": "10/3(土)より開催される、「ReoNa Concert Tour 2026 “De:TOUR -静脈-“」の開催を記念して、各会場のCDブースにてReoNa ANIME & GAME SONG BEST ALBUM 『ハロー、アンハッピー』会場予約特典が決定しました。",
           "sourceLine": "10/3(土)より開催される、「ReoNa Concert Tour 2026 “De:TOUR -静脈-“」の開催を記念して、各会場のCDブースにてReoNa ANIME & GAME SONG BEST ALBUM 『ハロー、アンハッピー』会場予約特典が決定しました。",
           "sectionHeading": ""
-        },
-        {
-          "date": "2026-10-03",
-          "originalText": "10/3",
-          "yearInferred": true,
-          "yearCorrectedByExplicitDate": false,
-          "role": "特典或販售日期",
-          "dateStatus": "已過期",
-          "context": "会場限定の特典となりますので、是非チェックしてください!\n※10/3(土)浦安市文化会館 大ホールにご来場いただいたお客様には、終演後に配布のBEST ALBUMのフライヤーに掲載のQRコードからSony Music Shopにて商品をご予約いただくと同特典が商品と一緒に発送されます。",
-          "sourceLine": "※10/3(土)浦安市文化会館 大ホールにご来場いただいたお客様には、終演後に配布のBEST ALBUMのフライヤーに掲載のQRコードからSony Music Shopにて商品をご予約いただくと同特典が商品と一緒に発送されます。",
-          "sectionHeading": "会場限定の特典となりますので、是非チェックしてください!"
         },
         {
           "date": "2026-10-04",
@@ -533,39 +445,6 @@
           "originalText": "2027年2月3日",
           "yearInferred": false,
           "yearCorrectedByExplicitDate": false,
-          "role": "特典或販售日期",
-          "dateStatus": "未來",
-          "context": "※特典はなくなり次第終了となりますので予めご了承ください。\n▼2027年2月3日(水)発売 ReoNa ANIME & GAME SONG BEST ALBUM コンプリートBOX 『ハロー、アンハッピー ‐赤・青‐』オリジナルA3 ポスター会場予約特典絵柄\n▼2027年2月3日(水)発売 ReoNa ANIME & GAME SONG BEST ALBUM 『ハロー、アンハッピー ‐赤‐』 オリジナルA3 ポスター会場予約特典絵柄",
-          "sourceLine": "▼2027年2月3日(水)発売 ReoNa ANIME & GAME SONG BEST ALBUM 『ハロー、アンハッピー ‐赤‐』 オリジナルA3 ポスター会場予約特典絵柄",
-          "sectionHeading": "※特典はなくなり次第終了となりますので予めご了承ください。"
-        },
-        {
-          "date": "2027-02-03",
-          "originalText": "2027年2月3日",
-          "yearInferred": false,
-          "yearCorrectedByExplicitDate": false,
-          "role": "特典或販售日期",
-          "dateStatus": "未來",
-          "context": "※特典はなくなり次第終了となりますので予めご了承ください。\n▼2027年2月3日(水)発売 ReoNa ANIME & GAME SONG BEST ALBUM 『ハロー、アンハッピー ‐赤‐』 オリジナルA3 ポスター会場予約特典絵柄\n▼2027年2月3日(水)発売 ReoNa ANIME & GAME SONG BEST ALBUM 『ハロー、アンハッピー ‐青‐』 オリジナルA3 ポスター会場予約特典絵柄",
-          "sourceLine": "▼2027年2月3日(水)発売 ReoNa ANIME & GAME SONG BEST ALBUM 『ハロー、アンハッピー ‐青‐』 オリジナルA3 ポスター会場予約特典絵柄",
-          "sectionHeading": "※特典はなくなり次第終了となりますので予めご了承ください。"
-        },
-        {
-          "date": "2027-02-03",
-          "originalText": "2027年2月3日",
-          "yearInferred": false,
-          "yearCorrectedByExplicitDate": false,
-          "role": "特典或販售日期",
-          "dateStatus": "未來",
-          "context": "※特典はなくなり次第終了となりますので予めご了承ください。\n▼2027年2月3日(水)発売 ReoNa ANIME & GAME SONG BEST ALBUM コンプリートBOX 『ハロー、アンハッピー ‐赤・青‐』オリジナルA3 ポスター会場予約特典絵柄",
-          "sourceLine": "▼2027年2月3日(水)発売 ReoNa ANIME & GAME SONG BEST ALBUM コンプリートBOX 『ハロー、アンハッピー ‐赤・青‐』オリジナルA3 ポスター会場予約特典絵柄",
-          "sectionHeading": "※特典はなくなり次第終了となりますので予めご了承ください。"
-        },
-        {
-          "date": "2027-02-03",
-          "originalText": "2027年2月3日",
-          "yearInferred": false,
-          "yearCorrectedByExplicitDate": false,
           "role": "音樂作品發售日",
           "dateStatus": "未來",
           "context": "会場限定の特典となりますので、是非チェックしてください!\nご予約期間:~2026年10月4日(日) 12:59まで\n■2027年2月3日(水)発売ReoNa ANIME & GAME SONG BEST ALBUM 『ハロー、アンハッピー』",
@@ -662,17 +541,6 @@
           "yearCorrectedByExplicitDate": false,
           "role": "音樂作品發售日",
           "dateStatus": "未來",
-          "context": "ReoNa ANIME & GAME SONG BEST ALBUM『ハロー、アンハッピー』\n2027年2月3日(水)発売",
-          "sourceLine": "2027年2月3日(水)発売",
-          "sectionHeading": "ReoNa ANIME & GAME SONG BEST ALBUM『ハロー、アンハッピー』"
-        },
-        {
-          "date": "2027-02-03",
-          "originalText": "2027年2月3日",
-          "yearInferred": false,
-          "yearCorrectedByExplicitDate": false,
-          "role": "音樂作品發售日",
-          "dateStatus": "未來",
           "context": "■タイトル:ReoNa ANIME & GAME SONG BEST ALBUM 『ハロー、アンハッピー』\n■発売日:2027年2月3日(水)",
           "sourceLine": "■発売日:2027年2月3日(水)",
           "sectionHeading": "■タイトル:ReoNa ANIME & GAME SONG BEST ALBUM 『ハロー、アンハッピー』"
@@ -720,17 +588,6 @@
         },
         {
           "date": "2026-07-22",
-          "originalText": "7/22",
-          "yearInferred": true,
-          "yearCorrectedByExplicitDate": true,
-          "role": "音樂作品發售日",
-          "dateStatus": "已過期",
-          "context": "※一部、販売開始時より売り切れの場合がございます。販売商品は会場にて、ご確認いただきますようお願い申し上げます。\n※予約商品、7/22発売「Amore」、8/26発売「Lv.1 職業:人間」は対象外となります。",
-          "sourceLine": "※予約商品、7/22発売「Amore」、8/26発売「Lv.1 職業:人間」は対象外となります。",
-          "sectionHeading": "※一部、販売開始時より売り切れの場合がございます。販売商品は会場にて、ご確認いただきますようお願い申し上げます。"
-        },
-        {
-          "date": "2026-07-22",
           "originalText": "2026年7月22日",
           "yearInferred": false,
           "yearCorrectedByExplicitDate": false,
@@ -750,17 +607,6 @@
           "context": "各会場のCDブースにてCD購入特典&購入抽選会が決定しました。\n7/22発売 「Amore」、8/26発売「Lv.1 職業:人間」ご購入特典",
           "sourceLine": "7/22発売 「Amore」、8/26発売「Lv.1 職業:人間」ご購入特典",
           "sectionHeading": "各会場のCDブースにてCD購入特典&購入抽選会が決定しました。"
-        },
-        {
-          "date": "2026-08-26",
-          "originalText": "8/26",
-          "yearInferred": true,
-          "yearCorrectedByExplicitDate": true,
-          "role": "音樂作品發售日",
-          "dateStatus": "已過期",
-          "context": "※一部、販売開始時より売り切れの場合がございます。販売商品は会場にて、ご確認いただきますようお願い申し上げます。\n※予約商品、7/22発売「Amore」、8/26発売「Lv.1 職業:人間」は対象外となります。",
-          "sourceLine": "※予約商品、7/22発売「Amore」、8/26発売「Lv.1 職業:人間」は対象外となります。",
-          "sectionHeading": "※一部、販売開始時より売り切れの場合がございます。販売商品は会場にて、ご確認いただきますようお願い申し上げます。"
         },
         {
           "date": "2026-08-26",
@@ -1009,28 +855,6 @@
           "originalText": "2026年7月22日",
           "yearInferred": false,
           "yearCorrectedByExplicitDate": false,
-          "role": "特典或販售日期",
-          "dateStatus": "已過期",
-          "context": "※特典はなくなり次第終了となりますので予めご了承ください。\n▼2026年7月22日(水)発売 ReoNa 12thシングル 「Amore」 会場購入特典絵柄",
-          "sourceLine": "▼2026年7月22日(水)発売 ReoNa 12thシングル 「Amore」 会場購入特典絵柄",
-          "sectionHeading": "※特典はなくなり次第終了となりますので予めご了承ください。"
-        },
-        {
-          "date": "2026-07-22",
-          "originalText": "7/22",
-          "yearInferred": true,
-          "yearCorrectedByExplicitDate": true,
-          "role": "音樂作品發售日",
-          "dateStatus": "已過期",
-          "context": "※一部、販売開始時より売り切れの場合がございます。販売商品は会場にて、ご確認いただきますようお願い申し上げます。\n※予約商品、7/22発売「Amore」、8/26発売「Lv.1 職業:人間」は対象外となります。",
-          "sourceLine": "※予約商品、7/22発売「Amore」、8/26発売「Lv.1 職業:人間」は対象外となります。",
-          "sectionHeading": "※一部、販売開始時より売り切れの場合がございます。販売商品は会場にて、ご確認いただきますようお願い申し上げます。"
-        },
-        {
-          "date": "2026-07-22",
-          "originalText": "2026年7月22日",
-          "yearInferred": false,
-          "yearCorrectedByExplicitDate": false,
           "role": "音樂作品發售日",
           "dateStatus": "已過期",
           "context": "会場限定の特典となりますので、是非チェックしてください!\n■2026年7月22日(水)発売 ReoNa 「Amore」",
@@ -1053,28 +877,6 @@
           "originalText": "2026年8月26日",
           "yearInferred": false,
           "yearCorrectedByExplicitDate": false,
-          "role": "特典或販售日期",
-          "dateStatus": "已過期",
-          "context": "※特典はなくなり次第終了となりますので予めご了承ください。\n▼2026年7月22日(水)発売 ReoNa 12thシングル 「Amore」 会場購入特典絵柄\n▼2026年8月26日(水)発売 ReoNa 13thシングル 「Lv.1 職業:人間」 会場購入特典絵柄",
-          "sourceLine": "▼2026年8月26日(水)発売 ReoNa 13thシングル 「Lv.1 職業:人間」 会場購入特典絵柄",
-          "sectionHeading": "※特典はなくなり次第終了となりますので予めご了承ください。"
-        },
-        {
-          "date": "2026-08-26",
-          "originalText": "8/26",
-          "yearInferred": true,
-          "yearCorrectedByExplicitDate": true,
-          "role": "音樂作品發售日",
-          "dateStatus": "已過期",
-          "context": "※一部、販売開始時より売り切れの場合がございます。販売商品は会場にて、ご確認いただきますようお願い申し上げます。\n※予約商品、7/22発売「Amore」、8/26発売「Lv.1 職業:人間」は対象外となります。",
-          "sourceLine": "※予約商品、7/22発売「Amore」、8/26発売「Lv.1 職業:人間」は対象外となります。",
-          "sectionHeading": "※一部、販売開始時より売り切れの場合がございます。販売商品は会場にて、ご確認いただきますようお願い申し上げます。"
-        },
-        {
-          "date": "2026-08-26",
-          "originalText": "2026年8月26日",
-          "yearInferred": false,
-          "yearCorrectedByExplicitDate": false,
           "role": "音樂作品發售日",
           "dateStatus": "已過期",
           "context": "会場限定の特典となりますので、是非チェックしてください!\n■2026年8月26日(水)発売 ReoNa 「Lv.1 職業:人間」",
@@ -1091,17 +893,6 @@
           "context": "7/22発売 「Amore」、8/26発売「Lv.1 職業:人間」ご購入特典\n10/3(土)より開催される、「ReoNa Concert Tour 2026 “De:TOUR -静脈-“」の会場にて、",
           "sourceLine": "10/3(土)より開催される、「ReoNa Concert Tour 2026 “De:TOUR -静脈-“」の会場にて、",
           "sectionHeading": ""
-        },
-        {
-          "date": "2026-10-03",
-          "originalText": "10/3",
-          "yearInferred": true,
-          "yearCorrectedByExplicitDate": false,
-          "role": "特典或販售日期",
-          "dateStatus": "已過期",
-          "context": "会場限定の特典となりますので、是非チェックしてください!\n10/3(土) 浦安市文化会館 大ホール(千葉) 13:00~16:30",
-          "sourceLine": "10/3(土) 浦安市文化会館 大ホール(千葉) 13:00~16:30",
-          "sectionHeading": "会場限定の特典となりますので、是非チェックしてください!"
         },
         {
           "date": "2026-10-03",
@@ -1215,17 +1006,6 @@
           "yearCorrectedByExplicitDate": false,
           "role": "特典或販售日期",
           "dateStatus": "已過期",
-          "context": "【各会場先行販売時間】\n2026年10月3日(土) 浦安市文化会館 大ホール(千葉)",
-          "sourceLine": "2026年10月3日(土) 浦安市文化会館 大ホール(千葉)",
-          "sectionHeading": "【各会場先行販売時間】"
-        },
-        {
-          "date": "2026-10-03",
-          "originalText": "2026年10月3日",
-          "yearInferred": false,
-          "yearCorrectedByExplicitDate": false,
-          "role": "特典或販售日期",
-          "dateStatus": "已過期",
           "context": "2026年10月3日(土)より開催される、「ReoNa Concert Tour 2026 “De:TOUR -静脈-”」のグッズ会場販売の詳細情報をお知らせいたします。",
           "sourceLine": "2026年10月3日(土)より開催される、「ReoNa Concert Tour 2026 “De:TOUR -静脈-”」のグッズ会場販売の詳細情報をお知らせいたします。",
           "sectionHeading": ""
@@ -1319,5 +1099,5 @@
       "links": []
     }
   ],
-  "note": "本檔案僅供活動候選資料分析及人工確認。日期用途會依日期所在行、段落標題及相鄰上下文判斷。段落標題用途會持續沿用，直到遇到下一個標題。無年份日期若同公告存在唯一相同月日的明確年份，會優先使用該年份。同一天不同用途會分別保留。日期狀態區分已過期、今天及未來。本程式不會修改 events.json。"
+  "note": "本檔案僅供活動候選資料分析及人工確認。日期用途會依日期所在行、段落標題及相鄰上下文判斷。段落標題用途會持續沿用，直到遇到下一個標題。延期或振替公告會優先將非通知期限日期判定為活動日期。同一公告中相同日期及相同用途只保留一筆；同一天不同用途會分別保留。無年份日期若同公告存在唯一相同月日的明確年份，會優先使用該年份。日期狀態區分已過期、今天及未來。本程式不會修改 events.json。"
 }
