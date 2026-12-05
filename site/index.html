@@ -54,10 +54,7 @@ header {
   margin: 8px 0;
 }
 
-.hero p {
-  color: var(--muted);
-  margin: 8px 0;
-}
+.hero p { color: var(--muted); margin: 8px 0; }
 
 .wrap {
   max-width: 1080px;
@@ -78,16 +75,8 @@ header {
 }
 
 .stat { padding: 15px; }
-
-.stat b {
-  font-size: 24px;
-  display: block;
-}
-
-.stat span {
-  font-size: 12px;
-  color: var(--muted);
-}
+.stat b { font-size: 24px; display: block; }
+.stat span { font-size: 12px; color: var(--muted); }
 
 .toolbar {
   display: flex;
@@ -96,7 +85,8 @@ header {
   margin: 22px 0;
 }
 
-.toolbar input, .toolbar select {
+.toolbar input, .toolbar select,
+.review-toolbar input, .review-toolbar select {
   background: var(--panel);
   border: 1px solid var(--line);
   color: var(--text);
@@ -106,10 +96,7 @@ header {
   min-width: 0;
 }
 
-.toolbar input {
-  flex: 1;
-  min-width: 190px;
-}
+.toolbar input { flex: 1; min-width: 190px; }
 
 .tabs {
   display: flex;
@@ -147,17 +134,8 @@ header {
   gap: 15px;
 }
 
-.date {
-  border-right: 1px solid var(--line);
-  padding-right: 12px;
-}
-
-.date strong {
-  font-size: 25px;
-  display: block;
-  line-height: 1.2;
-}
-
+.date { border-right: 1px solid var(--line); padding-right: 12px; }
+.date strong { font-size: 25px; display: block; line-height: 1.2; }
 .date small { color: var(--muted); }
 
 .tag {
@@ -214,10 +192,7 @@ header {
   border-radius: 14px;
 }
 
-section h2 {
-  font-size: 20px;
-  margin: 28px 0 8px;
-}
+section h2 { font-size: 20px; margin: 28px 0 8px; }
 
 .sources {
   display: grid;
@@ -233,12 +208,7 @@ section h2 {
 }
 
 .source a { font-weight: 600; }
-
-.source p {
-  font-size: 13px;
-  color: var(--muted);
-  margin: 3px 0 0;
-}
+.source p { font-size: 13px; color: var(--muted); margin: 3px 0 0; }
 
 footer {
   border-top: 1px solid var(--line);
@@ -259,26 +229,54 @@ footer {
   margin-top: 16px;
 }
 
-/* 待確認公告 */
+/* 待確認公告整理中心 */
 
 .review-section {
-  margin-top: 34px;
+  margin-top: 38px;
   padding-top: 8px;
 }
 
 .review-intro {
   color: var(--muted);
   font-size: 13px;
-  margin: 4px 0 14px;
+  margin: 4px 0 16px;
 }
+
+.review-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.review-count {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.review-toolbar {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
+  margin: 14px 0;
+}
+
+.review-toolbar input {
+  grid-column: 1 / -1;
+  width: 100%;
+}
+
+.review-toolbar select { width: 100%; }
 
 .review-list {
   display: grid;
-  gap: 14px;
+  gap: 12px;
 }
 
 .candidate {
-  padding: 17px;
+  padding: 16px;
 }
 
 .candidate-header {
@@ -286,7 +284,7 @@ footer {
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 7px;
 }
 
 .review-badge {
@@ -299,50 +297,101 @@ footer {
   font-size: 12px;
 }
 
-.candidate-dates {
+.candidate h3 { margin: 10px 0 5px; }
+
+.candidate-meta {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.date-summary {
   display: grid;
-  gap: 8px;
+  gap: 7px;
   margin-top: 13px;
 }
 
-.candidate-date {
+.date-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
   background: #17131a;
   border: 1px solid var(--line);
   border-radius: 10px;
-  padding: 10px 12px;
+  padding: 9px 11px;
 }
 
-.candidate-date strong {
+.date-main {
   color: #ffb2bf;
+  font-size: 16px;
+  font-weight: 700;
+  min-width: 75px;
 }
 
-.candidate-date small {
-  display: block;
+.date-role {
+  font-size: 12px;
+  color: var(--text);
+  background: #342632;
+  border-radius: 6px;
+  padding: 2px 7px;
+}
+
+.date-status {
+  font-size: 11px;
   color: var(--muted);
-  margin-top: 3px;
+  margin-left: auto;
+}
+
+.no-date {
+  color: var(--muted);
+  font-size: 13px;
+  padding: 10px 0;
 }
 
 .candidate-links {
   display: flex;
   gap: 12px;
   flex-wrap: wrap;
-  margin-top: 12px;
+  margin-top: 13px;
   font-size: 13px;
 }
 
-.candidate-links a {
-  overflow-wrap: anywhere;
-}
+.candidate-links a { overflow-wrap: anywhere; }
 
 .candidate details {
-  margin-top: 12px;
+  margin-top: 13px;
   color: var(--muted);
   font-size: 13px;
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
 }
 
 .candidate summary {
   cursor: pointer;
   color: #ffb2bf;
+  padding: 4px 0;
+}
+
+.detail-dates {
+  display: grid;
+  gap: 8px;
+  margin: 10px 0;
+}
+
+.detail-date {
+  background: #17131a;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 10px;
+}
+
+.detail-date strong { color: #ffb2bf; }
+.detail-date small {
+  display: block;
+  color: var(--muted);
+  margin-top: 4px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
 }
 
 .candidate-preview {
@@ -354,11 +403,13 @@ footer {
   background: #17131a;
   padding: 10px;
   border-radius: 8px;
+  margin-top: 8px;
 }
 
 @media(max-width:600px) {
   .stats { grid-template-columns: repeat(3, 1fr); }
   .stat { padding: 11px; }
+  .stat b { font-size: 21px; }
   .event {
     grid-template-columns: 74px 1fr;
     padding: 13px;
@@ -368,6 +419,9 @@ footer {
   .sources { grid-template-columns: 1fr; }
   .hero { padding-top: 14px; }
   .candidate { padding: 13px; }
+  .review-toolbar { grid-template-columns: 1fr; }
+  .review-toolbar input { grid-column: auto; }
+  .date-status { margin-left: 0; }
 }
 </style>
 </head>
@@ -416,13 +470,57 @@ footer {
   <div class="tabs" id="tabs"></div>
   <div class="list" id="list"></div>
 
-  <!-- 待確認公告區域 -->
+  <!-- 待確認公告整理中心 -->
   <section class="review-section">
-    <h2>待確認公告</h2>
+    <h2>待確認公告整理中心</h2>
     <p class="review-intro">
-      以下為系統從官方公告整理出的候選資料，尚未列入正式活動。
-      日期及分類請以原始官方公告為準。
+      系統自動整理官方公告及 ReoNaStaff X 貼文。
+      以下資料尚未列入正式活動，請以原始公告為準。
     </p>
+
+    <div class="review-summary">
+      <span class="review-count" id="reviewCount">正在統計公告…</span>
+    </div>
+
+    <div class="review-toolbar">
+      <input
+        id="reviewSearch"
+        placeholder="搜尋公告名稱、日期、場地、關鍵字…"
+        aria-label="搜尋待確認公告"
+      >
+
+      <select id="reviewCategory" aria-label="公告分類">
+        <option value="全部">全部分類</option>
+        <option value="演唱會及 Live">演唱會及 Live</option>
+        <option value="粉絲俱樂部活動">粉絲俱樂部活動</option>
+        <option value="公開活動及合作演出">公開活動及合作演出</option>
+        <option value="電視、廣播及網路節目">電視、廣播及網路節目</option>
+        <option value="音樂作品及發售">音樂作品及發售</option>
+        <option value="周邊商品及特典">周邊商品及特典</option>
+        <option value="線上直播及配信">線上直播及配信</option>
+        <option value="未分類">未分類</option>
+      </select>
+
+      <select id="reviewStatus" aria-label="日期狀態">
+        <option value="全部">全部日期狀態</option>
+        <option value="未來">未來</option>
+        <option value="今天">今天</option>
+        <option value="已過期">已過期</option>
+        <option value="無日期">尚未辨識日期</option>
+      </select>
+
+      <select id="reviewRole" aria-label="日期用途">
+        <option value="全部">全部日期用途</option>
+        <option value="活動日期">活動日期</option>
+        <option value="報名或預約期間">報名／預約期限</option>
+        <option value="音樂作品發售日">音樂作品發售</option>
+        <option value="影片或節目公開日">影片／節目公開</option>
+        <option value="特典或販售日期">特典／商品販售</option>
+        <option value="通知或聯絡期限">通知／聯絡期限</option>
+        <option value="用途待確認">用途待確認</option>
+      </select>
+    </div>
+
     <div id="reviewList" class="review-list">
       <div class="empty">正在載入待確認公告…</div>
     </div>
@@ -511,13 +609,10 @@ const categories = [
 let events = [];
 let candidates = [];
 let active = "全部";
-
 let state = {};
 
 try {
-  state = JSON.parse(
-    localStorage.getItem("reonaTrackerState") || "{}"
-  );
+  state = JSON.parse(localStorage.getItem("reonaTrackerState") || "{}");
   if (!state || typeof state !== "object") state = {};
 } catch (e) {
   state = {};
@@ -537,16 +632,13 @@ function escapeHTML(value) {
   })[char]);
 }
 
-// 將 Markdown 格式網址還原成一般網址
 function normalizeUrl(value) {
   if (!value) return "";
 
   let url = String(value).trim();
 
   const markdownMatch = url.match(/^\[([^\]]*)\]\((https?:\/\/[^)]+)\)$/i);
-  if (markdownMatch) {
-    url = markdownMatch[2];
-  }
+  if (markdownMatch) url = markdownMatch[2];
 
   url = url.replace(/^\\+/, "").trim();
 
@@ -577,44 +669,41 @@ function todayLocal() {
   return `${year}-${month}-${day}`;
 }
 
+function dateStatus(date) {
+  if (!date) return "無日期";
+  if (date < todayLocal()) return "已過期";
+  if (date === todayLocal()) return "今天";
+  return "未來";
+}
+
 // =====================================
-// 初始化網站
+// 正式活動初始化
 // =====================================
 
 async function init() {
 
-  // 正式活動資料
   try {
     const response = await fetch("./events.json");
 
-    if (!response.ok) {
-      throw new Error("活動資料載入失敗");
-    }
+    if (!response.ok) throw new Error("活動資料載入失敗");
 
     events = await response.json();
 
-    if (!Array.isArray(events)) {
-      throw new Error("活動資料格式錯誤");
-    }
+    if (!Array.isArray(events)) throw new Error("活動資料格式錯誤");
 
   } catch (error) {
     document.querySelector("#list").innerHTML =
       '<div class="empty">無法載入正式活動資料。請稍後重新整理。</div>';
   }
 
-  // 待確認公告資料
   try {
     const response = await fetch("./suggested_events.json");
 
-    if (!response.ok) {
-      throw new Error("候選資料載入失敗");
-    }
+    if (!response.ok) throw new Error("候選資料載入失敗");
 
     const data = await response.json();
 
-    candidates = Array.isArray(data.candidates)
-      ? data.candidates
-      : [];
+    candidates = Array.isArray(data.candidates) ? data.candidates : [];
 
   } catch (error) {
     candidates = [];
@@ -623,14 +712,12 @@ async function init() {
       '<div class="empty">目前無法載入待確認公告。正式活動清單不受影響。</div>';
   }
 
-  // 建立分類按鈕
   document.querySelector("#tabs").innerHTML =
     categories.map(category =>
       `<button class="tab ${category === active ? "active" : ""}"
         data-cat="${escapeHTML(category)}">${escapeHTML(category)}</button>`
     ).join("");
 
-  // 分類按鈕事件
   document.querySelectorAll(".tab").forEach(button => {
     button.onclick = () => {
       active = button.dataset.cat;
@@ -643,9 +730,13 @@ async function init() {
     };
   });
 
-  // 搜尋與排序
   document.querySelector("#search").oninput = render;
   document.querySelector("#sort").onchange = render;
+
+  document.querySelector("#reviewSearch").oninput = renderCandidates;
+  document.querySelector("#reviewCategory").onchange = renderCandidates;
+  document.querySelector("#reviewStatus").onchange = renderCandidates;
+  document.querySelector("#reviewRole").onchange = renderCandidates;
 
   render();
   renderCandidates();
@@ -661,26 +752,21 @@ function render() {
   const sort = document.querySelector("#sort").value;
 
   let rows = events.filter(event =>
-
     (active === "全部" || event.category === active) &&
-
     [
       event.title,
       event.venue,
       event.category,
       event.note
     ].join(" ").toLowerCase().includes(query)
-
   );
 
-  // 日期排序
   rows.sort((a, b) =>
     sort === "asc"
       ? String(a.date).localeCompare(String(b.date))
       : String(b.date).localeCompare(String(a.date))
   );
 
-  // 統計資料
   const today = todayLocal();
 
   document.querySelector("#count").textContent = events.length;
@@ -691,7 +777,6 @@ function render() {
   document.querySelector("#saved").textContent =
     Object.values(state).filter(Boolean).length;
 
-  // 活動清單
   document.querySelector("#list").innerHTML = rows.length
 
     ? rows.map(event => {
@@ -723,7 +808,6 @@ function render() {
               <p class="meta">${escapeHTML(event.note)}</p>
 
               <div class="actions">
-
                 ${officialLink}
 
                 <button
@@ -732,7 +816,6 @@ function render() {
                 >
                   ${state[event.id] ? "✓ 已追蹤／參加" : "＋ 加入我的追蹤"}
                 </button>
-
               </div>
 
               <div class="meta">
@@ -746,9 +829,7 @@ function render() {
 
     : '<div class="empty">目前沒有符合條件的活動。</div>';
 
-  // 已追蹤按鈕
   document.querySelectorAll("[data-id]").forEach(button => {
-
     button.onclick = () => {
 
       const id = button.dataset.id;
@@ -761,35 +842,165 @@ function render() {
 
       render();
     };
-
   });
-
 }
 
 // =====================================
-// 顯示待確認公告
+// 日期整理：同一天合併
+// =====================================
+
+function groupCandidateDates(dates) {
+
+  const groups = new Map();
+
+  dates.forEach(item => {
+
+    const date = item.date || "";
+    const key = date || `unknown-${item.originalText || ""}`;
+
+    if (!groups.has(key)) {
+      groups.set(key, {
+        date,
+        roles: [],
+        statuses: [],
+        items: []
+      });
+    }
+
+    const group = groups.get(key);
+
+    if (item.role && !group.roles.includes(item.role)) {
+      group.roles.push(item.role);
+    }
+
+    const status = item.dateStatus || dateStatus(date);
+
+    if (status && !group.statuses.includes(status)) {
+      group.statuses.push(status);
+    }
+
+    group.items.push(item);
+  });
+
+  return Array.from(groups.values()).sort((a, b) => {
+    if (!a.date) return 1;
+    if (!b.date) return -1;
+    return a.date.localeCompare(b.date);
+  });
+}
+
+function roleMatches(item, selectedRole) {
+  if (selectedRole === "全部") return true;
+
+  const role = item.role || "用途待確認";
+
+  if (selectedRole === "報名或預約期間") {
+    return /報名|預約/.test(role);
+  }
+
+  return role === selectedRole;
+}
+
+function candidateDates(candidate) {
+  return Array.isArray(candidate.dateCandidates)
+    ? candidate.dateCandidates
+    : [];
+}
+
+// =====================================
+// 顯示待確認公告整理中心
 // =====================================
 
 function renderCandidates() {
 
   const container = document.querySelector("#reviewList");
 
-  if (!candidates.length) {
+  const query = document.querySelector("#reviewSearch").value.trim().toLowerCase();
+  const category = document.querySelector("#reviewCategory").value;
+  const status = document.querySelector("#reviewStatus").value;
+  const role = document.querySelector("#reviewRole").value;
+
+  let rows = candidates.filter(candidate => {
+
+    const dates = candidateDates(candidate);
+    const groups = groupCandidateDates(dates);
+
+    const searchable = [
+      candidate.title,
+      candidate.sourceTitle,
+      candidate.source,
+      candidate.contentPreview,
+      candidate.publicationDate,
+      candidate.sourceUrl,
+      ...dates.map(item => [
+        item.date,
+        item.originalText,
+        item.role,
+        item.context,
+        item.sourceLine
+      ].join(" "))
+    ].join(" ").toLowerCase();
+
+    if (query && !searchable.includes(query)) return false;
+
+    if (
+      category !== "全部" &&
+      (candidate.categorySuggestion || "未分類") !== category
+    ) return false;
+
+    if (status === "無日期" && dates.length > 0) return false;
+
+    if (
+      status !== "全部" &&
+      status !== "無日期" &&
+      !groups.some(group =>
+        group.items.some(item =>
+          (item.dateStatus || dateStatus(item.date)) === status
+        )
+      )
+    ) return false;
+
+    if (
+      role !== "全部" &&
+      !dates.some(item => roleMatches(item, role))
+    ) return false;
+
+    return true;
+  });
+
+  // 有未來活動日期的公告優先，其次依最近日期排列
+  rows.sort((a, b) => {
+
+    function nearestDate(candidate) {
+      const dates = candidateDates(candidate)
+        .filter(item => item.date && item.date >= todayLocal())
+        .map(item => item.date)
+        .sort();
+
+      return dates[0] || "9999-99-99";
+    }
+
+    return nearestDate(a).localeCompare(nearestDate(b));
+  });
+
+  document.querySelector("#reviewCount").textContent =
+    `共 ${candidates.length} 則公告｜目前顯示 ${rows.length} 則`;
+
+  if (!rows.length) {
     container.innerHTML =
-      '<div class="empty">目前沒有待確認公告。</div>';
+      '<div class="empty">找不到符合條件的公告，請調整搜尋或篩選條件。</div>';
     return;
   }
 
-  container.innerHTML = candidates.map(candidate => {
+  container.innerHTML = rows.map(candidate => {
 
-    const dates = Array.isArray(candidate.dateCandidates)
-      ? candidate.dateCandidates
-      : [];
+    const dates = candidateDates(candidate);
+    const groups = groupCandidateDates(dates);
 
     const sourceUrl = normalizeUrl(candidate.sourceUrl);
 
     const sourceLink = sourceUrl
-      ? safeLink(sourceUrl, "查看官方原始公告 ↗")
+      ? safeLink(sourceUrl, "查看原始公告 ↗")
       : "";
 
     const links = Array.isArray(candidate.links)
@@ -800,41 +1011,74 @@ function renderCandidates() {
       const url = normalizeUrl(link.url);
       if (!url) return "";
 
-      const label = link.text || url;
+      const label = link.text || "相關連結 ↗";
       return safeLink(url, label);
     }).filter(Boolean).join("");
 
-    const dateHTML = dates.length
+    // 摘要區只顯示最多三個日期
+    const importantGroups = groups
+      .filter(group => group.date)
+      .sort((a, b) => {
 
-      ? dates.map(item => {
+        function priority(group) {
+          if (group.roles.includes("活動日期")) return 0;
+          if (group.roles.some(role => /報名|預約/.test(role))) return 1;
+          if (group.roles.includes("音樂作品發售日")) return 2;
+          return 3;
+        }
 
-          const date = item.date || "";
-          const dateLabel = date
-            ? `${fmt(date)}（${String(date).slice(0, 4)}）`
-            : "日期待確認";
+        return priority(a) - priority(b) ||
+          a.date.localeCompare(b.date);
+      });
+
+    const summaryGroups = importantGroups.slice(0, 3);
+
+    const dateSummary = summaryGroups.length
+
+      ? summaryGroups.map(group => {
+
+          const roleLabels = group.roles.length
+            ? group.roles.join("、")
+            : "用途待確認";
+
+          const statusLabel = group.statuses.join("、") || dateStatus(group.date);
 
           return `
-            <div class="candidate-date">
-
-              <strong>${escapeHTML(dateLabel)}</strong>
-
-              <span class="tag">${escapeHTML(item.role || "用途待確認")}</span>
-
-              <span class="tag">${escapeHTML(item.dateStatus || "狀態待確認")}</span>
-
-              <small>
-                原文日期：${escapeHTML(item.originalText || "未提供")}
-              </small>
-
-              ${item.context
-                ? `<small>${escapeHTML(item.context)}</small>`
-                : ""}
-
+            <div class="date-row">
+              <span class="date-main">${escapeHTML(fmt(group.date))}</span>
+              <span class="date-role">${escapeHTML(roleLabels)}</span>
+              <span class="date-status">${escapeHTML(statusLabel)}</span>
             </div>
           `;
         }).join("")
 
-      : '<div class="empty">這篇公告目前沒有辨識出日期。</div>';
+      : '<div class="no-date">尚未辨識出明確日期</div>';
+
+    const extraCount = Math.max(0, groups.length - summaryGroups.length);
+
+    const detailDates = groups.length
+
+      ? groups.map(group => `
+          <div class="detail-date">
+            <strong>
+              ${escapeHTML(group.date ? `${group.date}（${fmt(group.date)}）` : "日期待確認")}
+            </strong>
+            <small>
+              用途：${escapeHTML(group.roles.join("、") || "用途待確認")}
+              <br>
+              狀態：${escapeHTML(group.statuses.join("、") || "待確認")}
+            </small>
+            ${group.items.map(item => `
+              <small>
+                原文日期：${escapeHTML(item.originalText || "未提供")}
+                <br>
+                ${escapeHTML(item.context || item.sourceLine || "")}
+              </small>
+            `).join("")}
+          </div>
+        `).join("")
+
+      : '<div class="no-date">沒有日期辨識資料。</div>';
 
     return `
       <article class="candidate">
@@ -846,42 +1090,48 @@ function renderCandidates() {
 
         <h3>${escapeHTML(candidate.title || candidate.sourceTitle || "未命名公告")}</h3>
 
-        <div class="meta">
+        <div class="candidate-meta">
           來源：${escapeHTML(candidate.source || "官方公告")}
           ${candidate.publicationDate
             ? `｜公告日期：${escapeHTML(candidate.publicationDate)}`
             : ""}
         </div>
 
-        <div class="meta">
-          分類依據：${escapeHTML(candidate.categoryBasis || "未提供")}
+        <div class="date-summary">
+          ${dateSummary}
         </div>
 
-        <h4>日期與用途</h4>
-
-        <div class="candidate-dates">
-          ${dateHTML}
-        </div>
+        ${extraCount > 0
+          ? `<div class="candidate-meta">另有 ${extraCount} 個日期，請展開查看</div>`
+          : ""}
 
         <div class="candidate-links">
           ${sourceLink}
           ${linkHTML}
         </div>
 
-        ${candidate.contentPreview
-          ? `
-            <details>
-              <summary>查看公告內容摘要</summary>
+        <details>
+          <summary>查看完整日期分析與公告內容</summary>
+
+          <h4>日期分析明細</h4>
+          <div class="detail-dates">
+            ${detailDates}
+          </div>
+
+          <p>分類判斷：${escapeHTML(candidate.categoryBasis || "未提供")}</p>
+
+          ${candidate.contentPreview
+            ? `
+              <h4>公告內容摘要</h4>
               <div class="candidate-preview">${escapeHTML(candidate.contentPreview)}</div>
-            </details>
-          `
-          : ""}
+            `
+            : ""}
+        </details>
 
       </article>
     `;
 
   }).join("");
-
 }
 
 // =====================================
