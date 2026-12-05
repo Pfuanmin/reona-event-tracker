@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T02:19:18.415777+00:00",
+  "generatedAt": "2026-12-05T01:15:07.325830+00:00",
   "sourceFile": "site/discovered.json",
   "existingEventCount": 5,
   "announcementCount": 10,
@@ -22,7 +22,8 @@
   },
   "dateStatusStatistics": {
     "已過期": 50,
-    "未來": 25
+    "未來": 20,
+    "今天": 5
   },
   "dateYearStatistics": {
     "explicitYear": 36,
@@ -413,7 +414,7 @@
           "yearInferred": true,
           "yearCorrectedByExplicitDate": false,
           "role": "特典或販售日期",
-          "dateStatus": "未來",
+          "dateStatus": "今天",
           "context": "会場限定の特典となりますので、是非チェックしてください!\n12/5(土) Niterra日本特殊陶業市民会館 フォレストホール(愛知) 14:00~16:30",
           "sourceLine": "12/5(土) Niterra日本特殊陶業市民会館 フォレストホール(愛知) 14:00~16:30",
           "sectionHeading": "会場限定の特典となりますので、是非チェックしてください!"
@@ -757,7 +758,7 @@
           "yearInferred": true,
           "yearCorrectedByExplicitDate": true,
           "role": "活動日期",
-          "dateStatus": "未來",
+          "dateStatus": "今天",
           "context": "【愛知公演】\n12/5(土) Nittera日本特殊陶業市民会館 フォレストホール",
           "sourceLine": "12/5(土) Nittera日本特殊陶業市民会館 フォレストホール",
           "sectionHeading": "【愛知公演】"
@@ -768,7 +769,7 @@
           "yearInferred": false,
           "yearCorrectedByExplicitDate": false,
           "role": "特典或販售日期",
-          "dateStatus": "未來",
+          "dateStatus": "今天",
           "context": "【各会場先行販売時間】\n2026年12月5日(土) Niterra日本特殊陶業市民会館 フォレストホール(愛知)",
           "sourceLine": "2026年12月5日(土) Niterra日本特殊陶業市民会館 フォレストホール(愛知)",
           "sectionHeading": "【各会場先行販売時間】"
@@ -955,7 +956,7 @@
           "yearInferred": true,
           "yearCorrectedByExplicitDate": false,
           "role": "特典或販售日期",
-          "dateStatus": "未來",
+          "dateStatus": "今天",
           "context": "会場限定の特典となりますので、是非チェックしてください!\n12/5(土) Niterra日本特殊陶業市民会館 フォレストホール(愛知) 14:00~16:30",
           "sourceLine": "12/5(土) Niterra日本特殊陶業市民会館 フォレストホール(愛知) 14:00~16:30",
           "sectionHeading": "会場限定の特典となりますので、是非チェックしてください!"
@@ -1060,7 +1061,7 @@
           "yearInferred": false,
           "yearCorrectedByExplicitDate": false,
           "role": "特典或販售日期",
-          "dateStatus": "未來",
+          "dateStatus": "今天",
           "context": "【各会場先行販売時間】\n2026年12月5日(土) Niterra日本特殊陶業市民会館 フォレストホール(愛知)",
           "sourceLine": "2026年12月5日(土) Niterra日本特殊陶業市民会館 フォレストホール(愛知)",
           "sectionHeading": "【各会場先行販売時間】"
