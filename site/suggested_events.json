@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T15:26:34.818886+00:00",
+  "generatedAt": "2026-12-06T01:00:27.491110+00:00",
   "sourceFile": "site/discovered.json",
   "existingEventCount": 5,
   "announcementCount": 31,
@@ -23,9 +23,8 @@
     "特典或販售日期": 42
   },
   "dateStatusStatistics": {
-    "已過期": 51,
-    "未來": 42,
-    "今天": 11
+    "已過期": 62,
+    "未來": 42
   },
   "dateYearStatistics": {
     "explicitYear": 43,
@@ -416,7 +415,7 @@
           "yearInferred": true,
           "yearCorrectedByExplicitDate": false,
           "role": "特典或販售日期",
-          "dateStatus": "今天",
+          "dateStatus": "已過期",
           "context": "会場限定の特典となりますので、是非チェックしてください!\n12/5(土) Niterra日本特殊陶業市民会館 フォレストホール(愛知) 14:00~16:30",
           "sourceLine": "12/5(土) Niterra日本特殊陶業市民会館 フォレストホール(愛知) 14:00~16:30",
           "sectionHeading": "会場限定の特典となりますので、是非チェックしてください!"
@@ -760,7 +759,7 @@
           "yearInferred": true,
           "yearCorrectedByExplicitDate": true,
           "role": "活動日期",
-          "dateStatus": "今天",
+          "dateStatus": "已過期",
           "context": "【愛知公演】\n12/5(土) Nittera日本特殊陶業市民会館 フォレストホール",
           "sourceLine": "12/5(土) Nittera日本特殊陶業市民会館 フォレストホール",
           "sectionHeading": "【愛知公演】"
@@ -771,7 +770,7 @@
           "yearInferred": false,
           "yearCorrectedByExplicitDate": false,
           "role": "特典或販售日期",
-          "dateStatus": "今天",
+          "dateStatus": "已過期",
           "context": "【各会場先行販売時間】\n2026年12月5日(土) Niterra日本特殊陶業市民会館 フォレストホール(愛知)",
           "sourceLine": "2026年12月5日(土) Niterra日本特殊陶業市民会館 フォレストホール(愛知)",
           "sectionHeading": "【各会場先行販売時間】"
@@ -958,7 +957,7 @@
           "yearInferred": true,
           "yearCorrectedByExplicitDate": false,
           "role": "特典或販售日期",
-          "dateStatus": "今天",
+          "dateStatus": "已過期",
           "context": "会場限定の特典となりますので、是非チェックしてください!\n12/5(土) Niterra日本特殊陶業市民会館 フォレストホール(愛知) 14:00~16:30",
           "sourceLine": "12/5(土) Niterra日本特殊陶業市民会館 フォレストホール(愛知) 14:00~16:30",
           "sectionHeading": "会場限定の特典となりますので、是非チェックしてください!"
@@ -1063,7 +1062,7 @@
           "yearInferred": false,
           "yearCorrectedByExplicitDate": false,
           "role": "特典或販售日期",
-          "dateStatus": "今天",
+          "dateStatus": "已過期",
           "context": "【各会場先行販売時間】\n2026年12月5日(土) Niterra日本特殊陶業市民会館 フォレストホール(愛知)",
           "sourceLine": "2026年12月5日(土) Niterra日本特殊陶業市民会館 フォレストホール(愛知)",
           "sectionHeading": "【各会場先行販売時間】"
@@ -1130,7 +1129,7 @@
           "yearInferred": true,
           "yearCorrectedByExplicitDate": false,
           "role": "活動日期",
-          "dateStatus": "今天",
+          "dateStatus": "已過期",
           "context": "【#DeTOUR静脈】\n本日12/5(土)開催",
           "sourceLine": "本日12/5(土)開催",
           "sectionHeading": "【#DeTOUR静脈】"
@@ -1469,7 +1468,7 @@
           "yearInferred": true,
           "yearCorrectedByExplicitDate": false,
           "role": "活動日期",
-          "dateStatus": "今天",
+          "dateStatus": "已過期",
           "context": "【#DeTOUR静脈】\n本日12/5(土)開催「ReoNa Concert Tour 2026 \"De:TOUR -静脈-\"」",
           "sourceLine": "本日12/5(土)開催「ReoNa Concert Tour 2026 \"De:TOUR -静脈-\"」",
           "sectionHeading": "【#DeTOUR静脈】"
@@ -1480,7 +1479,7 @@
           "yearInferred": true,
           "yearCorrectedByExplicitDate": false,
           "role": "用途待確認",
-          "dateStatus": "今天",
+          "dateStatus": "已過期",
           "context": "【#DeTOUR静脈】\n12/5(土)",
           "sourceLine": "12/5(土)",
           "sectionHeading": "【#DeTOUR静脈】"
@@ -1508,7 +1507,7 @@
           "yearInferred": true,
           "yearCorrectedByExplicitDate": false,
           "role": "特典或販售日期",
-          "dateStatus": "今天",
+          "dateStatus": "已過期",
           "context": "愛知公演、当日券販売!\n当日券受付:12/5(土)17:00〜",
           "sourceLine": "当日券受付:12/5(土)17:00〜",
           "sectionHeading": "愛知公演、当日券販売!"
@@ -1616,7 +1615,7 @@
           "yearInferred": true,
           "yearCorrectedByExplicitDate": false,
           "role": "特典或販售日期",
-          "dateStatus": "今天",
+          "dateStatus": "已過期",
           "context": "愛知公演、当日券販売!\n当日券受付:12/5(土) 0:00〜",
           "sourceLine": "当日券受付:12/5(土) 0:00〜",
           "sectionHeading": "愛知公演、当日券販売!"
@@ -1644,7 +1643,7 @@
           "yearInferred": true,
           "yearCorrectedByExplicitDate": false,
           "role": "活動日期",
-          "dateStatus": "今天",
+          "dateStatus": "已過期",
           "context": "本日、愛知公演開催!\n12/5(土)",
           "sourceLine": "12/5(土)",
           "sectionHeading": "本日、愛知公演開催!"
