@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-06T01:00:27.491110+00:00",
+  "generatedAt": "2026-12-07T01:01:50.024209+00:00",
   "sourceFile": "site/discovered.json",
   "existingEventCount": 5,
   "announcementCount": 31,
   "candidateCount": 31,
   "categoryStatistics": {
     "線上直播及配信": 3,
-    "音樂作品及發售": 9,
+    "音樂作品及發售": 8,
     "公開活動及合作演出": 1,
     "周邊商品及特典": 6,
-    "演唱會及 Live": 8,
+    "演唱會及 Live": 9,
     "粉絲俱樂部活動": 3,
     "未分類": 1
   },
@@ -19,16 +19,17 @@
     "影片或節目公開日": 3,
     "活動日期": 21,
     "通知或聯絡期限": 1,
-    "用途待確認": 4,
+    "用途待確認": 5,
     "特典或販售日期": 42
   },
   "dateStatusStatistics": {
-    "已過期": 62,
-    "未來": 42
+    "已過期": 63,
+    "未來": 39,
+    "今天": 3
   },
   "dateYearStatistics": {
     "explicitYear": 43,
-    "inferredYear": 61,
+    "inferredYear": 62,
     "correctedByExplicitDate": 19
   },
   "candidates": [
@@ -1118,6 +1119,111 @@
       "links": []
     },
     {
+      "id": "suggest-f9de757eff18",
+      "title": "【#ReoNa_ぴあアリ】\n📣プレリクエスト２次先行受付は明日12/7（月）23:59まで！\n\n＼\\ ReoNa 初のアリーナ2days公演開催！ /／\nReoNa ANIME & GAME スーパーベストコンサート\n“ハロー、アンハッピー” at 横浜 ぴあアリーナMM\n\n🟦2…",
+      "categorySuggestion": "演唱會及 Live",
+      "categoryBasis": "標題判斷",
+      "dateCandidates": [
+        {
+          "date": "2026-12-07",
+          "originalText": "12/7",
+          "yearInferred": true,
+          "yearCorrectedByExplicitDate": false,
+          "role": "報名或預約期間",
+          "dateStatus": "今天",
+          "context": "\\\\ ReoNa 初のアリーナ2days公演開催! //\n受付期間:12/7(月)23:59まで",
+          "sourceLine": "受付期間:12/7(月)23:59まで",
+          "sectionHeading": "\\\\ ReoNa 初のアリーナ2days公演開催! //"
+        },
+        {
+          "date": "2026-12-07",
+          "originalText": "12/7",
+          "yearInferred": true,
+          "yearCorrectedByExplicitDate": false,
+          "role": "用途待確認",
+          "dateStatus": "今天",
+          "context": "【#ReoNa_ぴあアリ】\n📣プレリクエスト2次先行受付は明日12/7(月)23:59まで!",
+          "sourceLine": "📣プレリクエスト2次先行受付は明日12/7(月)23:59まで!",
+          "sectionHeading": "【#ReoNa_ぴあアリ】"
+        },
+        {
+          "date": "2026-12-10",
+          "originalText": "12/10",
+          "yearInferred": true,
+          "yearCorrectedByExplicitDate": false,
+          "role": "報名或預約期間",
+          "dateStatus": "未來",
+          "context": "\\\\ ReoNa 初のアリーナ2days公演開催! //\n受付期間:12/10(木)23:59まで",
+          "sourceLine": "受付期間:12/10(木)23:59まで",
+          "sectionHeading": "\\\\ ReoNa 初のアリーナ2days公演開催! //"
+        },
+        {
+          "date": "2027-03-06",
+          "originalText": "2027/3/6",
+          "yearInferred": false,
+          "yearCorrectedByExplicitDate": false,
+          "role": "活動日期",
+          "dateStatus": "未來",
+          "context": "\\\\ ReoNa 初のアリーナ2days公演開催! //\n🟦2027/3/6(土)",
+          "sourceLine": "🟦2027/3/6(土)",
+          "sectionHeading": "\\\\ ReoNa 初のアリーナ2days公演開催! //"
+        },
+        {
+          "date": "2027-03-07",
+          "originalText": "2027/3/7",
+          "yearInferred": false,
+          "yearCorrectedByExplicitDate": false,
+          "role": "活動日期",
+          "dateStatus": "未來",
+          "context": "\\\\ ReoNa 初のアリーナ2days公演開催! //\n🟥2027/3/7(日)",
+          "sourceLine": "🟥2027/3/7(日)",
+          "sectionHeading": "\\\\ ReoNa 初のアリーナ2days公演開催! //"
+        }
+      ],
+      "publicationDate": "2026-12-06",
+      "sourceTitle": "【#ReoNa_ぴあアリ】\n📣プレリクエスト２次先行受付は明日12/7（月）23:59まで！\n\n＼\\ ReoNa 初のアリーナ2days公演開催！ /／\nReoNa ANIME & GAME スーパーベストコンサート\n“ハロー、アンハッピー” at 横浜 ぴあアリーナMM\n\n🟦2…",
+      "sourceUrl": "https://x.com/ReoNaStaff/status/2129538846190657940",
+      "source": "ReoNaStaff X",
+      "contentStatus": "success",
+      "existingEventMatches": [],
+      "reviewStatus": "待人工確認",
+      "contentPreview": "【#ReoNa_ぴあアリ】\n📣プレリクエスト2次先行受付は明日12/7(月)23:59まで!\n\\\\ ReoNa 初のアリーナ2days公演開催! //\nReoNa ANIME & GAME スーパーベストコンサート\n“ハロー、アンハッピー” at 横浜 ぴあアリーナMM\n🟦2027/3/6(土)\nハロー、アンハッピー ー青ー 〜逃げて逢おうね〜\n🟥2027/3/7(日)\nハロー、アンハッピー ー赤ー 〜やっぱり人が好き〜\n▼プレリクエスト2次先行\nhttps://teapawt.org/t.co/V6w3Sltqzo\n受付期間:12/7(月)23:59まで\n▼イープラス先行\nhttps://teapawt.org/t.co/s3JptWh4ul\n受付期間:12/10(木)23:59まで\n#ReoNa\n#ReoNa_BEST\n#ReoNaベスト",
+      "links": []
+    },
+    {
+      "id": "suggest-5ba588ced472",
+      "title": "【#DeTOUR静脈】\n「ReoNa Concert Tour 2026 “De:TOUR -静脈-“」\n12/5（土）Niterra日本特殊陶業市民会館 フォレストホール公演のアフタームービーを公開！\nぜひご覧ください！\n\nDirector &amp; Camera: umih…",
+      "categorySuggestion": "演唱會及 Live",
+      "categoryBasis": "標題判斷",
+      "dateCandidates": [
+        {
+          "date": "2026-12-05",
+          "originalText": "12/5",
+          "yearInferred": true,
+          "yearCorrectedByExplicitDate": false,
+          "role": "活動日期",
+          "dateStatus": "已過期",
+          "context": "「ReoNa Concert Tour 2026 “De:TOUR -静脈-“」\n12/5(土)Niterra日本特殊陶業市民会館 フォレストホール公演のアフタームービーを公開!",
+          "sourceLine": "12/5(土)Niterra日本特殊陶業市民会館 フォレストホール公演のアフタームービーを公開!",
+          "sectionHeading": "「ReoNa Concert Tour 2026 “De:TOUR -静脈-“」"
+        }
+      ],
+      "publicationDate": "2026-12-06",
+      "sourceTitle": "【#DeTOUR静脈】\n「ReoNa Concert Tour 2026 “De:TOUR -静脈-“」\n12/5（土）Niterra日本特殊陶業市民会館 フォレストホール公演のアフタームービーを公開！\nぜひご覧ください！\n\nDirector &amp; Camera: umih…",
+      "sourceUrl": "https://x.com/ReoNaStaff/status/2129531633103679501",
+      "source": "ReoNaStaff X",
+      "contentStatus": "success",
+      "existingEventMatches": [],
+      "reviewStatus": "待人工確認",
+      "contentPreview": "【#DeTOUR静脈】\n「ReoNa Concert Tour 2026 “De:TOUR -静脈-“」\n12/5(土)Niterra日本特殊陶業市民会館 フォレストホール公演のアフタームービーを公開!\nぜひご覧ください!\nDirector & Camera: umihayato\n▼詳細はこちら\nhttps://teapawt.org/t.co/5uIwgrwQZ0\n#ReoNa\nVideo",
+      "links": [
+        {
+          "text": "Video",
+          "url": "https://teapawt.org/ReoNaStaff/status/2129531633103679501"
+        }
+      ]
+    },
+    {
       "id": "suggest-2ae57a52cac1",
       "title": "【#DeTOUR静脈】\n本日12/5（土）開催\n「ReoNa Concert Tour 2026 \"De:TOUR -静脈-\"」\n\nNiterra日本特殊陶業市民会館 フォレストホール公演が終演しました！ \nご来場いただいたみなさま\nありがとうございました！\n\n#ReoNa",
       "categorySuggestion": "演唱會及 Live",
@@ -1196,7 +1302,7 @@
           "yearInferred": true,
           "yearCorrectedByExplicitDate": false,
           "role": "報名或預約期間",
-          "dateStatus": "未來",
+          "dateStatus": "今天",
           "context": "\\\\ ReoNa 初のアリーナ2days公演開催! //\n受付期間:12/7(月)23:59まで",
           "sourceLine": "受付期間:12/7(月)23:59まで",
           "sectionHeading": "\\\\ ReoNa 初のアリーナ2days公演開催! //"
@@ -1673,95 +1779,6 @@
       "existingEventMatches": [],
       "reviewStatus": "待人工確認",
       "contentPreview": "【MAGIC HOUR FESTIVAL】\nTICKETS ON SALE.\nhttps://teapawt.org/t.co/6JChlMIDot\nTIMETABLE ANNOUNCED.\nOFFICIAL EVENT MC\n梶原岳人 / 声優\n@gaku_kajiwara\nFEATURED GUEST\nMasato / coldrain\n@Masato_coldrain\nMAGIC HOUR IS COMING.\n12.26 SAT / TOYOSU PIT\n@9mm_official @ACIDMAN_staff @xoxleoxox @muque_official @knosis_official\n#survivesaidtheprophet\n#MAGICHOURFESTIVAL",
-      "links": []
-    },
-    {
-      "id": "suggest-d971cba2f2a1",
-      "title": "【お知らせ】\n12/26（土）豊洲PITにて開催「MAGIC HOUR FESTIVAL」のタイムテーブルが公開！\n\n#ReoNa は、18:00〜出演します！\n\n▼チケット一般発売スタート！\nhttps://t.co/jWHGtjnDz7\n\n＜LIVE BAND＞\nGuitar…",
-      "categorySuggestion": "音樂作品及發售",
-      "categoryBasis": "標題判斷",
-      "dateCandidates": [
-        {
-          "date": "2026-12-26",
-          "originalText": "12/26",
-          "yearInferred": true,
-          "yearCorrectedByExplicitDate": false,
-          "role": "活動日期",
-          "dateStatus": "未來",
-          "context": "【お知らせ】\n12/26(土)豊洲PITにて開催「MAGIC HOUR FESTIVAL」のタイムテーブルが公開!",
-          "sourceLine": "12/26(土)豊洲PITにて開催「MAGIC HOUR FESTIVAL」のタイムテーブルが公開!",
-          "sectionHeading": "【お知らせ】"
-        }
-      ],
-      "publicationDate": "2026-12-05",
-      "sourceTitle": "【お知らせ】\n12/26（土）豊洲PITにて開催「MAGIC HOUR FESTIVAL」のタイムテーブルが公開！\n\n#ReoNa は、18:00〜出演します！\n\n▼チケット一般発売スタート！\nhttps://t.co/jWHGtjnDz7\n\n＜LIVE BAND＞\nGuitar…",
-      "sourceUrl": "https://x.com/ReoNaStaff/status/2129019270663385541",
-      "source": "ReoNaStaff X",
-      "contentStatus": "success",
-      "existingEventMatches": [],
-      "reviewStatus": "待人工確認",
-      "contentPreview": "【お知らせ】\n12/26(土)豊洲PITにて開催「MAGIC HOUR FESTIVAL」のタイムテーブルが公開!\n#ReoNa は、18:00〜出演します!\n▼チケット一般発売スタート!\nhttps://teapawt.org/t.co/jWHGtjnDz7\n<LIVE BAND>\nGuitar:Sugi / coldrain\nBass:Kosuke / Knosis\nDrums:Show / Survive Said The Prophet\n#survivesaidtheprophet\n#MAGICHOURFESTIVAL",
-      "links": []
-    },
-    {
-      "id": "suggest-a414f0272d99",
-      "title": "【#ReoNa_ぴあアリ】\n＼\\ ReoNa 初のアリーナ2days公演開催！ /／\nReoNa ANIME & GAME スーパーベストコンサート\n“ハロー、アンハッピー” at 横浜 ぴあアリーナMM\n\n🟦2027/3/6（土）\nハロー、アンハッピー ｰ青ｰ 〜逃げて逢おうね…",
-      "categorySuggestion": "演唱會及 Live",
-      "categoryBasis": "標題判斷",
-      "dateCandidates": [
-        {
-          "date": "2026-12-07",
-          "originalText": "12/7",
-          "yearInferred": true,
-          "yearCorrectedByExplicitDate": false,
-          "role": "報名或預約期間",
-          "dateStatus": "未來",
-          "context": "\\\\ ReoNa 初のアリーナ2days公演開催! //\n受付期間:12/7(月)23:59まで",
-          "sourceLine": "受付期間:12/7(月)23:59まで",
-          "sectionHeading": "\\\\ ReoNa 初のアリーナ2days公演開催! //"
-        },
-        {
-          "date": "2026-12-10",
-          "originalText": "12/10",
-          "yearInferred": true,
-          "yearCorrectedByExplicitDate": false,
-          "role": "報名或預約期間",
-          "dateStatus": "未來",
-          "context": "\\\\ ReoNa 初のアリーナ2days公演開催! //\n受付期間:12/10(木)23:59まで",
-          "sourceLine": "受付期間:12/10(木)23:59まで",
-          "sectionHeading": "\\\\ ReoNa 初のアリーナ2days公演開催! //"
-        },
-        {
-          "date": "2027-03-06",
-          "originalText": "2027/3/6",
-          "yearInferred": false,
-          "yearCorrectedByExplicitDate": false,
-          "role": "活動日期",
-          "dateStatus": "未來",
-          "context": "\\\\ ReoNa 初のアリーナ2days公演開催! //\n🟦2027/3/6(土)",
-          "sourceLine": "🟦2027/3/6(土)",
-          "sectionHeading": "\\\\ ReoNa 初のアリーナ2days公演開催! //"
-        },
-        {
-          "date": "2027-03-07",
-          "originalText": "2027/3/7",
-          "yearInferred": false,
-          "yearCorrectedByExplicitDate": false,
-          "role": "活動日期",
-          "dateStatus": "未來",
-          "context": "\\\\ ReoNa 初のアリーナ2days公演開催! //\n🟥2027/3/7(日)",
-          "sourceLine": "🟥2027/3/7(日)",
-          "sectionHeading": "\\\\ ReoNa 初のアリーナ2days公演開催! //"
-        }
-      ],
-      "publicationDate": "2026-12-04",
-      "sourceTitle": "【#ReoNa_ぴあアリ】\n＼\\ ReoNa 初のアリーナ2days公演開催！ /／\nReoNa ANIME & GAME スーパーベストコンサート\n“ハロー、アンハッピー” at 横浜 ぴあアリーナMM\n\n🟦2027/3/6（土）\nハロー、アンハッピー ｰ青ｰ 〜逃げて逢おうね…",
-      "sourceUrl": "https://x.com/ReoNaStaff/status/2128814071659016421",
-      "source": "ReoNaStaff X",
-      "contentStatus": "success",
-      "existingEventMatches": [],
-      "reviewStatus": "待人工確認",
-      "contentPreview": "【#ReoNa_ぴあアリ】\n\\\\ ReoNa 初のアリーナ2days公演開催! //\nReoNa ANIME & GAME スーパーベストコンサート\n“ハロー、アンハッピー” at 横浜 ぴあアリーナMM\n🟦2027/3/6(土)\nハロー、アンハッピー ー青ー 〜逃げて逢おうね〜\n🟥2027/3/7(日)\nハロー、アンハッピー ー赤ー 〜やっぱり人が好き〜\n▼プレリクエスト2次先行\nhttps://teapawt.org/t.co/V6w3Sltqzo\n受付期間:12/7(月)23:59まで\n▼イープラス先行\nhttps://teapawt.org/t.co/s3JptWh4ul\n受付期間:12/10(木)23:59まで\n#ReoNa\n#ReoNa_BEST\n#ReoNaベスト",
       "links": []
     }
   ],
