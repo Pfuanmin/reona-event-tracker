@@ -1,33 +1,34 @@
 {
-  "generatedAt": "2026-12-08T01:04:52.577178+00:00",
+  "generatedAt": "2026-12-09T01:14:31.928862+00:00",
   "sourceFile": "site/discovered.json",
   "existingEventCount": 5,
   "announcementCount": 31,
   "candidateCount": 31,
   "categoryStatistics": {
-    "線上直播及配信": 3,
-    "音樂作品及發售": 10,
+    "線上直播及配信": 4,
+    "音樂作品及發售": 12,
     "公開活動及合作演出": 1,
-    "周邊商品及特典": 6,
-    "演唱會及 Live": 8,
-    "粉絲俱樂部活動": 3
+    "周邊商品及特典": 3,
+    "演唱會及 Live": 9,
+    "粉絲俱樂部活動": 2
   },
   "dateRoleStatistics": {
     "報名或預約期間": 17,
-    "音樂作品發售日": 21,
-    "影片或節目公開日": 3,
-    "活動日期": 22,
+    "音樂作品發售日": 27,
+    "影片或節目公開日": 4,
+    "活動日期": 23,
     "通知或聯絡期限": 1,
     "用途待確認": 5,
     "特典或販售日期": 41
   },
   "dateStatusStatistics": {
     "已過期": 66,
-    "未來": 44
+    "今天": 4,
+    "未來": 48
   },
   "dateYearStatistics": {
-    "explicitYear": 45,
-    "inferredYear": 65,
+    "explicitYear": 47,
+    "inferredYear": 71,
     "correctedByExplicitDate": 19
   },
   "candidates": [
@@ -54,7 +55,7 @@
           "yearInferred": true,
           "yearCorrectedByExplicitDate": false,
           "role": "報名或預約期間",
-          "dateStatus": "未來",
+          "dateStatus": "今天",
           "context": "▼「あの頃死んでしまわなくてよかった」Pre-add/Pre-saveキャンペーン\n※11月24日(火) 20:00~12月9日(水) 23:59",
           "sourceLine": "※11月24日(火) 20:00~12月9日(水) 23:59",
           "sectionHeading": "▼「あの頃死んでしまわなくてよかった」Pre-add/Pre-saveキャンペーン"
@@ -139,7 +140,7 @@
           "yearInferred": false,
           "yearCorrectedByExplicitDate": false,
           "role": "報名或預約期間",
-          "dateStatus": "未來",
+          "dateStatus": "今天",
           "context": "【対象期間】\n2026/11/24(火)20:00~2026/12/9 (水)23:59まで",
           "sourceLine": "2026/11/24(火)20:00~2026/12/9 (水)23:59まで",
           "sectionHeading": "【対象期間】"
@@ -1117,6 +1118,178 @@
       "links": []
     },
     {
+      "id": "suggest-0969bd310a78",
+      "title": "【#ReoNa_BEST #ReoNaベスト】\n═════════════════\n　　　　　　#ReoNa\n  ANIME & GAME SONG BEST ALBUM\n  『ハロー、アンハッピー』発売記念\n＼ ライブ映像 期間限定公開決定🎥 ／\n═══════════════…",
+      "categorySuggestion": "音樂作品及發售",
+      "categoryBasis": "標題判斷",
+      "dateCandidates": [
+        {
+          "date": "2026-12-11",
+          "originalText": "12/11",
+          "yearInferred": true,
+          "yearCorrectedByExplicitDate": false,
+          "role": "音樂作品發售日",
+          "dateStatus": "未來",
+          "context": "『ハロー、アンハッピー』発売記念\n期間 》12/11(金)21:10〜12/17(木)23:59",
+          "sourceLine": "期間 》12/11(金)21:10〜12/17(木)23:59",
+          "sectionHeading": "『ハロー、アンハッピー』発売記念"
+        },
+        {
+          "date": "2026-12-17",
+          "originalText": "12/17",
+          "yearInferred": true,
+          "yearCorrectedByExplicitDate": false,
+          "role": "音樂作品發售日",
+          "dateStatus": "未來",
+          "context": "『ハロー、アンハッピー』発売記念\n期間 》12/11(金)21:10〜12/17(木)23:59",
+          "sourceLine": "期間 》12/11(金)21:10〜12/17(木)23:59",
+          "sectionHeading": "『ハロー、アンハッピー』発売記念"
+        },
+        {
+          "date": "2026-12-18",
+          "originalText": "12/18",
+          "yearInferred": true,
+          "yearCorrectedByExplicitDate": false,
+          "role": "音樂作品發售日",
+          "dateStatus": "未來",
+          "context": "『ハロー、アンハッピー』発売記念\n期間 》12/18(金)21:00~12/24(木)23:59",
+          "sourceLine": "期間 》12/18(金)21:00~12/24(木)23:59",
+          "sectionHeading": "『ハロー、アンハッピー』発売記念"
+        },
+        {
+          "date": "2026-12-24",
+          "originalText": "12/24",
+          "yearInferred": true,
+          "yearCorrectedByExplicitDate": false,
+          "role": "音樂作品發售日",
+          "dateStatus": "未來",
+          "context": "『ハロー、アンハッピー』発売記念\n期間 》12/18(金)21:00~12/24(木)23:59",
+          "sourceLine": "期間 》12/18(金)21:00~12/24(木)23:59",
+          "sectionHeading": "『ハロー、アンハッピー』発売記念"
+        }
+      ],
+      "publicationDate": "2026-12-08",
+      "sourceTitle": "【#ReoNa_BEST #ReoNaベスト】\n═════════════════\n　　　　　　#ReoNa\n  ANIME & GAME SONG BEST ALBUM\n  『ハロー、アンハッピー』発売記念\n＼ ライブ映像 期間限定公開決定🎥 ／\n═══════════════…",
+      "sourceUrl": "https://x.com/ReoNaStaff/status/2130278725178839082",
+      "source": "ReoNaStaff X",
+      "contentStatus": "success",
+      "existingEventMatches": [],
+      "reviewStatus": "待人工確認",
+      "contentPreview": "【#ReoNa_BEST #ReoNaベスト】\n═════════════════\n#ReoNa\nANIME & GAME SONG BEST ALBUM\n『ハロー、アンハッピー』発売記念\n\\ ライブ映像 期間限定公開決定🎥 /\n═════════════════\nReoNa ONE-MAN Concert Tour \"unknown\"\nLive at PACIFICO YOKOHAMA Part.1\n🎥YouTubeにて期間限定公開!\nhttps://teapawt.org/t.co/vcli2mNKma\n期間 》12/11(金)21:10〜12/17(木)23:59\n– – – – – – – – – – – – – – – – – – – – – –\nReoNa ONE-MAN Concert Tour \"unknown\"\nLive at PACIFICO YOKOHAMA Part.2\n期間 》12/18(金)21:00~12/24(木)23:59",
+      "links": []
+    },
+    {
+      "id": "suggest-bbd493dc9002",
+      "title": "【お知らせ】\n……………………………………………………………\n　　　　 ReoNa × 傘村トータ\n「あの頃死んでしまわなくてよかった」\n　　　　     - Lyric Video -\n\n　　　　12/11（金）22:00\n　　　YouTubeプレミア公開！\n…………………………",
+      "categorySuggestion": "線上直播及配信",
+      "categoryBasis": "標題判斷",
+      "dateCandidates": [
+        {
+          "date": "2026-12-11",
+          "originalText": "12/11",
+          "yearInferred": true,
+          "yearCorrectedByExplicitDate": false,
+          "role": "影片或節目公開日",
+          "dateStatus": "未來",
+          "context": "- Lyric Video -\n12/11(金)22:00",
+          "sourceLine": "12/11(金)22:00",
+          "sectionHeading": "- Lyric Video -"
+        }
+      ],
+      "publicationDate": "2026-12-08",
+      "sourceTitle": "【お知らせ】\n……………………………………………………………\n　　　　 ReoNa × 傘村トータ\n「あの頃死んでしまわなくてよかった」\n　　　　     - Lyric Video -\n\n　　　　12/11（金）22:00\n　　　YouTubeプレミア公開！\n…………………………",
+      "sourceUrl": "https://x.com/ReoNaStaff/status/2130271187435733092",
+      "source": "ReoNaStaff X",
+      "contentStatus": "success",
+      "existingEventMatches": [],
+      "reviewStatus": "待人工確認",
+      "contentPreview": "【お知らせ】\n.....................................................................\nReoNa × 傘村トータ\n「あの頃死んでしまわなくてよかった」\n- Lyric Video -\n12/11(金)22:00\nYouTubeプレミア公開!\n.....................................................................\n▼プレミア公開はこちら\nhttps://teapawt.org/t.co/FORmIRpdIX\n#ReoNa #傘村トータ\n#あの頃死んでしまわなくてよかった\n#わたなべとまり\n#ReoNa_BEST #ReoNaベスト",
+      "links": []
+    },
+    {
+      "id": "suggest-f55cd93f5d0f",
+      "title": "【#ReoNa_BEST #ReoNaベスト】\n#ReoNa 新曲「あの頃死んでしまわなくてよかった」\n12/10（木） 0:00より先行配信！\n\n「あの頃死んでしまわなくてよかった」は\n2027/2/3（水）発売\nReoNa ANIME & GAME SONG BEST ALB…",
+      "categorySuggestion": "音樂作品及發售",
+      "categoryBasis": "標題判斷",
+      "dateCandidates": [
+        {
+          "date": "2026-12-10",
+          "originalText": "12/10",
+          "yearInferred": true,
+          "yearCorrectedByExplicitDate": false,
+          "role": "音樂作品發售日",
+          "dateStatus": "未來",
+          "context": "#ReoNa 新曲「あの頃死んでしまわなくてよかった」\n12/10(木) 0:00より先行配信!",
+          "sourceLine": "12/10(木) 0:00より先行配信!",
+          "sectionHeading": "#ReoNa 新曲「あの頃死んでしまわなくてよかった」"
+        },
+        {
+          "date": "2027-02-03",
+          "originalText": "2027/2/3",
+          "yearInferred": false,
+          "yearCorrectedByExplicitDate": false,
+          "role": "音樂作品發售日",
+          "dateStatus": "未來",
+          "context": "「あの頃死んでしまわなくてよかった」は\n2027/2/3(水)発売",
+          "sourceLine": "2027/2/3(水)発売",
+          "sectionHeading": "「あの頃死んでしまわなくてよかった」は"
+        }
+      ],
+      "publicationDate": "2026-12-08",
+      "sourceTitle": "【#ReoNa_BEST #ReoNaベスト】\n#ReoNa 新曲「あの頃死んでしまわなくてよかった」\n12/10（木） 0:00より先行配信！\n\n「あの頃死んでしまわなくてよかった」は\n2027/2/3（水）発売\nReoNa ANIME & GAME SONG BEST ALB…",
+      "sourceUrl": "https://x.com/ReoNaStaff/status/2130263626489688143",
+      "source": "ReoNaStaff X",
+      "contentStatus": "success",
+      "existingEventMatches": [],
+      "reviewStatus": "待人工確認",
+      "contentPreview": "【#ReoNa_BEST #ReoNaベスト】\n#ReoNa 新曲「あの頃死んでしまわなくてよかった」\n12/10(木) 0:00より先行配信!\n「あの頃死んでしまわなくてよかった」は\n2027/2/3(水)発売\nReoNa ANIME & GAME SONG BEST ALBUM\n『ハロー、アンハッピー -青-』に収録されます!\n▼詳細はこちら\nhttps://teapawt.org/t.co/yL4z70Bbf9\n#あの頃死んでしまわなくてよかった",
+      "links": []
+    },
+    {
+      "id": "suggest-b3e482630f3d",
+      "title": "RT @MountAlive (by @ReoNaStaff): #ReoNa \nConcert Tour 2026 “De:TOUR -静脈-”\n\nツアーファイナル 札幌公演✨\nいよいよ今週開催です🔥\n\n📅 2026年12月10日（木）\n⏰ OPEN 18:00 / START 19:00\n📍札幌市教育文化会館（大ホール）\n🎫 指定席 ¥8,…",
+      "categorySuggestion": "演唱會及 Live",
+      "categoryBasis": "標題判斷",
+      "dateCandidates": [
+        {
+          "date": "2026-12-10",
+          "originalText": "2026年12月10日",
+          "yearInferred": false,
+          "yearCorrectedByExplicitDate": false,
+          "role": "活動日期",
+          "dateStatus": "未來",
+          "context": "いよいよ今週開催です🔥\n📅 2026年12月10日(木)",
+          "sourceLine": "📅 2026年12月10日(木)",
+          "sectionHeading": "いよいよ今週開催です🔥"
+        }
+      ],
+      "publicationDate": "2026-12-07",
+      "sourceTitle": "RT @MountAlive (by @ReoNaStaff): #ReoNa \nConcert Tour 2026 “De:TOUR -静脈-”\n\nツアーファイナル 札幌公演✨\nいよいよ今週開催です🔥\n\n📅 2026年12月10日（木）\n⏰ OPEN 18:00 / START 19:00\n📍札幌市教育文化会館（大ホール）\n🎫 指定席 ¥8,…",
+      "sourceUrl": "https://x.com/ReoNaStaff/status/2129868001113731181",
+      "source": "ReoNaStaff X",
+      "contentStatus": "success",
+      "existingEventMatches": [],
+      "reviewStatus": "待人工確認",
+      "contentPreview": "#ReoNa\nConcert Tour 2026 “De:TOUR -静脈-”\nツアーファイナル 札幌公演✨\nいよいよ今週開催です🔥\n📅 2026年12月10日(木)\n⏰ OPEN 18:00 / START 19:00\n📍札幌市教育文化会館(大ホール)\n🎫 指定席 ¥8,400\n🔽詳細はコチラ!\nhttps://teapawt.org/t.co/1Tg3SkedQT",
+      "links": []
+    },
+    {
+      "id": "suggest-1891e15e6460",
+      "title": "【 #ふあんくらぶ 】\n#ReoNa オフィシャルFC「ふあんくらぶ」にて、\n「ReoNa Concert Tour 2026 “De:TOUR -静脈-”」\n愛知公演のコメント＆オフショットムービーを公開！\n\n▼スペシャルサイトはこちら\nhttps://t.co/KyRmiWB…",
+      "categorySuggestion": "粉絲俱樂部活動",
+      "categoryBasis": "標題判斷",
+      "dateCandidates": [],
+      "publicationDate": "2026-12-08",
+      "sourceTitle": "【 #ふあんくらぶ 】\n#ReoNa オフィシャルFC「ふあんくらぶ」にて、\n「ReoNa Concert Tour 2026 “De:TOUR -静脈-”」\n愛知公演のコメント＆オフショットムービーを公開！\n\n▼スペシャルサイトはこちら\nhttps://t.co/KyRmiWB…",
+      "sourceUrl": "https://x.com/ReoNaStaff/status/2130256079447626212",
+      "source": "ReoNaStaff X",
+      "contentStatus": "success",
+      "existingEventMatches": [],
+      "reviewStatus": "待人工確認",
+      "contentPreview": "【 #ふあんくらぶ 】\n#ReoNa オフィシャルFC「ふあんくらぶ」にて、\n「ReoNa Concert Tour 2026 “De:TOUR -静脈-”」\n愛知公演のコメント&オフショットムービーを公開!\n▼スペシャルサイトはこちら\nhttps://teapawt.org/t.co/KyRmiWBqYT\n#DeTOUR静脈",
+      "links": []
+    },
+    {
       "id": "suggest-65b87b5766cb",
       "title": "【配信】\nReoNa「あの頃死んでしまわなくてよかった」\n12/10（木）0:00先行配信！\n\nPre-add / Pre-saveキャンペーン実施中！\n事前登録いただいた方に「ReoNa ジャケ写待受画像」プレゼント！\n\n▼キャンペーンはこちら\nhttps://t.co/9uG…",
       "categorySuggestion": "音樂作品及發售",
@@ -1139,7 +1312,7 @@
           "yearInferred": true,
           "yearCorrectedByExplicitDate": false,
           "role": "報名或預約期間",
-          "dateStatus": "未來",
+          "dateStatus": "今天",
           "context": "▼キャンペーン期間\n11/24(火)20:00 ~ 12/9(水)23:59",
           "sourceLine": "11/24(火)20:00 ~ 12/9(水)23:59",
           "sectionHeading": "▼キャンペーン期間"
@@ -1565,7 +1738,7 @@
           "yearInferred": true,
           "yearCorrectedByExplicitDate": false,
           "role": "報名或預約期間",
-          "dateStatus": "未來",
+          "dateStatus": "今天",
           "context": "▼キャンペーン期間\n11/24(火)20:00 ~ 12/9(水)23:59",
           "sourceLine": "11/24(火)20:00 ~ 12/9(水)23:59",
           "sectionHeading": "▼キャンペーン期間"
@@ -1757,86 +1930,6 @@
       "existingEventMatches": [],
       "reviewStatus": "待人工確認",
       "contentPreview": "【#DeTOUR静脈】\n「ReoNa Concert Tour 2026 \"De:TOUR -静脈-\"」\n愛知公演、当日券販売!\n<会場販売>\n当日券受付:12/5(土)17:00〜\n会場窓口にて販売いたします。\n※お支払いは現金のみ\n<WEB>販売中!!\n▼当日券受付:12/5(土) 0:00〜\nイープラス https://teapawt.org/t.co/s3JptWhCjT\nローチケ https://teapawt.org/t.co/V6w3SltYoW\nチケットぴあ https://teapawt.org/t.co/AQVxUbdvEN\n12/5(土)\nNiterra日本特殊陶業市民会館 フォレストホール\n開場 17:00 / 開演 18:00\n当日券\n【全席指定】¥8,900(税込)\n#ReoNa",
-      "links": []
-    },
-    {
-      "id": "suggest-ae49d816bec6",
-      "title": "【#DeTOUR静脈】＜#ふあんくらぶ＞\n本日開催「ReoNa Concert Tour 2026 \"De:TOUR -静脈-\"」Niterra日本特殊陶業市民会館 フォレストホールにて、 ReoNaオフィシャルFCふあんくらぶ会員限定のスペシャル企画を開催！\n \n本日のご入会で…",
-      "categorySuggestion": "粉絲俱樂部活動",
-      "categoryBasis": "標題判斷",
-      "dateCandidates": [],
-      "publicationDate": "2026-12-05",
-      "sourceTitle": "【#DeTOUR静脈】＜#ふあんくらぶ＞\n本日開催「ReoNa Concert Tour 2026 \"De:TOUR -静脈-\"」Niterra日本特殊陶業市民会館 フォレストホールにて、 ReoNaオフィシャルFCふあんくらぶ会員限定のスペシャル企画を開催！\n \n本日のご入会で…",
-      "sourceUrl": "https://x.com/ReoNaStaff/status/2129078316942708832",
-      "source": "ReoNaStaff X",
-      "contentStatus": "success",
-      "existingEventMatches": [],
-      "reviewStatus": "待人工確認",
-      "contentPreview": "【#DeTOUR静脈】<#ふあんくらぶ>\n本日開催「ReoNa Concert Tour 2026 \"De:TOUR -静脈-\"」Niterra日本特殊陶業市民会館 フォレストホールにて、 ReoNaオフィシャルFCふあんくらぶ会員限定のスペシャル企画を開催!\n本日のご入会でもOK!\nご来場の皆様、ぜひチェックしてください!\n▼特設サイトはこちら\nhttps://teapawt.org/t.co/TQGv11sK0h\n▼詳細はこちら\nhttps://teapawt.org/t.co/hfpC8Rw9oZ\n#ReoNa",
-      "links": []
-    },
-    {
-      "id": "suggest-24929aecf43a",
-      "title": "【#DeTOUR静脈】＜CD＞\n＼\\ ReoNa、初のベストアルバム発売 /／\n\n「ReoNa Concert Tour 2026 “De:TOUR -静脈-“」 にて、ReoNa ANIME & GAME SONG BEST ALBUM 『ハロー、アンハッピー』会場予約特典実施…",
-      "categorySuggestion": "周邊商品及特典",
-      "categoryBasis": "標題判斷",
-      "dateCandidates": [],
-      "publicationDate": "2026-12-05",
-      "sourceTitle": "【#DeTOUR静脈】＜CD＞\n＼\\ ReoNa、初のベストアルバム発売 /／\n\n「ReoNa Concert Tour 2026 “De:TOUR -静脈-“」 にて、ReoNa ANIME & GAME SONG BEST ALBUM 『ハロー、アンハッピー』会場予約特典実施…",
-      "sourceUrl": "https://x.com/ReoNaStaff/status/2129070763525152825",
-      "source": "ReoNaStaff X",
-      "contentStatus": "success",
-      "existingEventMatches": [],
-      "reviewStatus": "待人工確認",
-      "contentPreview": "【#DeTOUR静脈】<CD>\n\\\\ ReoNa、初のベストアルバム発売 //\n「ReoNa Concert Tour 2026 “De:TOUR -静脈-“」 にて、ReoNa ANIME & GAME SONG BEST ALBUM 『ハロー、アンハッピー』会場予約特典実施!\n▼会場予約特典\nReoNa ANIME & GAME SONG BEST ALBUM 『ハロー、アンハッピー』 オリジナルA3 ポスター\n※商品形態によって絵柄が異なります。\n▼詳細はこちら\nhttps://teapawt.org/t.co/avAvfZAYUc\n#ReoNa\n#ReoNa_BEST\n#ReoNaベスト",
-      "links": []
-    },
-    {
-      "id": "suggest-4ce44ddbc30d",
-      "title": "【#DeTOUR静脈】＜CD＞\n本日開催「ReoNa Concert Tour 2026 \"De:TOUR -静脈-\"」Niterra日本特殊陶業市民会館 フォレストホールにて、CD購入特典＆購入抽選会実施！\n\n◾️「Amore」「Lv.1 職業：人間」会場購入特典\n　ReoNa…",
-      "categorySuggestion": "周邊商品及特典",
-      "categoryBasis": "標題判斷",
-      "dateCandidates": [],
-      "publicationDate": "2026-12-05",
-      "sourceTitle": "【#DeTOUR静脈】＜CD＞\n本日開催「ReoNa Concert Tour 2026 \"De:TOUR -静脈-\"」Niterra日本特殊陶業市民会館 フォレストホールにて、CD購入特典＆購入抽選会実施！\n\n◾️「Amore」「Lv.1 職業：人間」会場購入特典\n　ReoNa…",
-      "sourceUrl": "https://x.com/ReoNaStaff/status/2129063215489516002",
-      "source": "ReoNaStaff X",
-      "contentStatus": "success",
-      "existingEventMatches": [],
-      "reviewStatus": "待人工確認",
-      "contentPreview": "【#DeTOUR静脈】<CD>\n本日開催「ReoNa Concert Tour 2026 \"De:TOUR -静脈-\"」Niterra日本特殊陶業市民会館 フォレストホールにて、CD購入特典&購入抽選会実施!\n◾️「Amore」「Lv.1 職業:人間」会場購入特典\nReoNaメッセージ&サイン入りポストカード\nまた、会場のCD販売所で旧譜商品を1枚ご購入につき1枚、サイン入りCDジャケットが当たる抽選会の抽選券をお渡しします!\n※抽選券の配布は開演前までとなります\n※CDが売り切れ次第終了となります\n▼詳細はこちら\nhttps://teapawt.org/t.co/qfGuj8MZsw\n#ReoNa",
-      "links": []
-    },
-    {
-      "id": "suggest-2baae13c4489",
-      "title": "【#DeTOUR静脈】＜グッズ＞\n「ReoNa Concert Tour 2026 \"De:TOUR -静脈-\"」Niterra日本特殊陶業市民会館 フォレストホールにて、オフィシャルグッズを販売！\nグッズご購入合計5,000円毎に、各公演限定スペシャルステッカープレゼント！\n\n…",
-      "categorySuggestion": "周邊商品及特典",
-      "categoryBasis": "標題判斷",
-      "dateCandidates": [],
-      "publicationDate": "2026-12-05",
-      "sourceTitle": "【#DeTOUR静脈】＜グッズ＞\n「ReoNa Concert Tour 2026 \"De:TOUR -静脈-\"」Niterra日本特殊陶業市民会館 フォレストホールにて、オフィシャルグッズを販売！\nグッズご購入合計5,000円毎に、各公演限定スペシャルステッカープレゼント！\n\n…",
-      "sourceUrl": "https://x.com/ReoNaStaff/status/2129055664328560745",
-      "source": "ReoNaStaff X",
-      "contentStatus": "success",
-      "existingEventMatches": [],
-      "reviewStatus": "待人工確認",
-      "contentPreview": "【#DeTOUR静脈】<グッズ>\n「ReoNa Concert Tour 2026 \"De:TOUR -静脈-\"」Niterra日本特殊陶業市民会館 フォレストホールにて、オフィシャルグッズを販売!\nグッズご購入合計5,000円毎に、各公演限定スペシャルステッカープレゼント!\n▼先行販売\n14:00~16:30\nぜひチェックしてください!\n▼詳細はこちら\nhttps://teapawt.org/t.co/dfYR7p8XrL\n#ReoNa",
-      "links": []
-    },
-    {
-      "id": "suggest-682fb7e517ba",
-      "title": "【#DeTOUR静脈】＜#ふあんくらぶ＞\n本日開催「ReoNa Concert Tour 2026 \"De:TOUR -静脈-\"」Niterra日本特殊陶業市民会館 フォレストホールにて、 ReoNaオフィシャルFCふあんくらぶ会員限定のスペシャル企画を開催！\n \n本日のご入会で…",
-      "categorySuggestion": "粉絲俱樂部活動",
-      "categoryBasis": "標題判斷",
-      "dateCandidates": [],
-      "publicationDate": "2026-12-05",
-      "sourceTitle": "【#DeTOUR静脈】＜#ふあんくらぶ＞\n本日開催「ReoNa Concert Tour 2026 \"De:TOUR -静脈-\"」Niterra日本特殊陶業市民会館 フォレストホールにて、 ReoNaオフィシャルFCふあんくらぶ会員限定のスペシャル企画を開催！\n \n本日のご入会で…",
-      "sourceUrl": "https://x.com/ReoNaStaff/status/2129048135695512051",
-      "source": "ReoNaStaff X",
-      "contentStatus": "success",
-      "existingEventMatches": [],
-      "reviewStatus": "待人工確認",
-      "contentPreview": "【#DeTOUR静脈】<#ふあんくらぶ>\n本日開催「ReoNa Concert Tour 2026 \"De:TOUR -静脈-\"」Niterra日本特殊陶業市民会館 フォレストホールにて、 ReoNaオフィシャルFCふあんくらぶ会員限定のスペシャル企画を開催!\n本日のご入会でもOK!\nご来場の皆様、ぜひチェックしてください!\n▼特設サイトはこちら\nhttps://teapawt.org/t.co/TQGv11scaJ\n▼詳細はこちら\nhttps://teapawt.org/t.co/hfpC8RvBzr\n#ReoNa",
       "links": []
     }
   ],
