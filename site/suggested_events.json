@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T01:26:13.092586+00:00",
+  "generatedAt": "2026-12-12T01:24:42.600697+00:00",
   "sourceFile": "site/discovered.json",
   "existingEventCount": 5,
   "announcementCount": 10,
@@ -22,8 +22,7 @@
   },
   "dateStatusStatistics": {
     "未來": 13,
-    "已過期": 45,
-    "今天": 2
+    "已過期": 47
   },
   "dateYearStatistics": {
     "explicitYear": 32,
@@ -102,7 +101,7 @@
           "yearInferred": false,
           "yearCorrectedByExplicitDate": false,
           "role": "影片或節目公開日",
-          "dateStatus": "今天",
+          "dateStatus": "已過期",
           "context": "ReoNa × 傘村トータ「あの頃死んでしまわなくてよかった」-Lyric Video-\n2026年12月11日(金)22:00 YouTubeプレミア公開",
           "sourceLine": "2026年12月11日(金)22:00 YouTubeプレミア公開",
           "sectionHeading": "ReoNa × 傘村トータ「あの頃死んでしまわなくてよかった」-Lyric Video-"
@@ -198,7 +197,7 @@
           "yearInferred": true,
           "yearCorrectedByExplicitDate": true,
           "role": "影片或節目公開日",
-          "dateStatus": "今天",
+          "dateStatus": "已過期",
           "context": "▼キャンペーン詳細ページ\nさらに、12月11日(金)22:00より、ReoNa公式YouTubeチャンネルにて「あの頃死んでしまわなくてよかった」のリリックビデオがプレミア公開されることも決定しました。",
           "sourceLine": "さらに、12月11日(金)22:00より、ReoNa公式YouTubeチャンネルにて「あの頃死んでしまわなくてよかった」のリリックビデオがプレミア公開されることも決定しました。",
           "sectionHeading": "▼キャンペーン詳細ページ"
