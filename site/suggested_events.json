@@ -1,37 +1,64 @@
 {
-  "generatedAt": "2026-12-19T00:49:25.655595+00:00",
+  "generatedAt": "2026-12-20T00:43:28.865371+00:00",
   "sourceFile": "site/discovered.json",
   "existingEventCount": 5,
   "announcementCount": 30,
   "candidateCount": 30,
   "categoryStatistics": {
-    "音樂作品及發售": 14,
+    "公開活動及合作演出": 3,
+    "音樂作品及發售": 13,
     "未分類": 4,
     "線上直播及配信": 4,
-    "公開活動及合作演出": 1,
-    "周邊商品及特典": 1,
     "演唱會及 Live": 5,
     "粉絲俱樂部活動": 1
   },
   "dateRoleStatistics": {
-    "報名或預約期間": 14,
+    "音樂作品發售日": 25,
+    "報名或預約期間": 13,
     "用途待確認": 6,
-    "音樂作品發售日": 26,
     "影片或節目公開日": 3,
     "活動日期": 9,
-    "通知或聯絡期限": 1,
-    "特典或販售日期": 9
+    "通知或聯絡期限": 1
   },
   "dateStatusStatistics": {
-    "已過期": 40,
-    "未來": 28
+    "今天": 4,
+    "已過期": 30,
+    "未來": 23
   },
   "dateYearStatistics": {
-    "explicitYear": 31,
-    "inferredYear": 37,
-    "correctedByExplicitDate": 6
+    "explicitYear": 28,
+    "inferredYear": 29,
+    "correctedByExplicitDate": 4
   },
   "candidates": [
+    {
+      "id": "suggest-bcf1d9505241",
+      "title": "【開催延期のご案内】ReoNa 12thシングル「Amore」発売記念リリースイベント",
+      "categorySuggestion": "公開活動及合作演出",
+      "categoryBasis": "標題判斷",
+      "dateCandidates": [
+        {
+          "date": "2026-12-20",
+          "originalText": "12月20日",
+          "yearInferred": true,
+          "yearCorrectedByExplicitDate": false,
+          "role": "音樂作品發售日",
+          "dateStatus": "今天",
+          "context": "明日12月20日(日)に「都内某所」にて開催を予定していた「ReoNa 12thシングル『Amore』発売記念リリースイベント」ですが、ReoNaの喉の不調により、万全の状態でパフォーマンスをお届けすることが困難であると判断し、関係各所と協議を重ねた結果、本公演の開催を再延期させていただくこととなりました。",
+          "sourceLine": "明日12月20日(日)に「都内某所」にて開催を予定していた「ReoNa 12thシングル『Amore』発売記念リリースイベント」ですが、ReoNaの喉の不調により、万全の状態でパフォーマンスをお届けすることが困難であると判断し、関係各所と協議を重ねた結果、本公演の開催を再延期させていただくこととなりました。",
+          "sectionHeading": ""
+        }
+      ],
+      "publicationDate": "2026.12.19",
+      "sourceTitle": "2026.12.19\nINFO\nN E W\n【開催延期のご案内】ReoNa 12thシングル「Amore」発売記念リリースイベント",
+      "sourceUrl": "https://www.sonymusic.co.jp/artist/ReoNa/info/589526",
+      "source": "Sony Music",
+      "contentStatus": "success",
+      "existingEventMatches": [],
+      "reviewStatus": "待人工確認",
+      "contentPreview": "明日12月20日(日)に「都内某所」にて開催を予定していた「ReoNa 12thシングル『Amore』発売記念リリースイベント」ですが、ReoNaの喉の不調により、万全の状態でパフォーマンスをお届けすることが困難であると判断し、関係各所と協議を重ねた結果、本公演の開催を再延期させていただくこととなりました。\n\n直前のご案内となりましたことを、楽しみにお待ちいただいていた皆様に深くお詫び申し上げます。\nなお、当イベントの振替に関する詳細は、決定次第、後日公式SNSにてご案内申し上げます。\n何卒よろしくお願いいたします。",
+      "links": []
+    },
     {
       "id": "suggest-3325eb276bb1",
       "title": "ReoNa「ALIEN！」Pre-add / Pre-saveキャンペーン決定！！",
@@ -417,7 +444,7 @@
           "yearInferred": false,
           "yearCorrectedByExplicitDate": false,
           "role": "活動日期",
-          "dateStatus": "未來",
+          "dateStatus": "今天",
           "context": "★2026年12月20日(日)",
           "sourceLine": "★2026年12月20日(日)",
           "sectionHeading": ""
@@ -538,152 +565,31 @@
       ]
     },
     {
-      "id": "suggest-618a3627fc12",
-      "title": "「ReoNa Concert Tour 2026 “De:TOUR -静脈-“」開催記念、ReoNa ANIME & GAME SONG BEST ALBUM 『ハロー、アンハッピー』会場予約特典決定。",
-      "categorySuggestion": "周邊商品及特典",
+      "id": "suggest-3e10d53d32ed",
+      "title": "【お知らせ】\n明日12/20（日）に開催を予定しておりました\nReoNa 12th Single『Amore』発売記念リリースイベントにつきまして\nReoNaの喉の不調により、万全の状態でパフォーマンスをお届けすることが困難であると判断し、関係各所と協議を重ねた結果、本公演の開催…",
+      "categorySuggestion": "公開活動及合作演出",
       "categoryBasis": "標題判斷",
       "dateCandidates": [
         {
-          "date": "2026-10-03",
-          "originalText": "10/3",
+          "date": "2026-12-20",
+          "originalText": "12/20",
           "yearInferred": true,
           "yearCorrectedByExplicitDate": false,
           "role": "活動日期",
-          "dateStatus": "已過期",
-          "context": "2/3発売 ReoNa ANIME & GAME SONG BEST ALBUM 『ハロー、アンハッピー』ご予約特典\n10/3(土)より開催される、「ReoNa Concert Tour 2026 “De:TOUR -静脈-“」の会場にて、",
-          "sourceLine": "10/3(土)より開催される、「ReoNa Concert Tour 2026 “De:TOUR -静脈-“」の会場にて、",
-          "sectionHeading": ""
-        },
-        {
-          "date": "2026-10-03",
-          "originalText": "10/3",
-          "yearInferred": true,
-          "yearCorrectedByExplicitDate": false,
-          "role": "特典或販售日期",
-          "dateStatus": "已過期",
-          "context": "10/3(土)より開催される、「ReoNa Concert Tour 2026 “De:TOUR -静脈-“」の開催を記念して、各会場のCDブースにてReoNa ANIME & GAME SONG BEST ALBUM 『ハロー、アンハッピー』会場予約特典が決定しました。",
-          "sourceLine": "10/3(土)より開催される、「ReoNa Concert Tour 2026 “De:TOUR -静脈-“」の開催を記念して、各会場のCDブースにてReoNa ANIME & GAME SONG BEST ALBUM 『ハロー、アンハッピー』会場予約特典が決定しました。",
-          "sectionHeading": ""
-        },
-        {
-          "date": "2026-10-04",
-          "originalText": "2026年10月4日",
-          "yearInferred": false,
-          "yearCorrectedByExplicitDate": false,
-          "role": "報名或預約期間",
-          "dateStatus": "已過期",
-          "context": "会場限定の特典となりますので、是非チェックしてください!\n※「ReoNa Concert Tour 2026 \"De:TOUR -静脈-\" 会場限定特典」付きカートからのご予約が対象となります。Sony Music Shopの通常カートには付与されませんのでご注意ください。\nご予約期間:~2026年10月4日(日) 12:59まで",
-          "sourceLine": "ご予約期間:~2026年10月4日(日) 12:59まで",
-          "sectionHeading": "会場限定の特典となりますので、是非チェックしてください!"
-        },
-        {
-          "date": "2026-10-04",
-          "originalText": "10/4",
-          "yearInferred": true,
-          "yearCorrectedByExplicitDate": true,
-          "role": "特典或販售日期",
-          "dateStatus": "已過期",
-          "context": "会場限定の特典となりますので、是非チェックしてください!\n10/4(日) 浦安市文化会館 大ホール(千葉) 13:00~15:30",
-          "sourceLine": "10/4(日) 浦安市文化会館 大ホール(千葉) 13:00~15:30",
-          "sectionHeading": "会場限定の特典となりますので、是非チェックしてください!"
-        },
-        {
-          "date": "2026-10-20",
-          "originalText": "10/20",
-          "yearInferred": true,
-          "yearCorrectedByExplicitDate": false,
-          "role": "特典或販售日期",
-          "dateStatus": "已過期",
-          "context": "会場限定の特典となりますので、是非チェックしてください!\n10/20(火) 福岡国際会議場(福岡) 14:00~17:30",
-          "sourceLine": "10/20(火) 福岡国際会議場(福岡) 14:00~17:30",
-          "sectionHeading": "会場限定の特典となりますので、是非チェックしてください!"
-        },
-        {
-          "date": "2026-10-24",
-          "originalText": "10/24",
-          "yearInferred": true,
-          "yearCorrectedByExplicitDate": false,
-          "role": "特典或販售日期",
-          "dateStatus": "已過期",
-          "context": "会場限定の特典となりますので、是非チェックしてください!\n10/24(土) 神戸国際会館(兵庫) 13:00~16:30",
-          "sourceLine": "10/24(土) 神戸国際会館(兵庫) 13:00~16:30",
-          "sectionHeading": "会場限定の特典となりますので、是非チェックしてください!"
-        },
-        {
-          "date": "2026-10-29",
-          "originalText": "10/29",
-          "yearInferred": true,
-          "yearCorrectedByExplicitDate": false,
-          "role": "特典或販售日期",
-          "dateStatus": "已過期",
-          "context": "会場限定の特典となりますので、是非チェックしてください!\n10/29(木) LINE CUBE SHIBUYA OPEN(東京) 13:00~17:00",
-          "sourceLine": "10/29(木) LINE CUBE SHIBUYA OPEN(東京) 13:00~17:00",
-          "sectionHeading": "会場限定の特典となりますので、是非チェックしてください!"
-        },
-        {
-          "date": "2026-11-23",
-          "originalText": "11/23",
-          "yearInferred": true,
-          "yearCorrectedByExplicitDate": false,
-          "role": "特典或販售日期",
-          "dateStatus": "已過期",
-          "context": "会場限定の特典となりますので、是非チェックしてください!\n11/23(月・祝) トークネットホール仙台(仙台市民会館)大ホール(宮城) 14:00~16:30",
-          "sourceLine": "11/23(月・祝) トークネットホール仙台(仙台市民会館)大ホール(宮城) 14:00~16:30",
-          "sectionHeading": "会場限定の特典となりますので、是非チェックしてください!"
-        },
-        {
-          "date": "2026-12-05",
-          "originalText": "12/5",
-          "yearInferred": true,
-          "yearCorrectedByExplicitDate": false,
-          "role": "特典或販售日期",
-          "dateStatus": "已過期",
-          "context": "会場限定の特典となりますので、是非チェックしてください!\n12/5(土) Niterra日本特殊陶業市民会館 フォレストホール(愛知) 14:00~16:30",
-          "sourceLine": "12/5(土) Niterra日本特殊陶業市民会館 フォレストホール(愛知) 14:00~16:30",
-          "sectionHeading": "会場限定の特典となりますので、是非チェックしてください!"
-        },
-        {
-          "date": "2026-12-10",
-          "originalText": "12/10",
-          "yearInferred": true,
-          "yearCorrectedByExplicitDate": false,
-          "role": "特典或販售日期",
-          "dateStatus": "已過期",
-          "context": "会場限定の特典となりますので、是非チェックしてください!\n12/10(木) 札幌市教育文化会館 大ホール(北海道) 15:00~17:30",
-          "sourceLine": "12/10(木) 札幌市教育文化会館 大ホール(北海道) 15:00~17:30",
-          "sectionHeading": "会場限定の特典となりますので、是非チェックしてください!"
-        },
-        {
-          "date": "2027-02-03",
-          "originalText": "2/3",
-          "yearInferred": true,
-          "yearCorrectedByExplicitDate": true,
-          "role": "特典或販售日期",
-          "dateStatus": "未來",
-          "context": "2/3発売 ReoNa ANIME & GAME SONG BEST ALBUM 『ハロー、アンハッピー』ご予約特典",
-          "sourceLine": "2/3発売 ReoNa ANIME & GAME SONG BEST ALBUM 『ハロー、アンハッピー』ご予約特典",
-          "sectionHeading": ""
-        },
-        {
-          "date": "2027-02-03",
-          "originalText": "2027年2月3日",
-          "yearInferred": false,
-          "yearCorrectedByExplicitDate": false,
-          "role": "音樂作品發售日",
-          "dateStatus": "未來",
-          "context": "会場限定の特典となりますので、是非チェックしてください!\nご予約期間:~2026年10月4日(日) 12:59まで\n■2027年2月3日(水)発売ReoNa ANIME & GAME SONG BEST ALBUM 『ハロー、アンハッピー』",
-          "sourceLine": "■2027年2月3日(水)発売ReoNa ANIME & GAME SONG BEST ALBUM 『ハロー、アンハッピー』",
-          "sectionHeading": "会場限定の特典となりますので、是非チェックしてください!"
+          "dateStatus": "今天",
+          "context": "【お知らせ】\n明日12/20(日)に開催を予定しておりました",
+          "sourceLine": "明日12/20(日)に開催を予定しておりました",
+          "sectionHeading": "【お知らせ】"
         }
       ],
-      "publicationDate": "2026.10.03",
-      "sourceTitle": "2026.10.03\nINFO\n「ReoNa Concert Tour 2026 “De:TOUR -静脈-“」開催記念、ReoNa ANIME & GAME SONG BEST ALBUM 『ハロー、アンハッピー』会場予約特典決定。",
-      "sourceUrl": "https://www.sonymusic.co.jp/artist/ReoNa/info/587340",
-      "source": "Sony Music",
+      "publicationDate": "2026-12-19",
+      "sourceTitle": "【お知らせ】\n明日12/20（日）に開催を予定しておりました\nReoNa 12th Single『Amore』発売記念リリースイベントにつきまして\nReoNaの喉の不調により、万全の状態でパフォーマンスをお届けすることが困難であると判断し、関係各所と協議を重ねた結果、本公演の開催…",
+      "sourceUrl": "https://x.com/ReoNaStaff/status/2134167343718662641",
+      "source": "ReoNaStaff X",
       "contentStatus": "success",
       "existingEventMatches": [],
       "reviewStatus": "待人工確認",
-      "contentPreview": "10/3(土)より開催される、「ReoNa Concert Tour 2026 “De:TOUR -静脈-“」の開催を記念して、各会場のCDブースにてReoNa ANIME & GAME SONG BEST ALBUM 『ハロー、アンハッピー』会場予約特典が決定しました。\n\n以下の参加方法をご確認の上、ぜひご参加ください。\n\n2/3発売 ReoNa ANIME & GAME SONG BEST ALBUM 『ハロー、アンハッピー』ご予約特典\n\n10/3(土)より開催される、「ReoNa Concert Tour 2026 “De:TOUR -静脈-“」の会場にて、\n\nReoNa ANIME & GAME SONG BEST ALBUM 『ハロー、アンハッピー』(5形態いずれか)をご予約された方に、それぞれ形態別絵柄の会場予約特典をプレゼントいたします!\n\n会場限定の特典となりますので、是非チェックしてください!\n\n※10/3(土)浦安市文化会館 大ホールにご来場いただいたお客様には、終演後に配布のBEST ALBUMのフライヤーに掲載のQRコードからSony Music Shopにて商",
+      "contentPreview": "【お知らせ】\n明日12/20(日)に開催を予定しておりました\nReoNa 12th Single『Amore』発売記念リリースイベントにつきまして\nReoNaの喉の不調により、万全の状態でパフォーマンスをお届けすることが困難であると判断し、関係各所と協議を重ねた結果、本公演の開催を再延期させていただくこととなりました。\n楽しみにお待ちいただいていた皆様に深くお詫び申し上げます。\nなお、当イベントの振替に関する詳細は決定次第ご案内申し上げます。\n▼詳細はこちら\nhttps://teapawt.org/t.co/znHUuZ8X0t\n#ReoNa\n#ReoNa_Amore",
       "links": []
     },
     {
@@ -1052,7 +958,7 @@
           "yearInferred": true,
           "yearCorrectedByExplicitDate": false,
           "role": "報名或預約期間",
-          "dateStatus": "未來",
+          "dateStatus": "今天",
           "context": "\\\\ ReoNa 初のアリーナ2days公演開催! //\n受付期間:12/20(日)23:59まで",
           "sourceLine": "受付期間:12/20(日)23:59まで",
           "sectionHeading": "\\\\ ReoNa 初のアリーナ2days公演開催! //"
@@ -1342,34 +1248,6 @@
       "existingEventMatches": [],
       "reviewStatus": "待人工確認",
       "contentPreview": "【配信】\nReoNa「あの頃死んでしまわなくてよかった」\nダウンロードキャンペーン開催!\n各ダウンロードストアにて、「あの頃死んでしまわなくてよかった」をご購入いただいた方全員に「ReoNaオリジナル待受画像」をプレゼント!\n▼応募期間\n12/16(水)23:59まで\n▼先行配信はこちら\nhttps://teapawt.org/t.co/U77KvcH4Xt\n▼詳細はこちら\nhttps://teapawt.org/t.co/zrafTQjwNv\n#ReoNa\n#ReoNa_BEST #ReoNaベスト\n#あの頃死んでしまわなくてよかった",
-      "links": []
-    },
-    {
-      "id": "suggest-fbb4ee2a6521",
-      "title": "【配信】\n/⋰\n ReoNa\n「あの頃死んでしまわなくてよかった」\n 先行配信中！！\n\\ ⋱\n\n▼DL / STはこちら\nhttps://t.co/U77KvcGx7V\n\n「あの頃死んでしまわなくてよかった」は\n2027/2/3（水）発売\nReoNa ANIME & GAME S…",
-      "categorySuggestion": "音樂作品及發售",
-      "categoryBasis": "標題判斷",
-      "dateCandidates": [
-        {
-          "date": "2027-02-03",
-          "originalText": "2027/2/3",
-          "yearInferred": false,
-          "yearCorrectedByExplicitDate": false,
-          "role": "音樂作品發售日",
-          "dateStatus": "未來",
-          "context": "「あの頃死んでしまわなくてよかった」は\n2027/2/3(水)発売",
-          "sourceLine": "2027/2/3(水)発売",
-          "sectionHeading": "「あの頃死んでしまわなくてよかった」は"
-        }
-      ],
-      "publicationDate": "2026-12-11",
-      "sourceTitle": "【配信】\n/⋰\n ReoNa\n「あの頃死んでしまわなくてよかった」\n 先行配信中！！\n\\ ⋱\n\n▼DL / STはこちら\nhttps://t.co/U77KvcGx7V\n\n「あの頃死んでしまわなくてよかった」は\n2027/2/3（水）発売\nReoNa ANIME & GAME S…",
-      "sourceUrl": "https://x.com/ReoNaStaff/status/2131382242148593716",
-      "source": "ReoNaStaff X",
-      "contentStatus": "success",
-      "existingEventMatches": [],
-      "reviewStatus": "待人工確認",
-      "contentPreview": "【配信】\n/⋰\nReoNa\n「あの頃死んでしまわなくてよかった」\n先行配信中!!\n\\ ⋱\n▼DL / STはこちら\nhttps://teapawt.org/t.co/U77KvcGx7V\n「あの頃死んでしまわなくてよかった」は\n2027/2/3(水)発売\nReoNa ANIME & GAME SONG BEST ALBUM\n『ハロー、アンハッピー -青-』に収録されます!\n#ReoNa\n#ReoNa_BEST #ReoNaベスト\n#あの頃死んでしまわなくてよかった",
       "links": []
     }
   ],
