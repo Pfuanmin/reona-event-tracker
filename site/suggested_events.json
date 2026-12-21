@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-20T00:43:28.865371+00:00",
+  "generatedAt": "2026-12-21T01:12:50.437036+00:00",
   "sourceFile": "site/discovered.json",
   "existingEventCount": 5,
   "announcementCount": 30,
   "candidateCount": 30,
   "categoryStatistics": {
     "公開活動及合作演出": 3,
-    "音樂作品及發售": 13,
+    "音樂作品及發售": 12,
     "未分類": 4,
     "線上直播及配信": 4,
-    "演唱會及 Live": 5,
+    "演唱會及 Live": 6,
     "粉絲俱樂部活動": 1
   },
   "dateRoleStatistics": {
@@ -17,16 +17,15 @@
     "報名或預約期間": 13,
     "用途待確認": 6,
     "影片或節目公開日": 3,
-    "活動日期": 9,
+    "活動日期": 11,
     "通知或聯絡期限": 1
   },
   "dateStatusStatistics": {
-    "今天": 4,
-    "已過期": 30,
-    "未來": 23
+    "已過期": 34,
+    "未來": 25
   },
   "dateYearStatistics": {
-    "explicitYear": 28,
+    "explicitYear": 30,
     "inferredYear": 29,
     "correctedByExplicitDate": 4
   },
@@ -43,7 +42,7 @@
           "yearInferred": true,
           "yearCorrectedByExplicitDate": false,
           "role": "音樂作品發售日",
-          "dateStatus": "今天",
+          "dateStatus": "已過期",
           "context": "明日12月20日(日)に「都内某所」にて開催を予定していた「ReoNa 12thシングル『Amore』発売記念リリースイベント」ですが、ReoNaの喉の不調により、万全の状態でパフォーマンスをお届けすることが困難であると判断し、関係各所と協議を重ねた結果、本公演の開催を再延期させていただくこととなりました。",
           "sourceLine": "明日12月20日(日)に「都内某所」にて開催を予定していた「ReoNa 12thシングル『Amore』発売記念リリースイベント」ですが、ReoNaの喉の不調により、万全の状態でパフォーマンスをお届けすることが困難であると判断し、関係各所と協議を重ねた結果、本公演の開催を再延期させていただくこととなりました。",
           "sectionHeading": ""
@@ -444,7 +443,7 @@
           "yearInferred": false,
           "yearCorrectedByExplicitDate": false,
           "role": "活動日期",
-          "dateStatus": "今天",
+          "dateStatus": "已過期",
           "context": "★2026年12月20日(日)",
           "sourceLine": "★2026年12月20日(日)",
           "sectionHeading": ""
@@ -565,6 +564,56 @@
       ]
     },
     {
+      "id": "suggest-eb3840d75827",
+      "title": "【#ReoNa_ぴあアリ】\n📢プレリザーブ・プレリクエスト先行は本日23:59まで！\n\n＼\\ ReoNa 初のアリーナ2days公演開催！ /／\nReoNa ANIME & GAME スーパーベストコンサート\n“ハロー、アンハッピー” at 横浜 ぴあアリーナMM\n\n🟦2027/…",
+      "categorySuggestion": "演唱會及 Live",
+      "categoryBasis": "標題判斷",
+      "dateCandidates": [
+        {
+          "date": "2026-12-20",
+          "originalText": "12/20",
+          "yearInferred": true,
+          "yearCorrectedByExplicitDate": false,
+          "role": "報名或預約期間",
+          "dateStatus": "已過期",
+          "context": "\\\\ ReoNa 初のアリーナ2days公演開催! //\n受付期間:12/20(日)23:59まで",
+          "sourceLine": "受付期間:12/20(日)23:59まで",
+          "sectionHeading": "\\\\ ReoNa 初のアリーナ2days公演開催! //"
+        },
+        {
+          "date": "2027-03-06",
+          "originalText": "2027/3/6",
+          "yearInferred": false,
+          "yearCorrectedByExplicitDate": false,
+          "role": "活動日期",
+          "dateStatus": "未來",
+          "context": "\\\\ ReoNa 初のアリーナ2days公演開催! //\n🟦2027/3/6(土)",
+          "sourceLine": "🟦2027/3/6(土)",
+          "sectionHeading": "\\\\ ReoNa 初のアリーナ2days公演開催! //"
+        },
+        {
+          "date": "2027-03-07",
+          "originalText": "2027/3/7",
+          "yearInferred": false,
+          "yearCorrectedByExplicitDate": false,
+          "role": "活動日期",
+          "dateStatus": "未來",
+          "context": "\\\\ ReoNa 初のアリーナ2days公演開催! //\n🟥2027/3/7(日)",
+          "sourceLine": "🟥2027/3/7(日)",
+          "sectionHeading": "\\\\ ReoNa 初のアリーナ2days公演開催! //"
+        }
+      ],
+      "publicationDate": "2026-12-20",
+      "sourceTitle": "【#ReoNa_ぴあアリ】\n📢プレリザーブ・プレリクエスト先行は本日23:59まで！\n\n＼\\ ReoNa 初のアリーナ2days公演開催！ /／\nReoNa ANIME & GAME スーパーベストコンサート\n“ハロー、アンハッピー” at 横浜 ぴあアリーナMM\n\n🟦2027/…",
+      "sourceUrl": "https://x.com/ReoNaStaff/status/2134604734845857821",
+      "source": "ReoNaStaff X",
+      "contentStatus": "success",
+      "existingEventMatches": [],
+      "reviewStatus": "待人工確認",
+      "contentPreview": "【#ReoNa_ぴあアリ】\n📢プレリザーブ・プレリクエスト先行は本日23:59まで!\n\\\\ ReoNa 初のアリーナ2days公演開催! //\nReoNa ANIME & GAME スーパーベストコンサート\n“ハロー、アンハッピー” at 横浜 ぴあアリーナMM\n🟦2027/3/6(土)\nハロー、アンハッピー ー青ー 〜逃げて逢おうね〜\n🟥2027/3/7(日)\nハロー、アンハッピー ー赤ー 〜やっぱり人が好き〜\n▼プレリザーブ2次先行\nhttps://teapawt.org/t.co/AQVxUbdvEN\n受付期間:12/20(日)23:59まで\n▼プレリクエスト3次先行\nhttps://teapawt.org/t.co/V6w3SltYoW\n受付期間:12/20(日)23:59まで\n#ReoNa\n#ReoNa_BEST\n#ReoNaベスト",
+      "links": []
+    },
+    {
       "id": "suggest-3e10d53d32ed",
       "title": "【お知らせ】\n明日12/20（日）に開催を予定しておりました\nReoNa 12th Single『Amore』発売記念リリースイベントにつきまして\nReoNaの喉の不調により、万全の状態でパフォーマンスをお届けすることが困難であると判断し、関係各所と協議を重ねた結果、本公演の開催…",
       "categorySuggestion": "公開活動及合作演出",
@@ -576,7 +625,7 @@
           "yearInferred": true,
           "yearCorrectedByExplicitDate": false,
           "role": "活動日期",
-          "dateStatus": "今天",
+          "dateStatus": "已過期",
           "context": "【お知らせ】\n明日12/20(日)に開催を予定しておりました",
           "sourceLine": "明日12/20(日)に開催を予定しておりました",
           "sectionHeading": "【お知らせ】"
@@ -958,7 +1007,7 @@
           "yearInferred": true,
           "yearCorrectedByExplicitDate": false,
           "role": "報名或預約期間",
-          "dateStatus": "今天",
+          "dateStatus": "已過期",
           "context": "\\\\ ReoNa 初のアリーナ2days公演開催! //\n受付期間:12/20(日)23:59まで",
           "sourceLine": "受付期間:12/20(日)23:59まで",
           "sectionHeading": "\\\\ ReoNa 初のアリーナ2days公演開催! //"
@@ -1220,34 +1269,6 @@
       "existingEventMatches": [],
       "reviewStatus": "待人工確認",
       "contentPreview": "【#ReoNa_ぴあアリ】\n\\\\ ReoNa 初のアリーナ2days公演開催! //\nReoNa ANIME & GAME スーパーベストコンサート\n“ハロー、アンハッピー” at 横浜 ぴあアリーナMM\n🟦2027/3/6(土)\nハロー、アンハッピー ー青ー 〜逃げて逢おうね〜\n🟥2027/3/7(日)\nハロー、アンハッピー ー赤ー 〜やっぱり人が好き〜\n▼アニメイト3次先行\nhttps://teapawt.org/t.co/F4Syrh28j8\n受付期間:12/14(月)23:59まで\n#ReoNa\n#ReoNa_BEST\n#ReoNaベスト",
-      "links": []
-    },
-    {
-      "id": "suggest-30a4d3263b44",
-      "title": "【配信】\nReoNa「あの頃死んでしまわなくてよかった」\nダウンロードキャンペーン開催！\n\n各ダウンロードストアにて、「あの頃死んでしまわなくてよかった」をご購入いただいた方全員に「ReoNaオリジナル待受画像」をプレゼント！\n\n▼応募期間\n12/16（水）23:59まで\n\n▼先…",
-      "categorySuggestion": "音樂作品及發售",
-      "categoryBasis": "正文判斷",
-      "dateCandidates": [
-        {
-          "date": "2026-12-16",
-          "originalText": "12/16",
-          "yearInferred": true,
-          "yearCorrectedByExplicitDate": false,
-          "role": "報名或預約期間",
-          "dateStatus": "已過期",
-          "context": "▼応募期間\n12/16(水)23:59まで",
-          "sourceLine": "12/16(水)23:59まで",
-          "sectionHeading": "▼応募期間"
-        }
-      ],
-      "publicationDate": "2026-12-11",
-      "sourceTitle": "【配信】\nReoNa「あの頃死んでしまわなくてよかった」\nダウンロードキャンペーン開催！\n\n各ダウンロードストアにて、「あの頃死んでしまわなくてよかった」をご購入いただいた方全員に「ReoNaオリジナル待受画像」をプレゼント！\n\n▼応募期間\n12/16（水）23:59まで\n\n▼先…",
-      "sourceUrl": "https://x.com/ReoNaStaff/status/2131386016632316157",
-      "source": "ReoNaStaff X",
-      "contentStatus": "success",
-      "existingEventMatches": [],
-      "reviewStatus": "待人工確認",
-      "contentPreview": "【配信】\nReoNa「あの頃死んでしまわなくてよかった」\nダウンロードキャンペーン開催!\n各ダウンロードストアにて、「あの頃死んでしまわなくてよかった」をご購入いただいた方全員に「ReoNaオリジナル待受画像」をプレゼント!\n▼応募期間\n12/16(水)23:59まで\n▼先行配信はこちら\nhttps://teapawt.org/t.co/U77KvcH4Xt\n▼詳細はこちら\nhttps://teapawt.org/t.co/zrafTQjwNv\n#ReoNa\n#ReoNa_BEST #ReoNaベスト\n#あの頃死んでしまわなくてよかった",
       "links": []
     }
   ],
