@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-23T00:51:16.391201+00:00",
+  "generatedAt": "2026-12-24T00:50:08.112077+00:00",
   "sourceFile": "site/discovered.json",
   "existingEventCount": 5,
   "announcementCount": 30,
   "candidateCount": 30,
   "categoryStatistics": {
-    "周邊商品及特典": 2,
+    "周邊商品及特典": 3,
     "公開活動及合作演出": 2,
     "音樂作品及發售": 7,
     "未分類": 2,
     "線上直播及配信": 1,
-    "演唱會及 Live": 2,
-    "粉絲俱樂部活動": 14
+    "粉絲俱樂部活動": 13,
+    "演唱會及 Live": 2
   },
   "dateRoleStatistics": {
-    "報名或預約期間": 12,
+    "報名或預約期間": 15,
     "音樂作品發售日": 14,
-    "用途待確認": 9,
+    "用途待確認": 6,
     "影片或節目公開日": 2,
-    "活動日期": 9,
+    "活動日期": 6,
     "通知或聯絡期限": 1
   },
   "dateStatusStatistics": {
-    "已過期": 29,
-    "未來": 18
+    "已過期": 25,
+    "未來": 19
   },
   "dateYearStatistics": {
-    "explicitYear": 31,
-    "inferredYear": 16,
-    "correctedByExplicitDate": 6
+    "explicitYear": 29,
+    "inferredYear": 15,
+    "correctedByExplicitDate": 3
   },
   "candidates": [
     {
@@ -44,9 +44,9 @@
           "yearCorrectedByExplicitDate": false,
           "role": "報名或預約期間",
           "dateStatus": "已過期",
-          "context": "●FC会員受付期間[大馬3.1]\n12/22(火)21:00 〜 27/1/4(日)23:59",
+          "context": "●FC会員受付期間\n12/22(火)21:00 〜 27/1/4(日)23:59",
           "sourceLine": "12/22(火)21:00 〜 27/1/4(日)23:59",
-          "sectionHeading": "●FC会員受付期間[大馬3.1]"
+          "sectionHeading": "●FC会員受付期間"
         }
       ],
       "publicationDate": "2026.12.22",
@@ -56,7 +56,7 @@
       "contentStatus": "success",
       "existingEventMatches": [],
       "reviewStatus": "待人工確認",
-      "contentPreview": "「ReoNa ANIME & GAME スーパーベストコンサート “ハロー、アンハッピー” at 横浜ぴあアリーナMM」 を記念して、記念グッズの販売が決定いたしました。\n数量限定での販売となり、ReoNaオフィシャルファンクラブ「ふあんくらぶ」にて注文受付を実施いたします。\nこの機会をお見逃しなく!\n\n【注意事項】\n・ReoNaオフィシャルファンクラブ「ふあんくらぶ」会員の方が対象となります。\n・準備数に達した場合、注文受付期間内であってもご注文の受付を終了させていただくことがございます。\n・一度受付を終了した商品でも、状況により予告なく販売を再開させていただく場合がございます。\n・販売状況等により、後日、受付対象を拡大して販売を実施する場合がございます。なお、現時点での実施は未定となりますので、あらかじめご了承ください。\n・本記念グッズは、「各会場限定 スペシャルステッカー」 のプレゼント対象外となります。予めご了承ください。\n\n●FC会員受付期間[大馬3.1]\n12/22(火)21:00 〜 27/1/4(日)23:59\n\n●FC会員受付URL\nhttps://reonafc.c",
+      "contentPreview": "「ReoNa ANIME & GAME スーパーベストコンサート “ハロー、アンハッピー” at 横浜ぴあアリーナMM」 を記念して、記念グッズの販売が決定いたしました。\n数量限定での販売となり、ReoNaオフィシャルファンクラブ「ふあんくらぶ」にて注文受付を実施いたします。\nこの機会をお見逃しなく!\n\n【注意事項】\n・ReoNaオフィシャルファンクラブ「ふあんくらぶ」会員の方が対象となります。\n・準備数に達した場合、注文受付期間内であってもご注文の受付を終了させていただくことがございます。\n・一度受付を終了した商品でも、状況により予告なく販売を再開させていただく場合がございます。\n・販売状況等により、後日、受付対象を拡大して販売を実施する場合がございます。なお、現時点での実施は未定となりますので、あらかじめご了承ください。\n・本記念グッズは、「各会場限定 スペシャルステッカー」 のプレゼント対象外となります。予めご了承ください。\n\n●FC会員受付期間\n12/22(火)21:00 〜 27/1/4(日)23:59\n\n●FC会員受付URL\nhttps://reonafc.com/good",
       "links": [
         {
           "text": "https://reonafc.com/goods/",
@@ -178,7 +178,7 @@
         }
       ],
       "publicationDate": "2026.12.17",
-      "sourceTitle": "2026.12.17\nINFO\nN E W\n「あの頃死んでしまわなくてよかった」Spotify Canvasシェアキャンペーン開催決定！",
+      "sourceTitle": "2026.12.17\nINFO\n「あの頃死んでしまわなくてよかった」Spotify Canvasシェアキャンペーン開催決定！",
       "sourceUrl": "https://www.sonymusic.co.jp/artist/ReoNa/info/589461",
       "source": "Sony Music",
       "contentStatus": "success",
@@ -553,6 +553,90 @@
           "url": "https://ReoNa.lnk.to/WakeMeUp"
         }
       ]
+    },
+    {
+      "id": "suggest-a213b3c5fced",
+      "title": "【 #ふあんくらぶ 】\n📢クリスマスプレゼント企画の応募締切は本日23:59まで！\n\n.˚‧🎄┈┈┈┈*:🔔:*┈┈┈┈☃️·˚.\n#ReoNa オフィシャルFC「ふあんくらぶ」会員限定生配信\nベストアルバム発売記念\nアンハッピークリスマスふあんパーティー2026\n.˚‧🎄┈┈┈…",
+      "categorySuggestion": "粉絲俱樂部活動",
+      "categoryBasis": "標題判斷",
+      "dateCandidates": [
+        {
+          "date": "2026-12-23",
+          "originalText": "12/23",
+          "yearInferred": true,
+          "yearCorrectedByExplicitDate": false,
+          "role": "報名或預約期間",
+          "dateStatus": "已過期",
+          "context": "クリスマスプレゼント企画の応募は\n本日12/23(水)23:59までです!",
+          "sourceLine": "本日12/23(水)23:59までです!",
+          "sectionHeading": "クリスマスプレゼント企画の応募は"
+        }
+      ],
+      "publicationDate": "2026-12-23",
+      "sourceTitle": "【 #ふあんくらぶ 】\n📢クリスマスプレゼント企画の応募締切は本日23:59まで！\n\n.˚‧🎄┈┈┈┈*:🔔:*┈┈┈┈☃️·˚.\n#ReoNa オフィシャルFC「ふあんくらぶ」会員限定生配信\nベストアルバム発売記念\nアンハッピークリスマスふあんパーティー2026\n.˚‧🎄┈┈┈…",
+      "sourceUrl": "https://x.com/ReoNaStaff/status/2135691901701427406",
+      "source": "ReoNaStaff X",
+      "contentStatus": "success",
+      "existingEventMatches": [],
+      "reviewStatus": "待人工確認",
+      "contentPreview": "【 #ふあんくらぶ 】\n📢クリスマスプレゼント企画の応募締切は本日23:59まで!\n. ̊‧🎄┈┈┈┈*:🔔:*┈┈┈┈☃️· ̊.\n#ReoNa オフィシャルFC「ふあんくらぶ」会員限定生配信\nベストアルバム発売記念\nアンハッピークリスマスふあんパーティー2026\n. ̊‧🎄┈┈┈┈*:🔔:*┈┈┈┈☃️· ̊.\nクリスマスプレゼント企画の応募は\n本日12/23(水)23:59までです!\nキーワードと必要事項記入の上ご応募ください!\n※キーワードをSNSで拡散する行為はお控えください\nhttps://teapawt.org/t.co/wzvJASc0Na\n#ふあんなまはいしん",
+      "links": []
+    },
+    {
+      "id": "suggest-860b23927a9c",
+      "title": "【お知らせ】\n「ReoNa ANIME & GAME スーパーベストコンサート “ハロー、アンハッピー” at ぴあアリーナMM」開催記念グッズ販売！\n〜＊〜〜〜〜〜〜〜〜〜〜\nハロー、アンハッピー記念\n“Hello, UnHAPPY”\nシルバー925ネックレス\n（シリアルナンバ…",
+      "categorySuggestion": "周邊商品及特典",
+      "categoryBasis": "標題判斷",
+      "dateCandidates": [
+        {
+          "date": "2027-01-04",
+          "originalText": "2027/1/4",
+          "yearInferred": false,
+          "yearCorrectedByExplicitDate": false,
+          "role": "報名或預約期間",
+          "dateStatus": "未來",
+          "context": "▼受付期間\n〜 2027/1/4(日)23:59",
+          "sourceLine": "〜 2027/1/4(日)23:59",
+          "sectionHeading": "▼受付期間"
+        }
+      ],
+      "publicationDate": "2026-12-23",
+      "sourceTitle": "【お知らせ】\n「ReoNa ANIME & GAME スーパーベストコンサート “ハロー、アンハッピー” at ぴあアリーナMM」開催記念グッズ販売！\n〜＊〜〜〜〜〜〜〜〜〜〜\nハロー、アンハッピー記念\n“Hello, UnHAPPY”\nシルバー925ネックレス\n（シリアルナンバ…",
+      "sourceUrl": "https://x.com/ReoNaStaff/status/2135676801229988016",
+      "source": "ReoNaStaff X",
+      "contentStatus": "success",
+      "existingEventMatches": [],
+      "reviewStatus": "待人工確認",
+      "contentPreview": "【お知らせ】\n「ReoNa ANIME & GAME スーパーベストコンサート “ハロー、アンハッピー” at ぴあアリーナMM」開催記念グッズ販売!\n〜*〜〜〜〜〜〜〜〜〜〜\nハロー、アンハッピー記念\n“Hello, UnHAPPY”\nシルバー925ネックレス\n(シリアルナンバー入り)\n〜〜〜〜〜〜〜〜〜〜〜*〜\n数量限定での販売となり、\nReoNaオフィシャルFC「ふあんくらぶ」にて注文受付中!\nぜひチェックしてください!\n▼受付はこちら\nhttps://teapawt.org/t.co/l0M458d6iW\n▼受付期間\n〜 2027/1/4(日)23:59\n▼詳細はこちら\nhttps://teapawt.org/t.co/nQB4UQJ8Ls\n#ReoNa\n#ReoNa_ぴあアリ",
+      "links": []
+    },
+    {
+      "id": "suggest-1909b34be287",
+      "title": "【 #ふあんくらぶ 】\n.˚‧🎄┈┈┈┈*:🔔:*┈┈┈┈☃️·˚.\n#ReoNa オフィシャルFC「ふあんくらぶ」会員限定生配信\nベストアルバム発売記念\nアンハッピークリスマスふあんパーティー2026\n.˚‧🎄┈┈┈┈*:🔔:*┈┈┈┈☃️·˚.\n\nご視聴いただいたみなさまあり…",
+      "categorySuggestion": "粉絲俱樂部活動",
+      "categoryBasis": "標題判斷",
+      "dateCandidates": [
+        {
+          "date": "2026-12-23",
+          "originalText": "12/23",
+          "yearInferred": true,
+          "yearCorrectedByExplicitDate": false,
+          "role": "報名或預約期間",
+          "dateStatus": "已過期",
+          "context": "クリスマスプレゼント企画の応募は\n本日12/23(水)23:59までです!",
+          "sourceLine": "本日12/23(水)23:59までです!",
+          "sectionHeading": "クリスマスプレゼント企画の応募は"
+        }
+      ],
+      "publicationDate": "2026-12-23",
+      "sourceTitle": "【 #ふあんくらぶ 】\n.˚‧🎄┈┈┈┈*:🔔:*┈┈┈┈☃️·˚.\n#ReoNa オフィシャルFC「ふあんくらぶ」会員限定生配信\nベストアルバム発売記念\nアンハッピークリスマスふあんパーティー2026\n.˚‧🎄┈┈┈┈*:🔔:*┈┈┈┈☃️·˚.\n\nご視聴いただいたみなさまあり…",
+      "sourceUrl": "https://x.com/ReoNaStaff/status/2135616398164713683",
+      "source": "ReoNaStaff X",
+      "contentStatus": "success",
+      "existingEventMatches": [],
+      "reviewStatus": "待人工確認",
+      "contentPreview": "【 #ふあんくらぶ 】\n. ̊‧🎄┈┈┈┈*:🔔:*┈┈┈┈☃️· ̊.\n#ReoNa オフィシャルFC「ふあんくらぶ」会員限定生配信\nベストアルバム発売記念\nアンハッピークリスマスふあんパーティー2026\n. ̊‧🎄┈┈┈┈*:🔔:*┈┈┈┈☃️· ̊.\nご視聴いただいたみなさまありがとうございました!\nクリスマスプレゼント企画の応募は\n本日12/23(水)23:59までです!\nキーワードと必要事項記入の上ご応募ください!\n※キーワードをSNSで拡散する行為はお控えください\nhttps://teapawt.org/t.co/wzvJAScyCI\n#ふあんなまはいしん",
+      "links": []
     },
     {
       "id": "suggest-7189de5b6937",
@@ -1026,123 +1110,6 @@
       "existingEventMatches": [],
       "reviewStatus": "待人工確認",
       "contentPreview": "【 #ふあんくらぶ 生配信!】\n📢生配信スタートです!\n\\#ReoNa オフィシャルFC「ふあんくらぶ」会員限定生配信/\n*. ̊‧o‧┈┈┈┈┈┈┈┈┈‧o· ̊.*\n12/22(火)20:00〜\nーーーーーーーーーー\nベストアルバム発売記念\nアンハッピークリスマス\nふあんパーティー2026!\n*. ̊‧o‧┈┈┈┈┈┈┈┈┈‧o· ̊.*\n▼視聴はこちらから\nhttps://teapawt.org/t.co/wzvJAScyCI\n※アーカイブの配信はございません。\n#ふあんなまはいしん",
-      "links": []
-    },
-    {
-      "id": "suggest-f580076ad9b1",
-      "title": "【 #ふあんくらぶ 】\n📢まもなく！20:00〜 「ふあんくらぶ」会員限定生配信！\n　アーカイブの配信はございませんのでお見逃しなく！\n\n＼#ReoNa オフィシャルFC「ふあんくらぶ」会員限定生配信／\n＊.˚‧º‧┈┈┈┈┈┈┈┈┈‧º·˚.＊\n　　   12/22（火）20:…",
-      "categorySuggestion": "粉絲俱樂部活動",
-      "categoryBasis": "標題判斷",
-      "dateCandidates": [
-        {
-          "date": "2026-12-22",
-          "originalText": "2026/12/22",
-          "yearInferred": false,
-          "yearCorrectedByExplicitDate": false,
-          "role": "活動日期",
-          "dateStatus": "已過期",
-          "context": "▼開催日時\n2026/12/22(火)20:00〜 予定",
-          "sourceLine": "2026/12/22(火)20:00〜 予定",
-          "sectionHeading": "▼開催日時"
-        },
-        {
-          "date": "2026-12-22",
-          "originalText": "12/22",
-          "yearInferred": true,
-          "yearCorrectedByExplicitDate": true,
-          "role": "用途待確認",
-          "dateStatus": "已過期",
-          "context": "【 #ふあんくらぶ 】\n12/22(火)20:00〜",
-          "sourceLine": "12/22(火)20:00〜",
-          "sectionHeading": "【 #ふあんくらぶ 】"
-        }
-      ],
-      "publicationDate": "2026-12-22",
-      "sourceTitle": "【 #ふあんくらぶ 】\n📢まもなく！20:00〜 「ふあんくらぶ」会員限定生配信！\n　アーカイブの配信はございませんのでお見逃しなく！\n\n＼#ReoNa オフィシャルFC「ふあんくらぶ」会員限定生配信／\n＊.˚‧º‧┈┈┈┈┈┈┈┈┈‧º·˚.＊\n　　   12/22（火）20:…",
-      "sourceUrl": "https://x.com/ReoNaStaff/status/2135327032770728122",
-      "source": "ReoNaStaff X",
-      "contentStatus": "success",
-      "existingEventMatches": [],
-      "reviewStatus": "待人工確認",
-      "contentPreview": "【 #ふあんくらぶ 】\n📢まもなく!20:00〜 「ふあんくらぶ」会員限定生配信!\nアーカイブの配信はございませんのでお見逃しなく!\n\\#ReoNa オフィシャルFC「ふあんくらぶ」会員限定生配信/\n*. ̊‧o‧┈┈┈┈┈┈┈┈┈‧o· ̊.*\n12/22(火)20:00〜\nーーーーーーーーーー\nベストアルバム発売記念\nアンハッピークリスマス\nふあんパーティー2026開催!\n*. ̊‧o‧┈┈┈┈┈┈┈┈┈‧o· ̊.*\n▼視聴はこちらから\nhttps://teapawt.org/t.co/wzvJASc0Na\nトークやミニライブなど内容盛りだくさん!\n当日生配信をご覧いただいた方限定のプレゼント企画も...?\n▼開催日時\n2026/12/22(火)20:00〜 予定\n※アーカイブの配信はございません。\n#ふあんなまはいしん",
-      "links": []
-    },
-    {
-      "id": "suggest-9d0a801d9a00",
-      "title": "【 #ふあんくらぶ 】\n📢本日20:00〜「ふあんくらぶ」会員限定生配信！\n\n＼#ReoNa オフィシャルFC「ふあんくらぶ」会員限定生配信／\n＊.˚‧º‧┈┈┈┈┈┈┈┈┈‧º·˚.＊\n　　   12/22（火）20:00〜\n         ーーーーーーーーーー\n      …",
-      "categorySuggestion": "粉絲俱樂部活動",
-      "categoryBasis": "標題判斷",
-      "dateCandidates": [
-        {
-          "date": "2026-12-22",
-          "originalText": "2026/12/22",
-          "yearInferred": false,
-          "yearCorrectedByExplicitDate": false,
-          "role": "活動日期",
-          "dateStatus": "已過期",
-          "context": "▼開催日時\n2026/12/22(火)20:00〜 予定",
-          "sourceLine": "2026/12/22(火)20:00〜 予定",
-          "sectionHeading": "▼開催日時"
-        },
-        {
-          "date": "2026-12-22",
-          "originalText": "12/22",
-          "yearInferred": true,
-          "yearCorrectedByExplicitDate": true,
-          "role": "用途待確認",
-          "dateStatus": "已過期",
-          "context": "【 #ふあんくらぶ 】\n12/22(火)20:00〜",
-          "sourceLine": "12/22(火)20:00〜",
-          "sectionHeading": "【 #ふあんくらぶ 】"
-        }
-      ],
-      "publicationDate": "2026-12-22",
-      "sourceTitle": "【 #ふあんくらぶ 】\n📢本日20:00〜「ふあんくらぶ」会員限定生配信！\n\n＼#ReoNa オフィシャルFC「ふあんくらぶ」会員限定生配信／\n＊.˚‧º‧┈┈┈┈┈┈┈┈┈‧º·˚.＊\n　　   12/22（火）20:00〜\n         ーーーーーーーーーー\n      …",
-      "sourceUrl": "https://x.com/ReoNaStaff/status/2135299323441115484",
-      "source": "ReoNaStaff X",
-      "contentStatus": "success",
-      "existingEventMatches": [],
-      "reviewStatus": "待人工確認",
-      "contentPreview": "【 #ふあんくらぶ 】\n📢本日20:00〜「ふあんくらぶ」会員限定生配信!\n\\#ReoNa オフィシャルFC「ふあんくらぶ」会員限定生配信/\n*. ̊‧o‧┈┈┈┈┈┈┈┈┈‧o· ̊.*\n12/22(火)20:00〜\nーーーーーーーーーー\nベストアルバム発売記念\nアンハッピークリスマス\nふあんパーティー2026開催!\n*. ̊‧o‧┈┈┈┈┈┈┈┈┈‧o· ̊.*\n▼視聴はこちらから\nhttps://teapawt.org/t.co/wzvJASc0Na\nトークやミニライブなど内容盛りだくさん!\n当日生配信をご覧いただいた方限定のプレゼント企画も...?\n▼開催日時\n2026/12/22(火)20:00〜 予定\n※アーカイブの配信はございません。\n#ふあんなまはいしん",
-      "links": []
-    },
-    {
-      "id": "suggest-974c3c49f68c",
-      "title": "【 #ふあんくらぶ 】\n📢視聴用ページを公開しました！\n\n＼#ReoNa オフィシャルFC「ふあんくらぶ」会員限定生配信／\n＊.˚‧º‧┈┈┈┈┈┈┈┈┈‧º·˚.＊\n　　   12/22（火）20:00〜\n　　 ーーーーーーーーーー\n   　ベストアルバム発売記念\n   　アン…",
-      "categorySuggestion": "粉絲俱樂部活動",
-      "categoryBasis": "標題判斷",
-      "dateCandidates": [
-        {
-          "date": "2026-12-22",
-          "originalText": "2026/12/22",
-          "yearInferred": false,
-          "yearCorrectedByExplicitDate": false,
-          "role": "活動日期",
-          "dateStatus": "已過期",
-          "context": "▼開催日時\n2026/12/22(火)20:00〜 予定",
-          "sourceLine": "2026/12/22(火)20:00〜 予定",
-          "sectionHeading": "▼開催日時"
-        },
-        {
-          "date": "2026-12-22",
-          "originalText": "12/22",
-          "yearInferred": true,
-          "yearCorrectedByExplicitDate": true,
-          "role": "用途待確認",
-          "dateStatus": "已過期",
-          "context": "【 #ふあんくらぶ 】\n12/22(火)20:00〜",
-          "sourceLine": "12/22(火)20:00〜",
-          "sectionHeading": "【 #ふあんくらぶ 】"
-        }
-      ],
-      "publicationDate": "2026-12-22",
-      "sourceTitle": "【 #ふあんくらぶ 】\n📢視聴用ページを公開しました！\n\n＼#ReoNa オフィシャルFC「ふあんくらぶ」会員限定生配信／\n＊.˚‧º‧┈┈┈┈┈┈┈┈┈‧º·˚.＊\n　　   12/22（火）20:00〜\n　　 ーーーーーーーーーー\n   　ベストアルバム発売記念\n   　アン…",
-      "sourceUrl": "https://x.com/ReoNaStaff/status/2135208726835737022",
-      "source": "ReoNaStaff X",
-      "contentStatus": "success",
-      "existingEventMatches": [],
-      "reviewStatus": "待人工確認",
-      "contentPreview": "【 #ふあんくらぶ 】\n📢視聴用ページを公開しました!\n\\#ReoNa オフィシャルFC「ふあんくらぶ」会員限定生配信/\n*. ̊‧o‧┈┈┈┈┈┈┈┈┈‧o· ̊.*\n12/22(火)20:00〜\nーーーーーーーーーー\nベストアルバム発売記念\nアンハッピークリスマス\nふあんパーティー2026開催!\n*. ̊‧o‧┈┈┈┈┈┈┈┈┈‧o· ̊.*\n▼視聴はこちらから\nhttps://teapawt.org/t.co/wzvJAScyCI\nトークやミニライブなど内容盛りだくさん!\n当日生配信をご覧いただいた方限定のプレゼント企画も...?\n▼開催日時\n2026/12/22(火)20:00〜 予定\n※アーカイブの配信はございません。\n#ふあんなまはいしん",
       "links": []
     }
   ],
