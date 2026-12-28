@@ -1,31 +1,35 @@
 {
-  "generatedAt": "2026-12-27T00:47:20.146680+00:00",
+  "generatedAt": "2026-12-28T05:39:04.811234+00:00",
   "sourceFile": "site/discovered.json",
   "existingEventCount": 5,
-  "announcementCount": 10,
-  "candidateCount": 10,
+  "announcementCount": 30,
+  "candidateCount": 30,
   "categoryStatistics": {
-    "周邊商品及特典": 1,
+    "周邊商品及特典": 3,
     "公開活動及合作演出": 2,
-    "音樂作品及發售": 5,
-    "未分類": 1,
-    "線上直播及配信": 1
+    "音樂作品及發售": 8,
+    "未分類": 6,
+    "線上直播及配信": 1,
+    "粉絲俱樂部活動": 4,
+    "演唱會及 Live": 6
   },
   "dateRoleStatistics": {
-    "報名或預約期間": 7,
-    "音樂作品發售日": 8,
-    "用途待確認": 4,
+    "報名或預約期間": 14,
+    "音樂作品發售日": 14,
+    "用途待確認": 16,
     "影片或節目公開日": 2,
-    "活動日期": 2,
-    "通知或聯絡期限": 1
+    "活動日期": 14,
+    "通知或聯絡期限": 1,
+    "特典或販售日期": 1
   },
   "dateStatusStatistics": {
-    "已過期": 17,
-    "未來": 7
+    "已過期": 28,
+    "未來": 31,
+    "今天": 3
   },
   "dateYearStatistics": {
-    "explicitYear": 16,
-    "inferredYear": 8,
+    "explicitYear": 41,
+    "inferredYear": 21,
     "correctedByExplicitDate": 3
   },
   "candidates": [
@@ -551,6 +555,787 @@
           "url": "https://ReoNa.lnk.to/WakeMeUp"
         }
       ]
+    },
+    {
+      "id": "suggest-c3b601d1e43c",
+      "title": "【#ReoNa_BEST #ReoNaベスト】\n📣本日21:00よりPart.1公開！\n═════════════════\n　　　　　　 #ReoNa\n  ANIME & GAME SONG BEST ALBUM\n  『ハロー、アンハッピー』発売記念\n「ReoNa ONE-MAN…",
+      "categorySuggestion": "音樂作品及發售",
+      "categoryBasis": "標題判斷",
+      "dateCandidates": [
+        {
+          "date": "2026-12-28",
+          "originalText": "12/28",
+          "yearInferred": true,
+          "yearCorrectedByExplicitDate": false,
+          "role": "用途待確認",
+          "dateStatus": "今天",
+          "context": "【Part.1】\n期間 》12/28(月)21:00〜2027/1/1(金)23:59",
+          "sourceLine": "期間 》12/28(月)21:00〜2027/1/1(金)23:59",
+          "sectionHeading": "【Part.1】"
+        },
+        {
+          "date": "2027-01-01",
+          "originalText": "2027/1/1",
+          "yearInferred": false,
+          "yearCorrectedByExplicitDate": false,
+          "role": "用途待確認",
+          "dateStatus": "未來",
+          "context": "【Part.1】\n期間 》12/28(月)21:00〜2027/1/1(金)23:59",
+          "sourceLine": "期間 》12/28(月)21:00〜2027/1/1(金)23:59",
+          "sectionHeading": "【Part.1】"
+        },
+        {
+          "date": "2027-01-02",
+          "originalText": "2027/1/2",
+          "yearInferred": false,
+          "yearCorrectedByExplicitDate": false,
+          "role": "用途待確認",
+          "dateStatus": "未來",
+          "context": "【Part.2】\n期間 》2027/1/2(土)21:00~2027/1/6(水)23:59",
+          "sourceLine": "期間 》2027/1/2(土)21:00~2027/1/6(水)23:59",
+          "sectionHeading": "【Part.2】"
+        },
+        {
+          "date": "2027-01-06",
+          "originalText": "2027/1/6",
+          "yearInferred": false,
+          "yearCorrectedByExplicitDate": false,
+          "role": "用途待確認",
+          "dateStatus": "未來",
+          "context": "【Part.2】\n期間 》2027/1/2(土)21:00~2027/1/6(水)23:59",
+          "sourceLine": "期間 》2027/1/2(土)21:00~2027/1/6(水)23:59",
+          "sectionHeading": "【Part.2】"
+        }
+      ],
+      "publicationDate": "2026-12-28",
+      "sourceTitle": "【#ReoNa_BEST #ReoNaベスト】\n📣本日21:00よりPart.1公開！\n═════════════════\n　　　　　　 #ReoNa\n  ANIME & GAME SONG BEST ALBUM\n  『ハロー、アンハッピー』発売記念\n「ReoNa ONE-MAN…",
+      "sourceUrl": "https://x.com/ReoNaStaff/status/2137398223040045112",
+      "source": "ReoNaStaff X",
+      "contentStatus": "success",
+      "existingEventMatches": [],
+      "reviewStatus": "待人工確認",
+      "contentPreview": "【#ReoNa_BEST #ReoNaベスト】\n📣本日21:00よりPart.1公開!\n═════════════════\n#ReoNa\nANIME & GAME SONG BEST ALBUM\n『ハロー、アンハッピー』発売記念\n「ReoNa ONE-MAN Concert \"Birth 2024”」\n\\ ライブ映像 期間限定公開決定🎥 /\n═════════════════\n🎥YouTubeにて期間限定公開!\n【Part.1】\nhttps://teapawt.org/t.co/NpsKczXmFd\n期間 》12/28(月)21:00〜2027/1/1(金)23:59\n– – – – – – – – – – – – – – – – – – – – – –\n【Part.2】\nhttps://teapawt.org/t.co/fGJeysfs3x\n期間 》2027/1/2(土)21:00~2027/1/6(水)23:59",
+      "links": []
+    },
+    {
+      "id": "suggest-da1025635ab6",
+      "title": "【 #ふあんくらぶ 】\n「ReoNa ANIME & GAME スーパーベストコンサート “ハロー、アンハッピー” at ぴあアリーナMM」開催記念グッズ注文受付中！\n〜＊〜〜〜〜〜〜〜〜〜〜\nハロー、アンハッピー記念\n“Hello, UnHAPPY” シルバー925ネックレス\n…",
+      "categorySuggestion": "粉絲俱樂部活動",
+      "categoryBasis": "標題判斷",
+      "dateCandidates": [
+        {
+          "date": "2027-01-04",
+          "originalText": "2027/1/4",
+          "yearInferred": false,
+          "yearCorrectedByExplicitDate": false,
+          "role": "活動日期",
+          "dateStatus": "未來",
+          "context": "「ReoNa ANIME & GAME スーパーベストコンサート “ハロー、アンハッピー” at ぴあアリーナMM」開催記念グッズ注文受付中!\n2027/1/4(月)23:59まで!",
+          "sourceLine": "2027/1/4(月)23:59まで!",
+          "sectionHeading": "「ReoNa ANIME & GAME スーパーベストコンサート “ハロー、アンハッピー” at ぴあアリーナMM」開催記念グッズ注文受付中!"
+        }
+      ],
+      "publicationDate": "2026-12-27",
+      "sourceTitle": "【 #ふあんくらぶ 】\n「ReoNa ANIME & GAME スーパーベストコンサート “ハロー、アンハッピー” at ぴあアリーナMM」開催記念グッズ注文受付中！\n〜＊〜〜〜〜〜〜〜〜〜〜\nハロー、アンハッピー記念\n“Hello, UnHAPPY” シルバー925ネックレス\n…",
+      "sourceUrl": "https://x.com/ReoNaStaff/status/2137164098001408220",
+      "source": "ReoNaStaff X",
+      "contentStatus": "success",
+      "existingEventMatches": [],
+      "reviewStatus": "待人工確認",
+      "contentPreview": "【 #ふあんくらぶ 】\n「ReoNa ANIME & GAME スーパーベストコンサート “ハロー、アンハッピー” at ぴあアリーナMM」開催記念グッズ注文受付中!\n〜*〜〜〜〜〜〜〜〜〜〜\nハロー、アンハッピー記念\n“Hello, UnHAPPY” シルバー925ネックレス\n(シリアルナンバー入り)\n〜〜〜〜〜〜〜〜〜〜〜*〜\nReoNaオフィシャルFC「ふあんくらぶ」にて数量限定での注文受付中!\nぜひチェックしてください!\n▼受付はこちら\nhttps://teapawt.org/t.co/l0M458cyto\n2027/1/4(月)23:59まで!\n▼詳細はこちら\nhttps://teapawt.org/t.co/nQB4UQIAVU\n#ReoNa\n#ReoNa_ぴあアリ",
+      "links": []
+    },
+    {
+      "id": "suggest-aa4a5c88162b",
+      "title": "【#ReoNa_ぴあアリ】\n＼\\ ReoNa 初のアリーナ2days公演開催！ /／\nReoNa ANIME & GAME スーパーベストコンサート\n“ハロー、アンハッピー” at 横浜 ぴあアリーナMM\n\n🟦2027/3/6（土）\nハロー、アンハッピー ｰ青ｰ 〜逃げて逢おうね…",
+      "categorySuggestion": "演唱會及 Live",
+      "categoryBasis": "標題判斷",
+      "dateCandidates": [
+        {
+          "date": "2027-01-07",
+          "originalText": "2027/1/7",
+          "yearInferred": false,
+          "yearCorrectedByExplicitDate": false,
+          "role": "報名或預約期間",
+          "dateStatus": "未來",
+          "context": "\\\\ ReoNa 初のアリーナ2days公演開催! //\n受付期間:2027/1/7(木)23:59まで",
+          "sourceLine": "受付期間:2027/1/7(木)23:59まで",
+          "sectionHeading": "\\\\ ReoNa 初のアリーナ2days公演開催! //"
+        },
+        {
+          "date": "2027-03-06",
+          "originalText": "2027/3/6",
+          "yearInferred": false,
+          "yearCorrectedByExplicitDate": false,
+          "role": "活動日期",
+          "dateStatus": "未來",
+          "context": "\\\\ ReoNa 初のアリーナ2days公演開催! //\n🟦2027/3/6(土)",
+          "sourceLine": "🟦2027/3/6(土)",
+          "sectionHeading": "\\\\ ReoNa 初のアリーナ2days公演開催! //"
+        },
+        {
+          "date": "2027-03-07",
+          "originalText": "2027/3/7",
+          "yearInferred": false,
+          "yearCorrectedByExplicitDate": false,
+          "role": "活動日期",
+          "dateStatus": "未來",
+          "context": "\\\\ ReoNa 初のアリーナ2days公演開催! //\n🟥2027/3/7(日)",
+          "sourceLine": "🟥2027/3/7(日)",
+          "sectionHeading": "\\\\ ReoNa 初のアリーナ2days公演開催! //"
+        }
+      ],
+      "publicationDate": "2026-12-27",
+      "sourceTitle": "【#ReoNa_ぴあアリ】\n＼\\ ReoNa 初のアリーナ2days公演開催！ /／\nReoNa ANIME & GAME スーパーベストコンサート\n“ハロー、アンハッピー” at 横浜 ぴあアリーナMM\n\n🟦2027/3/6（土）\nハロー、アンハッピー ｰ青ｰ 〜逃げて逢おうね…",
+      "sourceUrl": "https://x.com/ReoNaStaff/status/2137156558526001183",
+      "source": "ReoNaStaff X",
+      "contentStatus": "success",
+      "existingEventMatches": [],
+      "reviewStatus": "待人工確認",
+      "contentPreview": "【#ReoNa_ぴあアリ】\n\\\\ ReoNa 初のアリーナ2days公演開催! //\nReoNa ANIME & GAME スーパーベストコンサート\n“ハロー、アンハッピー” at 横浜 ぴあアリーナMM\n🟦2027/3/6(土)\nハロー、アンハッピー ー青ー 〜逃げて逢おうね〜\n🟥2027/3/7(日)\nハロー、アンハッピー ー赤ー 〜やっぱり人が好き〜\n▼イープラス先行\nhttps://teapawt.org/t.co/s3JptWh4ul\n受付期間:2027/1/7(木)23:59まで\n#ReoNa\n#ReoNa_BEST\n#ReoNaベスト",
+      "links": []
+    },
+    {
+      "id": "suggest-7d17188d6ad7",
+      "title": "【配信】\n〜〜〜〜〜〜〜〜〜〜〜\nReoNa「ALIEN！」\n1/8（金）0:00先行配信！\n〜〜〜〜〜〜〜〜〜〜〜\nPre-add / Pre-saveキャンペーン実施中！\n事前登録いただいた方に「ReoNa オリジナル待受画像」プレゼント！\n\n▼キャンペーンはこちら\nhttp…",
+      "categorySuggestion": "音樂作品及發售",
+      "categoryBasis": "標題判斷",
+      "dateCandidates": [
+        {
+          "date": "2026-01-08",
+          "originalText": "1/8",
+          "yearInferred": true,
+          "yearCorrectedByExplicitDate": false,
+          "role": "音樂作品發售日",
+          "dateStatus": "已過期",
+          "context": "ReoNa「ALIEN!」\n1/8(金)0:00先行配信!",
+          "sourceLine": "1/8(金)0:00先行配信!",
+          "sectionHeading": "ReoNa「ALIEN!」"
+        },
+        {
+          "date": "2026-12-18",
+          "originalText": "2026/12/18",
+          "yearInferred": false,
+          "yearCorrectedByExplicitDate": false,
+          "role": "報名或預約期間",
+          "dateStatus": "已過期",
+          "context": "▼キャンペーン期間\n2026/12/18(金)19:00 ~ 2027/1/7(木)23:59",
+          "sourceLine": "2026/12/18(金)19:00 ~ 2027/1/7(木)23:59",
+          "sectionHeading": "▼キャンペーン期間"
+        },
+        {
+          "date": "2027-01-07",
+          "originalText": "2027/1/7",
+          "yearInferred": false,
+          "yearCorrectedByExplicitDate": false,
+          "role": "報名或預約期間",
+          "dateStatus": "未來",
+          "context": "▼キャンペーン期間\n2026/12/18(金)19:00 ~ 2027/1/7(木)23:59",
+          "sourceLine": "2026/12/18(金)19:00 ~ 2027/1/7(木)23:59",
+          "sectionHeading": "▼キャンペーン期間"
+        }
+      ],
+      "publicationDate": "2026-12-27",
+      "sourceTitle": "【配信】\n〜〜〜〜〜〜〜〜〜〜〜\nReoNa「ALIEN！」\n1/8（金）0:00先行配信！\n〜〜〜〜〜〜〜〜〜〜〜\nPre-add / Pre-saveキャンペーン実施中！\n事前登録いただいた方に「ReoNa オリジナル待受画像」プレゼント！\n\n▼キャンペーンはこちら\nhttp…",
+      "sourceUrl": "https://x.com/ReoNaStaff/status/2137148998603755588",
+      "source": "ReoNaStaff X",
+      "contentStatus": "success",
+      "existingEventMatches": [],
+      "reviewStatus": "待人工確認",
+      "contentPreview": "【配信】\n〜〜〜〜〜〜〜〜〜〜〜\nReoNa「ALIEN!」\n1/8(金)0:00先行配信!\n〜〜〜〜〜〜〜〜〜〜〜\nPre-add / Pre-saveキャンペーン実施中!\n事前登録いただいた方に「ReoNa オリジナル待受画像」プレゼント!\n▼キャンペーンはこちら\nhttps://teapawt.org/t.co/oA0QwtrVKd\n▼キャンペーン期間\n2026/12/18(金)19:00 ~ 2027/1/7(木)23:59\n▼詳細はこちら\nhttps://teapawt.org/t.co/W2jcf85FCj\n#ReoNa\n#ReoNa_ALIEN\n#ReoNa_BEST #ReoNaベスト",
+      "links": []
+    },
+    {
+      "id": "suggest-29674fd17cb5",
+      "title": "【Movie】\n♪ReoNa「GG」\n（アニメ『ソードアート・オンライン オルタナティブ ガンゲイル・オンラインⅡ』OPテーマ）\n\n▼DL/ST\nhttps://t.co/ImHmEBxxKV\n\n▼Music Video\nhttps://t.co/NWRGD9Ee5y\n\n・°・°…",
+      "categorySuggestion": "未分類",
+      "categoryBasis": "無法判斷",
+      "dateCandidates": [
+        {
+          "date": "2027-02-03",
+          "originalText": "2027/2/3",
+          "yearInferred": false,
+          "yearCorrectedByExplicitDate": false,
+          "role": "音樂作品發售日",
+          "dateStatus": "未來",
+          "context": "『ハロー、アンハッピー -赤- -青-』\n2027/2/3(水) 2タイトル同時発売!",
+          "sourceLine": "2027/2/3(水) 2タイトル同時発売!",
+          "sectionHeading": "『ハロー、アンハッピー -赤- -青-』"
+        }
+      ],
+      "publicationDate": "2026-12-27",
+      "sourceTitle": "【Movie】\n♪ReoNa「GG」\n（アニメ『ソードアート・オンライン オルタナティブ ガンゲイル・オンラインⅡ』OPテーマ）\n\n▼DL/ST\nhttps://t.co/ImHmEBxxKV\n\n▼Music Video\nhttps://t.co/NWRGD9Ee5y\n\n・°・°…",
+      "sourceUrl": "https://x.com/ReoNaStaff/status/2137141453205967194",
+      "source": "ReoNaStaff X",
+      "contentStatus": "success",
+      "existingEventMatches": [],
+      "reviewStatus": "待人工確認",
+      "contentPreview": "【Movie】\n♪ReoNa「GG」\n(アニメ『ソードアート・オンライン オルタナティブ ガンゲイル・オンラインII』OPテーマ)\n▼DL/ST\nhttps://teapawt.org/t.co/ImHmEBxxKV\n▼Music Video\nhttps://teapawt.org/t.co/NWRGD9Ee5y\n・°・°・°・°・°・°・°・°・°・°・°・\n#ReoNa ANIME & GAME SONG BEST ALBUM\n『ハロー、アンハッピー -赤- -青-』\n2027/2/3(水) 2タイトル同時発売!\n♪「GG」は『ハロー、アンハッピー -赤-』に収録!\n・°・°・°・°・°・°・°・°・°・°・°・\n▼ご予約はこちら\nhttps://teapawt.org/t.co/CJTGTzk6rx\n#ReoNa\n#ReoNa_GG\n#ReoNa_BEST\n#ReoNaベスト\n#ReoNa_ぴあアリ\nVideo",
+      "links": [
+        {
+          "text": "Video",
+          "url": "https://teapawt.org/ReoNaStaff/status/2137141453205967194"
+        }
+      ]
+    },
+    {
+      "id": "suggest-e650f722f0a0",
+      "title": "【#ReoNa_BEST #ReoNaベスト】\n═════════════════\n　　　　　　#ReoNa\nANIME & GAME SONG BEST ALBUM\n『ハロー、アンハッピー』発売記念\n「ReoNa ONE-MAN Concert \"Birth 2024”」\n＼ …",
+      "categorySuggestion": "演唱會及 Live",
+      "categoryBasis": "標題判斷",
+      "dateCandidates": [
+        {
+          "date": "2026-12-28",
+          "originalText": "12/28",
+          "yearInferred": true,
+          "yearCorrectedByExplicitDate": false,
+          "role": "用途待確認",
+          "dateStatus": "今天",
+          "context": "【Part.1】\n期間 》12/28(月)21:00〜2027/1/1(金)23:59",
+          "sourceLine": "期間 》12/28(月)21:00〜2027/1/1(金)23:59",
+          "sectionHeading": "【Part.1】"
+        },
+        {
+          "date": "2027-01-01",
+          "originalText": "2027/1/1",
+          "yearInferred": false,
+          "yearCorrectedByExplicitDate": false,
+          "role": "用途待確認",
+          "dateStatus": "未來",
+          "context": "【Part.1】\n期間 》12/28(月)21:00〜2027/1/1(金)23:59",
+          "sourceLine": "期間 》12/28(月)21:00〜2027/1/1(金)23:59",
+          "sectionHeading": "【Part.1】"
+        },
+        {
+          "date": "2027-01-02",
+          "originalText": "2027/1/2",
+          "yearInferred": false,
+          "yearCorrectedByExplicitDate": false,
+          "role": "用途待確認",
+          "dateStatus": "未來",
+          "context": "【Part.2】\n期間 》2027/1/2(土)21:00~2027/1/6(水)23:59",
+          "sourceLine": "期間 》2027/1/2(土)21:00~2027/1/6(水)23:59",
+          "sectionHeading": "【Part.2】"
+        },
+        {
+          "date": "2027-01-06",
+          "originalText": "2027/1/6",
+          "yearInferred": false,
+          "yearCorrectedByExplicitDate": false,
+          "role": "用途待確認",
+          "dateStatus": "未來",
+          "context": "【Part.2】\n期間 》2027/1/2(土)21:00~2027/1/6(水)23:59",
+          "sourceLine": "期間 》2027/1/2(土)21:00~2027/1/6(水)23:59",
+          "sectionHeading": "【Part.2】"
+        }
+      ],
+      "publicationDate": "2026-12-27",
+      "sourceTitle": "【#ReoNa_BEST #ReoNaベスト】\n═════════════════\n　　　　　　#ReoNa\nANIME & GAME SONG BEST ALBUM\n『ハロー、アンハッピー』発売記念\n「ReoNa ONE-MAN Concert \"Birth 2024”」\n＼ …",
+      "sourceUrl": "https://x.com/ReoNaStaff/status/2137126347872854340",
+      "source": "ReoNaStaff X",
+      "contentStatus": "success",
+      "existingEventMatches": [],
+      "reviewStatus": "待人工確認",
+      "contentPreview": "【#ReoNa_BEST #ReoNaベスト】\n═════════════════\n#ReoNa\nANIME & GAME SONG BEST ALBUM\n『ハロー、アンハッピー』発売記念\n「ReoNa ONE-MAN Concert \"Birth 2024”」\n\\ ライブ映像 期間限定公開🎥 /\n═════════════════\n🎥YouTubeにて期間限定公開!\n【Part.1】\nhttps://teapawt.org/t.co/NpsKczWOPF\n期間 》12/28(月)21:00〜2027/1/1(金)23:59\n– – – – – – – – – – – – – – – – – – – – – –\n【Part.2】\nhttps://teapawt.org/t.co/fGJeyseUdZ\n期間 》2027/1/2(土)21:00~2027/1/6(水)23:59",
+      "links": []
+    },
+    {
+      "id": "suggest-d927e92a9922",
+      "title": "【Movie】\n12/26（土）豊洲PITにて開催された「MAGIC HOUR FESTIVAL」に #ReoNa が出演しました！\n\n＜ReoNa with Special BAND＞\nGuitar：Sugi / coldrain\nBass：Kosuke / Knosis\nDr…",
+      "categorySuggestion": "未分類",
+      "categoryBasis": "無法判斷",
+      "dateCandidates": [
+        {
+          "date": "2026-12-26",
+          "originalText": "12/26",
+          "yearInferred": true,
+          "yearCorrectedByExplicitDate": false,
+          "role": "活動日期",
+          "dateStatus": "已過期",
+          "context": "【Movie】\n12/26(土)豊洲PITにて開催された「MAGIC HOUR FESTIVAL」に #ReoNa が出演しました!",
+          "sourceLine": "12/26(土)豊洲PITにて開催された「MAGIC HOUR FESTIVAL」に #ReoNa が出演しました!",
+          "sectionHeading": "【Movie】"
+        }
+      ],
+      "publicationDate": "2026-12-26",
+      "sourceTitle": "【Movie】\n12/26（土）豊洲PITにて開催された「MAGIC HOUR FESTIVAL」に #ReoNa が出演しました！\n\n＜ReoNa with Special BAND＞\nGuitar：Sugi / coldrain\nBass：Kosuke / Knosis\nDr…",
+      "sourceUrl": "https://x.com/ReoNaStaff/status/2136813454954820022",
+      "source": "ReoNaStaff X",
+      "contentStatus": "success",
+      "existingEventMatches": [],
+      "reviewStatus": "待人工確認",
+      "contentPreview": "【Movie】\n12/26(土)豊洲PITにて開催された「MAGIC HOUR FESTIVAL」に #ReoNa が出演しました!\n<ReoNa with Special BAND>\nGuitar:Sugi / coldrain\nBass:Kosuke / Knosis\nDrums:Show / Survive Said The Prophet\nMnp:篠﨑恭一\nDirector & Camera: umihayato\n#survivesaidtheprophet\n#MAGICHOURFESTIVAL\nVideo",
+      "links": [
+        {
+          "text": "Video",
+          "url": "https://teapawt.org/ReoNaStaff/status/2136813454954820022"
+        }
+      ]
+    },
+    {
+      "id": "suggest-127ecb8d6d79",
+      "title": "【#ReoNa_ぴあアリ】\n＼\\ ReoNa 初のアリーナ2days公演開催！ /／\nReoNa ANIME & GAME スーパーベストコンサート\n“ハロー、アンハッピー” at 横浜 ぴあアリーナMM\n\n🟦2027/3/6（土）\nハロー、アンハッピー ｰ青ｰ 〜逃げて逢おうね…",
+      "categorySuggestion": "演唱會及 Live",
+      "categoryBasis": "標題判斷",
+      "dateCandidates": [
+        {
+          "date": "2027-01-07",
+          "originalText": "2027/1/7",
+          "yearInferred": false,
+          "yearCorrectedByExplicitDate": false,
+          "role": "報名或預約期間",
+          "dateStatus": "未來",
+          "context": "\\\\ ReoNa 初のアリーナ2days公演開催! //\n受付期間:2027/1/7(木)23:59まで",
+          "sourceLine": "受付期間:2027/1/7(木)23:59まで",
+          "sectionHeading": "\\\\ ReoNa 初のアリーナ2days公演開催! //"
+        },
+        {
+          "date": "2027-03-06",
+          "originalText": "2027/3/6",
+          "yearInferred": false,
+          "yearCorrectedByExplicitDate": false,
+          "role": "活動日期",
+          "dateStatus": "未來",
+          "context": "\\\\ ReoNa 初のアリーナ2days公演開催! //\n🟦2027/3/6(土)",
+          "sourceLine": "🟦2027/3/6(土)",
+          "sectionHeading": "\\\\ ReoNa 初のアリーナ2days公演開催! //"
+        },
+        {
+          "date": "2027-03-07",
+          "originalText": "2027/3/7",
+          "yearInferred": false,
+          "yearCorrectedByExplicitDate": false,
+          "role": "活動日期",
+          "dateStatus": "未來",
+          "context": "\\\\ ReoNa 初のアリーナ2days公演開催! //\n🟥2027/3/7(日)",
+          "sourceLine": "🟥2027/3/7(日)",
+          "sectionHeading": "\\\\ ReoNa 初のアリーナ2days公演開催! //"
+        }
+      ],
+      "publicationDate": "2026-12-26",
+      "sourceTitle": "【#ReoNa_ぴあアリ】\n＼\\ ReoNa 初のアリーナ2days公演開催！ /／\nReoNa ANIME & GAME スーパーベストコンサート\n“ハロー、アンハッピー” at 横浜 ぴあアリーナMM\n\n🟦2027/3/6（土）\nハロー、アンハッピー ｰ青ｰ 〜逃げて逢おうね…",
+      "sourceUrl": "https://x.com/ReoNaStaff/status/2136804218589552972",
+      "source": "ReoNaStaff X",
+      "contentStatus": "success",
+      "existingEventMatches": [],
+      "reviewStatus": "待人工確認",
+      "contentPreview": "【#ReoNa_ぴあアリ】\n\\\\ ReoNa 初のアリーナ2days公演開催! //\nReoNa ANIME & GAME スーパーベストコンサート\n“ハロー、アンハッピー” at 横浜 ぴあアリーナMM\n🟦2027/3/6(土)\nハロー、アンハッピー ー青ー 〜逃げて逢おうね〜\n🟥2027/3/7(日)\nハロー、アンハッピー ー赤ー 〜やっぱり人が好き〜\n▼イープラス先行\nhttps://teapawt.org/t.co/s3JptWh4ul\n受付期間:2027/1/7(木)23:59まで\n#ReoNa\n#ReoNa_BEST\n#ReoNaベスト\nVideo",
+      "links": [
+        {
+          "text": "Video",
+          "url": "https://teapawt.org/ReoNaStaff/status/2136804218589552972"
+        }
+      ]
+    },
+    {
+      "id": "suggest-8fde1d27714c",
+      "title": "【ライブ】\n本日12/26（土）豊洲PITにて開催「MAGIC HOUR FESTIVAL」に #ReoNa が出演しました！\n\nご来場いただいたみなさまありがとうございました！\n\n＜SET LIST＞\n1. Untitled world\n2. Believer\n3. GG\n4.…",
+      "categorySuggestion": "未分類",
+      "categoryBasis": "無法判斷",
+      "dateCandidates": [
+        {
+          "date": "2026-12-26",
+          "originalText": "12/26",
+          "yearInferred": true,
+          "yearCorrectedByExplicitDate": false,
+          "role": "活動日期",
+          "dateStatus": "已過期",
+          "context": "【ライブ】\n本日12/26(土)豊洲PITにて開催「MAGIC HOUR FESTIVAL」に #ReoNa が出演しました!",
+          "sourceLine": "本日12/26(土)豊洲PITにて開催「MAGIC HOUR FESTIVAL」に #ReoNa が出演しました!",
+          "sectionHeading": "【ライブ】"
+        }
+      ],
+      "publicationDate": "2026-12-26",
+      "sourceTitle": "【ライブ】\n本日12/26（土）豊洲PITにて開催「MAGIC HOUR FESTIVAL」に #ReoNa が出演しました！\n\nご来場いただいたみなさまありがとうございました！\n\n＜SET LIST＞\n1. Untitled world\n2. Believer\n3. GG\n4.…",
+      "sourceUrl": "https://x.com/ReoNaStaff/status/2136801706482581861",
+      "source": "ReoNaStaff X",
+      "contentStatus": "success",
+      "existingEventMatches": [],
+      "reviewStatus": "待人工確認",
+      "contentPreview": "【ライブ】\n本日12/26(土)豊洲PITにて開催「MAGIC HOUR FESTIVAL」に #ReoNa が出演しました!\nご来場いただいたみなさまありがとうございました!\n<SET LIST>\n1. Untitled world\n2. Believer\n3. GG\n4. Amore\n5. Debris\n6. ANIMA\n<ReoNa with Special BAND>\nGuitar:Sugi / coldrain\nBass:Kosuke / Knosis\nDrums:Show / Survive Said The Prophet\nMnp:篠﨑恭一\n#survivesaidtheprophet\n#MAGICHOURFESTIVAL",
+      "links": []
+    },
+    {
+      "id": "suggest-1bfbc0936304",
+      "title": "【ライブ】\n本日12/26（土）豊洲PITにて開催「MAGIC HOUR FESTIVAL」\n#ReoNa は、18:00〜出演いたします！\n\n＜LIVE BAND＞\nGuitar：Sugi / coldrain\nBass：Kosuke / Knosis\nDrums：Show /…",
+      "categorySuggestion": "未分類",
+      "categoryBasis": "無法判斷",
+      "dateCandidates": [
+        {
+          "date": "2026-12-26",
+          "originalText": "12/26",
+          "yearInferred": true,
+          "yearCorrectedByExplicitDate": false,
+          "role": "活動日期",
+          "dateStatus": "已過期",
+          "context": "【ライブ】\n本日12/26(土)豊洲PITにて開催「MAGIC HOUR FESTIVAL」",
+          "sourceLine": "本日12/26(土)豊洲PITにて開催「MAGIC HOUR FESTIVAL」",
+          "sectionHeading": "【ライブ】"
+        }
+      ],
+      "publicationDate": "2026-12-26",
+      "sourceTitle": "【ライブ】\n本日12/26（土）豊洲PITにて開催「MAGIC HOUR FESTIVAL」\n#ReoNa は、18:00〜出演いたします！\n\n＜LIVE BAND＞\nGuitar：Sugi / coldrain\nBass：Kosuke / Knosis\nDrums：Show /…",
+      "sourceUrl": "https://x.com/ReoNaStaff/status/2136658276129685926",
+      "source": "ReoNaStaff X",
+      "contentStatus": "success",
+      "existingEventMatches": [],
+      "reviewStatus": "待人工確認",
+      "contentPreview": "【ライブ】\n本日12/26(土)豊洲PITにて開催「MAGIC HOUR FESTIVAL」\n#ReoNa は、18:00〜出演いたします!\n<LIVE BAND>\nGuitar:Sugi / coldrain\nBass:Kosuke / Knosis\nDrums:Show / Survive Said The Prophet\n#survivesaidtheprophet\n#MAGICHOURFESTIVAL",
+      "links": []
+    },
+    {
+      "id": "suggest-28d4aaa172f2",
+      "title": "【#ReoNa_ぴあアリ】\n＼\\ ReoNa 初のアリーナ2days公演開催！ /／\nReoNa ANIME & GAME スーパーベストコンサート\n“ハロー、アンハッピー” at 横浜 ぴあアリーナMM\n\n🟦2027/3/6（土）\nハロー、アンハッピー ｰ青ｰ 〜逃げて逢おうね…",
+      "categorySuggestion": "演唱會及 Live",
+      "categoryBasis": "標題判斷",
+      "dateCandidates": [
+        {
+          "date": "2027-01-07",
+          "originalText": "2027/1/7",
+          "yearInferred": false,
+          "yearCorrectedByExplicitDate": false,
+          "role": "報名或預約期間",
+          "dateStatus": "未來",
+          "context": "\\\\ ReoNa 初のアリーナ2days公演開催! //\n受付期間:2027/1/7(木)23:59まで",
+          "sourceLine": "受付期間:2027/1/7(木)23:59まで",
+          "sectionHeading": "\\\\ ReoNa 初のアリーナ2days公演開催! //"
+        },
+        {
+          "date": "2027-03-06",
+          "originalText": "2027/3/6",
+          "yearInferred": false,
+          "yearCorrectedByExplicitDate": false,
+          "role": "活動日期",
+          "dateStatus": "未來",
+          "context": "\\\\ ReoNa 初のアリーナ2days公演開催! //\n🟦2027/3/6(土)",
+          "sourceLine": "🟦2027/3/6(土)",
+          "sectionHeading": "\\\\ ReoNa 初のアリーナ2days公演開催! //"
+        },
+        {
+          "date": "2027-03-07",
+          "originalText": "2027/3/7",
+          "yearInferred": false,
+          "yearCorrectedByExplicitDate": false,
+          "role": "活動日期",
+          "dateStatus": "未來",
+          "context": "\\\\ ReoNa 初のアリーナ2days公演開催! //\n🟥2027/3/7(日)",
+          "sourceLine": "🟥2027/3/7(日)",
+          "sectionHeading": "\\\\ ReoNa 初のアリーナ2days公演開催! //"
+        }
+      ],
+      "publicationDate": "2026-12-25",
+      "sourceTitle": "【#ReoNa_ぴあアリ】\n＼\\ ReoNa 初のアリーナ2days公演開催！ /／\nReoNa ANIME & GAME スーパーベストコンサート\n“ハロー、アンハッピー” at 横浜 ぴあアリーナMM\n\n🟦2027/3/6（土）\nハロー、アンハッピー ｰ青ｰ 〜逃げて逢おうね…",
+      "sourceUrl": "https://x.com/ReoNaStaff/status/2136446871572828468",
+      "source": "ReoNaStaff X",
+      "contentStatus": "success",
+      "existingEventMatches": [],
+      "reviewStatus": "待人工確認",
+      "contentPreview": "【#ReoNa_ぴあアリ】\n\\\\ ReoNa 初のアリーナ2days公演開催! //\nReoNa ANIME & GAME スーパーベストコンサート\n“ハロー、アンハッピー” at 横浜 ぴあアリーナMM\n🟦2027/3/6(土)\nハロー、アンハッピー ー青ー 〜逃げて逢おうね〜\n🟥2027/3/7(日)\nハロー、アンハッピー ー赤ー 〜やっぱり人が好き〜\n▼イープラス先行\nhttps://teapawt.org/t.co/s3JptWh4ul\n受付期間:2027/1/7(木)23:59まで\n#ReoNa\n#ReoNa_BEST\n#ReoNaベスト\nVideo",
+      "links": [
+        {
+          "text": "Video",
+          "url": "https://teapawt.org/ReoNaStaff/status/2136446871572828468"
+        }
+      ]
+    },
+    {
+      "id": "suggest-bc86b7981f3a",
+      "title": "【お知らせ】\n「ReoNa ANIME & GAME スーパーベストコンサート “ハロー、アンハッピー” at ぴあアリーナMM」開催記念グッズ販売！\n〜＊〜〜〜〜〜〜〜〜〜〜\nハロー、アンハッピー記念\n　　“Hello, UnHAPPY”\n   シルバー925ネックレス\n （シ…",
+      "categorySuggestion": "周邊商品及特典",
+      "categoryBasis": "標題判斷",
+      "dateCandidates": [
+        {
+          "date": "2027-01-04",
+          "originalText": "2027/1/4",
+          "yearInferred": false,
+          "yearCorrectedByExplicitDate": false,
+          "role": "特典或販售日期",
+          "dateStatus": "未來",
+          "context": "「ReoNa ANIME & GAME スーパーベストコンサート “ハロー、アンハッピー” at ぴあアリーナMM」開催記念グッズ販売!\n2027/1/4(月)23:59まで!",
+          "sourceLine": "2027/1/4(月)23:59まで!",
+          "sectionHeading": "「ReoNa ANIME & GAME スーパーベストコンサート “ハロー、アンハッピー” at ぴあアリーナMM」開催記念グッズ販売!"
+        }
+      ],
+      "publicationDate": "2026-12-25",
+      "sourceTitle": "【お知らせ】\n「ReoNa ANIME & GAME スーパーベストコンサート “ハロー、アンハッピー” at ぴあアリーナMM」開催記念グッズ販売！\n〜＊〜〜〜〜〜〜〜〜〜〜\nハロー、アンハッピー記念\n　　“Hello, UnHAPPY”\n   シルバー925ネックレス\n （シ…",
+      "sourceUrl": "https://x.com/ReoNaStaff/status/2136439322270437712",
+      "source": "ReoNaStaff X",
+      "contentStatus": "success",
+      "existingEventMatches": [],
+      "reviewStatus": "待人工確認",
+      "contentPreview": "【お知らせ】\n「ReoNa ANIME & GAME スーパーベストコンサート “ハロー、アンハッピー” at ぴあアリーナMM」開催記念グッズ販売!\n〜*〜〜〜〜〜〜〜〜〜〜\nハロー、アンハッピー記念\n“Hello, UnHAPPY”\nシルバー925ネックレス\n(シリアルナンバー入り)\n〜〜〜〜〜〜〜〜〜〜〜*〜\nReoNaオフィシャルFC「ふあんくらぶ」にて数量限定での注文受付中!\nぜひチェックしてください!\n▼受付はこちら\nhttps://teapawt.org/t.co/l0M458d6iW\n2027/1/4(月)23:59まで!\n▼詳細はこちら\nhttps://teapawt.org/t.co/nQB4UQJ8Ls\n#ReoNa\n#ReoNa_ぴあアリ",
+      "links": []
+    },
+    {
+      "id": "suggest-d7390053e10c",
+      "title": "【#ReoNa_BEST #ReoNaベスト】\n═══════════════════\n　　  　　　　　#ReoNa\n　  ANIME & GAME SONG BEST ALBUM\n      『ハロー、アンハッピー』発売記念\n「ReoNa ONE-MAN Concert \"B…",
+      "categorySuggestion": "演唱會及 Live",
+      "categoryBasis": "標題判斷",
+      "dateCandidates": [
+        {
+          "date": "2026-12-28",
+          "originalText": "12/28",
+          "yearInferred": true,
+          "yearCorrectedByExplicitDate": false,
+          "role": "用途待確認",
+          "dateStatus": "今天",
+          "context": "【Part.1】\n期間 》12/28(月)21:00〜2027/1/1(金)23:59",
+          "sourceLine": "期間 》12/28(月)21:00〜2027/1/1(金)23:59",
+          "sectionHeading": "【Part.1】"
+        },
+        {
+          "date": "2027-01-01",
+          "originalText": "2027/1/1",
+          "yearInferred": false,
+          "yearCorrectedByExplicitDate": false,
+          "role": "用途待確認",
+          "dateStatus": "未來",
+          "context": "【Part.1】\n期間 》12/28(月)21:00〜2027/1/1(金)23:59",
+          "sourceLine": "期間 》12/28(月)21:00〜2027/1/1(金)23:59",
+          "sectionHeading": "【Part.1】"
+        },
+        {
+          "date": "2027-01-02",
+          "originalText": "2027/1/2",
+          "yearInferred": false,
+          "yearCorrectedByExplicitDate": false,
+          "role": "用途待確認",
+          "dateStatus": "未來",
+          "context": "【Part.2】\n期間 》2027/1/2(土)21:00~2027/1/6(水)23:59",
+          "sourceLine": "期間 》2027/1/2(土)21:00~2027/1/6(水)23:59",
+          "sectionHeading": "【Part.2】"
+        },
+        {
+          "date": "2027-01-06",
+          "originalText": "2027/1/6",
+          "yearInferred": false,
+          "yearCorrectedByExplicitDate": false,
+          "role": "用途待確認",
+          "dateStatus": "未來",
+          "context": "【Part.2】\n期間 》2027/1/2(土)21:00~2027/1/6(水)23:59",
+          "sourceLine": "期間 》2027/1/2(土)21:00~2027/1/6(水)23:59",
+          "sectionHeading": "【Part.2】"
+        }
+      ],
+      "publicationDate": "2026-12-25",
+      "sourceTitle": "【#ReoNa_BEST #ReoNaベスト】\n═══════════════════\n　　  　　　　　#ReoNa\n　  ANIME & GAME SONG BEST ALBUM\n      『ハロー、アンハッピー』発売記念\n「ReoNa ONE-MAN Concert \"B…",
+      "sourceUrl": "https://x.com/ReoNaStaff/status/2136432089939796281",
+      "source": "ReoNaStaff X",
+      "contentStatus": "success",
+      "existingEventMatches": [],
+      "reviewStatus": "待人工確認",
+      "contentPreview": "【#ReoNa_BEST #ReoNaベスト】\n═══════════════════\n#ReoNa\nANIME & GAME SONG BEST ALBUM\n『ハロー、アンハッピー』発売記念\n「ReoNa ONE-MAN Concert \"Birth 2024”」\n\\ ライブ映像 期間限定公開決定🎥 /\n═══════════════════\n🎥YouTubeにて期間限定公開!\n【Part.1】\nhttps://teapawt.org/t.co/NpsKczXmFd\n期間 》12/28(月)21:00〜2027/1/1(金)23:59\n– – – – – – – – – – – – – – – – – – – – – –\n【Part.2】\nhttps://teapawt.org/t.co/fGJeysfs3x\n期間 》2027/1/2(土)21:00~2027/1/6(水)23:59",
+      "links": []
+    },
+    {
+      "id": "suggest-21067679675a",
+      "title": "【 #ふあんくらぶ 】\nℳ𝑒𝓇𝓇𝓎 𝒞𝒽𝓇𝒾𝓈𝓉𝓂𝒶𝓈✩˚｡\n\n#ReoNa オフィシャルFC「ふあんくらぶ」 にて、\n期間限定クリスマスコンテンツを公開中🎄\n\nReoNa からのクリスマスボイスメッセージが届いています！\n公開は本日23:59まで！\nふあんくらぶだけの特別なクリ…",
+      "categorySuggestion": "粉絲俱樂部活動",
+      "categoryBasis": "標題判斷",
+      "dateCandidates": [],
+      "publicationDate": "2026-12-25",
+      "sourceTitle": "【 #ふあんくらぶ 】\nℳ𝑒𝓇𝓇𝓎 𝒞𝒽𝓇𝒾𝓈𝓉𝓂𝒶𝓈✩˚｡\n\n#ReoNa オフィシャルFC「ふあんくらぶ」 にて、\n期間限定クリスマスコンテンツを公開中🎄\n\nReoNa からのクリスマスボイスメッセージが届いています！\n公開は本日23:59まで！\nふあんくらぶだけの特別なクリ…",
+      "sourceUrl": "https://x.com/ReoNaStaff/status/2136402714397647146",
+      "source": "ReoNaStaff X",
+      "contentStatus": "success",
+      "existingEventMatches": [],
+      "reviewStatus": "待人工確認",
+      "contentPreview": "【 #ふあんくらぶ 】\nMerry Christmas✩ ̊。\n#ReoNa オフィシャルFC「ふあんくらぶ」 にて、\n期間限定クリスマスコンテンツを公開中🎄\nReoNa からのクリスマスボイスメッセージが届いています!\n公開は本日23:59まで!\nふあんくらぶだけの特別なクリスマス、ぜひお受け取りください!\nhttps://teapawt.org/t.co/l2kyxDSsPn",
+      "links": []
+    },
+    {
+      "id": "suggest-c259b49c9ccf",
+      "title": "【Movie】\n♪ReoNa「SWEET HURT」\n（TVアニメ『ハッピーシュガーライフ』EDテーマ）\n\n📣期間限定公開は本日23:59まで\n═════════════════\n　　　　　   #ReoNa\n  ANIME & GAME SONG BEST ALBUM\n  『ハ…",
+      "categorySuggestion": "未分類",
+      "categoryBasis": "無法判斷",
+      "dateCandidates": [
+        {
+          "date": "2026-12-18",
+          "originalText": "12/18",
+          "yearInferred": true,
+          "yearCorrectedByExplicitDate": false,
+          "role": "音樂作品發售日",
+          "dateStatus": "已過期",
+          "context": "『ハロー、アンハッピー』発売記念\n期間 》12/18(金)21:00〜12/24(木)23:59",
+          "sourceLine": "期間 》12/18(金)21:00〜12/24(木)23:59",
+          "sectionHeading": "『ハロー、アンハッピー』発売記念"
+        },
+        {
+          "date": "2026-12-24",
+          "originalText": "12/24",
+          "yearInferred": true,
+          "yearCorrectedByExplicitDate": false,
+          "role": "音樂作品發售日",
+          "dateStatus": "已過期",
+          "context": "『ハロー、アンハッピー』発売記念\n期間 》12/18(金)21:00〜12/24(木)23:59",
+          "sourceLine": "期間 》12/18(金)21:00〜12/24(木)23:59",
+          "sectionHeading": "『ハロー、アンハッピー』発売記念"
+        }
+      ],
+      "publicationDate": "2026-12-24",
+      "sourceTitle": "【Movie】\n♪ReoNa「SWEET HURT」\n（TVアニメ『ハッピーシュガーライフ』EDテーマ）\n\n📣期間限定公開は本日23:59まで\n═════════════════\n　　　　　   #ReoNa\n  ANIME & GAME SONG BEST ALBUM\n  『ハ…",
+      "sourceUrl": "https://x.com/ReoNaStaff/status/2136069381662945386",
+      "source": "ReoNaStaff X",
+      "contentStatus": "success",
+      "existingEventMatches": [],
+      "reviewStatus": "待人工確認",
+      "contentPreview": "【Movie】\n♪ReoNa「SWEET HURT」\n(TVアニメ『ハッピーシュガーライフ』EDテーマ)\n📣期間限定公開は本日23:59まで\n═════════════════\n#ReoNa\nANIME & GAME SONG BEST ALBUM\n『ハロー、アンハッピー』発売記念\n\\ ライブ映像 期間限定公開🎥 /\n═════════════════\nReoNa ONE-MAN Concert Tour \"unknown\"\nLive at PACIFICO YOKOHAMA Part.2\n🎥YouTubeにて期間限定公開!\nhttps://teapawt.org/t.co/Dm5dJQR9G6\n期間 》12/18(金)21:00〜12/24(木)23:59\n#ReoNa_BEST #ReoNaベスト\nVideo",
+      "links": [
+        {
+          "text": "Video",
+          "url": "https://teapawt.org/ReoNaStaff/status/2136069381662945386"
+        }
+      ]
+    },
+    {
+      "id": "suggest-4096a307b55b",
+      "title": "【#ReoNa_BEST #ReoNaベスト】\n📣本日23:59まで期間限定公開！\n═════════════════\n　　　　　　 #ReoNa\n ANIME & GAME SONG BEST ALBUM\n　『ハロー、アンハッピー』発売記念\n    ＼ ライブ映像 期間限定公開…",
+      "categorySuggestion": "音樂作品及發售",
+      "categoryBasis": "標題判斷",
+      "dateCandidates": [
+        {
+          "date": "2026-12-18",
+          "originalText": "12/18",
+          "yearInferred": true,
+          "yearCorrectedByExplicitDate": false,
+          "role": "音樂作品發售日",
+          "dateStatus": "已過期",
+          "context": "『ハロー、アンハッピー』発売記念\n期間 》12/18(金)21:00〜12/24(木)23:59",
+          "sourceLine": "期間 》12/18(金)21:00〜12/24(木)23:59",
+          "sectionHeading": "『ハロー、アンハッピー』発売記念"
+        },
+        {
+          "date": "2026-12-24",
+          "originalText": "12/24",
+          "yearInferred": true,
+          "yearCorrectedByExplicitDate": false,
+          "role": "音樂作品發售日",
+          "dateStatus": "已過期",
+          "context": "『ハロー、アンハッピー』発売記念\n期間 》12/18(金)21:00〜12/24(木)23:59",
+          "sourceLine": "期間 》12/18(金)21:00〜12/24(木)23:59",
+          "sectionHeading": "『ハロー、アンハッピー』発売記念"
+        }
+      ],
+      "publicationDate": "2026-12-24",
+      "sourceTitle": "【#ReoNa_BEST #ReoNaベスト】\n📣本日23:59まで期間限定公開！\n═════════════════\n　　　　　　 #ReoNa\n ANIME & GAME SONG BEST ALBUM\n　『ハロー、アンハッピー』発売記念\n    ＼ ライブ映像 期間限定公開…",
+      "sourceUrl": "https://x.com/ReoNaStaff/status/2136054292846961108",
+      "source": "ReoNaStaff X",
+      "contentStatus": "success",
+      "existingEventMatches": [],
+      "reviewStatus": "待人工確認",
+      "contentPreview": "【#ReoNa_BEST #ReoNaベスト】\n📣本日23:59まで期間限定公開!\n═════════════════\n#ReoNa\nANIME & GAME SONG BEST ALBUM\n『ハロー、アンハッピー』発売記念\n\\ ライブ映像 期間限定公開🎥 /\n═════════════════\nReoNa ONE-MAN Concert Tour \"unknown\"\nLive at PACIFICO YOKOHAMA Part.2\n🎥YouTubeにて期間限定公開!\nhttps://teapawt.org/t.co/Dm5dJQQBQy\n期間 》12/18(金)21:00〜12/24(木)23:59",
+      "links": []
+    },
+    {
+      "id": "suggest-67f1d357837b",
+      "title": "【お知らせ】\n2027/7/30（金）～ 8/1（日）ドイツ・マンハイムで開催される、ヨーロッパ最大級のアニメ・ポップカルチャーイベント「AnimagiC 2027」に #ReoNa の出演が決定！\n\n「SACRA MUSIC FES. × AnimagiC 2027」コンサート…",
+      "categorySuggestion": "演唱會及 Live",
+      "categoryBasis": "標題判斷",
+      "dateCandidates": [
+        {
+          "date": "2026-08-01",
+          "originalText": "8/1",
+          "yearInferred": true,
+          "yearCorrectedByExplicitDate": false,
+          "role": "活動日期",
+          "dateStatus": "已過期",
+          "context": "【お知らせ】\n2027/7/30(金)~ 8/1(日)ドイツ・マンハイムで開催される、ヨーロッパ最大級のアニメ・ポップカルチャーイベント「AnimagiC 2027」に #ReoNa の出演が決定!",
+          "sourceLine": "2027/7/30(金)~ 8/1(日)ドイツ・マンハイムで開催される、ヨーロッパ最大級のアニメ・ポップカルチャーイベント「AnimagiC 2027」に #ReoNa の出演が決定!",
+          "sectionHeading": "【お知らせ】"
+        },
+        {
+          "date": "2027-07-30",
+          "originalText": "2027/7/30",
+          "yearInferred": false,
+          "yearCorrectedByExplicitDate": false,
+          "role": "活動日期",
+          "dateStatus": "未來",
+          "context": "【お知らせ】\n2027/7/30(金)~ 8/1(日)ドイツ・マンハイムで開催される、ヨーロッパ最大級のアニメ・ポップカルチャーイベント「AnimagiC 2027」に #ReoNa の出演が決定!",
+          "sourceLine": "2027/7/30(金)~ 8/1(日)ドイツ・マンハイムで開催される、ヨーロッパ最大級のアニメ・ポップカルチャーイベント「AnimagiC 2027」に #ReoNa の出演が決定!",
+          "sectionHeading": "【お知らせ】"
+        }
+      ],
+      "publicationDate": "2026-12-24",
+      "sourceTitle": "【お知らせ】\n2027/7/30（金）～ 8/1（日）ドイツ・マンハイムで開催される、ヨーロッパ最大級のアニメ・ポップカルチャーイベント「AnimagiC 2027」に #ReoNa の出演が決定！\n\n「SACRA MUSIC FES. × AnimagiC 2027」コンサート…",
+      "sourceUrl": "https://x.com/ReoNaStaff/status/2136039499654455726",
+      "source": "ReoNaStaff X",
+      "contentStatus": "success",
+      "existingEventMatches": [],
+      "reviewStatus": "待人工確認",
+      "contentPreview": "【お知らせ】\n2027/7/30(金)~ 8/1(日)ドイツ・マンハイムで開催される、ヨーロッパ最大級のアニメ・ポップカルチャーイベント「AnimagiC 2027」に #ReoNa の出演が決定!\n「SACRA MUSIC FES. × AnimagiC 2027」コンサートと\nReoNaソロコンサートに出演予定です!\n▼詳細はこちら\nhttps://teapawt.org/t.co/XthS3YG0Fc\n@AnimagiC_de\n#AnimagiC2027 #SACRAMUSIC",
+      "links": []
+    },
+    {
+      "id": "suggest-ae0965c3d085",
+      "title": "【 #ふあんくらぶ 】\n#ReoNa オフィシャルFC「ふあんくらぶ」 にて、\n期間限定クリスマスコンテンツを公開🎄\n\nReoNa からクリスマスボイスメッセージが届いています！\nふあんくらぶだけの特別なクリスマス、ぜひお受け取りください！\n\nhttps://t.co/qh9tb…",
+      "categorySuggestion": "粉絲俱樂部活動",
+      "categoryBasis": "標題判斷",
+      "dateCandidates": [],
+      "publicationDate": "2026-12-24",
+      "sourceTitle": "【 #ふあんくらぶ 】\n#ReoNa オフィシャルFC「ふあんくらぶ」 にて、\n期間限定クリスマスコンテンツを公開🎄\n\nReoNa からクリスマスボイスメッセージが届いています！\nふあんくらぶだけの特別なクリスマス、ぜひお受け取りください！\n\nhttps://t.co/qh9tb…",
+      "sourceUrl": "https://x.com/ReoNaStaff/status/2135933499534369085",
+      "source": "ReoNaStaff X",
+      "contentStatus": "success",
+      "existingEventMatches": [],
+      "reviewStatus": "待人工確認",
+      "contentPreview": "【 #ふあんくらぶ 】\n#ReoNa オフィシャルFC「ふあんくらぶ」 にて、\n期間限定クリスマスコンテンツを公開🎄\nReoNa からクリスマスボイスメッセージが届いています!\nふあんくらぶだけの特別なクリスマス、ぜひお受け取りください!\nhttps://teapawt.org/t.co/qh9tbs9qXH",
+      "links": []
+    },
+    {
+      "id": "suggest-a213b3c5fced",
+      "title": "【 #ふあんくらぶ 】\n📢クリスマスプレゼント企画の応募締切は本日23:59まで！\n\n.˚‧🎄┈┈┈┈*:🔔:*┈┈┈┈☃️·˚.\n#ReoNa オフィシャルFC「ふあんくらぶ」会員限定生配信\nベストアルバム発売記念\nアンハッピークリスマスふあんパーティー2026\n.˚‧🎄┈┈┈…",
+      "categorySuggestion": "粉絲俱樂部活動",
+      "categoryBasis": "標題判斷",
+      "dateCandidates": [
+        {
+          "date": "2026-12-23",
+          "originalText": "12/23",
+          "yearInferred": true,
+          "yearCorrectedByExplicitDate": false,
+          "role": "報名或預約期間",
+          "dateStatus": "已過期",
+          "context": "クリスマスプレゼント企画の応募は\n本日12/23(水)23:59までです!",
+          "sourceLine": "本日12/23(水)23:59までです!",
+          "sectionHeading": "クリスマスプレゼント企画の応募は"
+        }
+      ],
+      "publicationDate": "2026-12-23",
+      "sourceTitle": "【 #ふあんくらぶ 】\n📢クリスマスプレゼント企画の応募締切は本日23:59まで！\n\n.˚‧🎄┈┈┈┈*:🔔:*┈┈┈┈☃️·˚.\n#ReoNa オフィシャルFC「ふあんくらぶ」会員限定生配信\nベストアルバム発売記念\nアンハッピークリスマスふあんパーティー2026\n.˚‧🎄┈┈┈…",
+      "sourceUrl": "https://x.com/ReoNaStaff/status/2135691901701427406",
+      "source": "ReoNaStaff X",
+      "contentStatus": "success",
+      "existingEventMatches": [],
+      "reviewStatus": "待人工確認",
+      "contentPreview": "【 #ふあんくらぶ 】\n📢クリスマスプレゼント企画の応募締切は本日23:59まで!\n. ̊‧🎄┈┈┈┈*:🔔:*┈┈┈┈☃️· ̊.\n#ReoNa オフィシャルFC「ふあんくらぶ」会員限定生配信\nベストアルバム発売記念\nアンハッピークリスマスふあんパーティー2026\n. ̊‧🎄┈┈┈┈*:🔔:*┈┈┈┈☃️· ̊.\nクリスマスプレゼント企画の応募は\n本日12/23(水)23:59までです!\nキーワードと必要事項記入の上ご応募ください!\n※キーワードをSNSで拡散する行為はお控えください\nhttps://teapawt.org/t.co/wzvJASc0Na\n#ふあんなまはいしん",
+      "links": []
+    },
+    {
+      "id": "suggest-860b23927a9c",
+      "title": "【お知らせ】\n「ReoNa ANIME & GAME スーパーベストコンサート “ハロー、アンハッピー” at ぴあアリーナMM」開催記念グッズ販売！\n〜＊〜〜〜〜〜〜〜〜〜〜\nハロー、アンハッピー記念\n“Hello, UnHAPPY”\nシルバー925ネックレス\n（シリアルナンバ…",
+      "categorySuggestion": "周邊商品及特典",
+      "categoryBasis": "標題判斷",
+      "dateCandidates": [
+        {
+          "date": "2027-01-04",
+          "originalText": "2027/1/4",
+          "yearInferred": false,
+          "yearCorrectedByExplicitDate": false,
+          "role": "報名或預約期間",
+          "dateStatus": "未來",
+          "context": "▼受付期間\n〜 2027/1/4(日)23:59",
+          "sourceLine": "〜 2027/1/4(日)23:59",
+          "sectionHeading": "▼受付期間"
+        }
+      ],
+      "publicationDate": "2026-12-23",
+      "sourceTitle": "【お知らせ】\n「ReoNa ANIME & GAME スーパーベストコンサート “ハロー、アンハッピー” at ぴあアリーナMM」開催記念グッズ販売！\n〜＊〜〜〜〜〜〜〜〜〜〜\nハロー、アンハッピー記念\n“Hello, UnHAPPY”\nシルバー925ネックレス\n（シリアルナンバ…",
+      "sourceUrl": "https://x.com/ReoNaStaff/status/2135676801229988016",
+      "source": "ReoNaStaff X",
+      "contentStatus": "success",
+      "existingEventMatches": [],
+      "reviewStatus": "待人工確認",
+      "contentPreview": "【お知らせ】\n「ReoNa ANIME & GAME スーパーベストコンサート “ハロー、アンハッピー” at ぴあアリーナMM」開催記念グッズ販売!\n〜*〜〜〜〜〜〜〜〜〜〜\nハロー、アンハッピー記念\n“Hello, UnHAPPY”\nシルバー925ネックレス\n(シリアルナンバー入り)\n〜〜〜〜〜〜〜〜〜〜〜*〜\n数量限定での販売となり、\nReoNaオフィシャルFC「ふあんくらぶ」にて注文受付中!\nぜひチェックしてください!\n▼受付はこちら\nhttps://teapawt.org/t.co/l0M458d6iW\n▼受付期間\n〜 2027/1/4(日)23:59\n▼詳細はこちら\nhttps://teapawt.org/t.co/nQB4UQJ8Ls\n#ReoNa\n#ReoNa_ぴあアリ",
+      "links": []
     }
   ],
   "note": "本檔案僅供活動候選資料分析及人工確認。日期用途會依日期所在行、段落標題及相鄰上下文判斷。段落標題用途會持續沿用，直到遇到下一個標題。延期或振替公告會優先將非通知期限日期判定為活動日期。同一公告中相同日期及相同用途只保留一筆；同一天不同用途會分別保留。無年份日期若同公告存在唯一相同月日的明確年份，會優先使用該年份。日期狀態區分已過期、今天及未來。本程式不會修改 events.json。"
