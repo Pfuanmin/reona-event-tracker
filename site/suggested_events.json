@@ -1,35 +1,36 @@
 {
-  "generatedAt": "2026-12-30T05:43:51.250858+00:00",
+  "generatedAt": "2026-12-31T05:45:35.870005+00:00",
   "sourceFile": "site/discovered.json",
   "existingEventCount": 5,
   "announcementCount": 30,
   "candidateCount": 30,
   "categoryStatistics": {
-    "音樂作品及發售": 10,
+    "音樂作品及發售": 9,
     "周邊商品及特典": 2,
     "公開活動及合作演出": 2,
-    "未分類": 7,
+    "未分類": 8,
     "線上直播及配信": 1,
     "演唱會及 Live": 6,
     "粉絲俱樂部活動": 2
   },
   "dateRoleStatistics": {
-    "用途待確認": 24,
-    "音樂作品發售日": 16,
+    "用途待確認": 26,
+    "音樂作品發售日": 12,
     "報名或預約期間": 12,
-    "影片或節目公開日": 2,
+    "影片或節目公開日": 3,
     "活動日期": 12,
     "通知或聯絡期限": 1,
     "特典或販售日期": 1
   },
   "dateStatusStatistics": {
-    "已過期": 34,
-    "未來": 34
+    "已過期": 30,
+    "未來": 35,
+    "今天": 2
   },
   "dateYearStatistics": {
-    "explicitYear": 45,
-    "inferredYear": 23,
-    "correctedByExplicitDate": 3
+    "explicitYear": 47,
+    "inferredYear": 20,
+    "correctedByExplicitDate": 4
   },
   "candidates": [
     {
@@ -633,6 +634,73 @@
           "url": "https://www.rext.jp/contact"
         }
       ]
+    },
+    {
+      "id": "suggest-1242d66fe78a",
+      "title": "【ラジオ】\n2027/1/6（水）20:00〜23:00 NACK5 「FAV FOUR」 にて\nReoNa ANIME &amp; GAME SONG BEST ALBUM\n「ハロー、アンハッピー -赤-」収録「ALIEN！」のラジオ初O.A解禁が決定！\n\nぜひチェックしてくだ…",
+      "categorySuggestion": "未分類",
+      "categoryBasis": "無法判斷",
+      "dateCandidates": [
+        {
+          "date": "2027-01-06",
+          "originalText": "2027/1/6",
+          "yearInferred": false,
+          "yearCorrectedByExplicitDate": false,
+          "role": "用途待確認",
+          "dateStatus": "未來",
+          "context": "【ラジオ】\n2027/1/6(水)20:00〜23:00 NACK5 「FAV FOUR」 にて",
+          "sourceLine": "2027/1/6(水)20:00〜23:00 NACK5 「FAV FOUR」 にて",
+          "sectionHeading": "【ラジオ】"
+        }
+      ],
+      "publicationDate": "2026-12-30",
+      "sourceTitle": "【ラジオ】\n2027/1/6（水）20:00〜23:00 NACK5 「FAV FOUR」 にて\nReoNa ANIME &amp; GAME SONG BEST ALBUM\n「ハロー、アンハッピー -赤-」収録「ALIEN！」のラジオ初O.A解禁が決定！\n\nぜひチェックしてくだ…",
+      "sourceUrl": "https://x.com/ReoNaStaff/status/2138228606006370655",
+      "source": "ReoNaStaff X",
+      "contentStatus": "success",
+      "existingEventMatches": [],
+      "reviewStatus": "待人工確認",
+      "contentPreview": "【ラジオ】\n2027/1/6(水)20:00〜23:00 NACK5 「FAV FOUR」 にて\nReoNa ANIME & GAME SONG BEST ALBUM\n「ハロー、アンハッピー -赤-」収録「ALIEN!」のラジオ初O.A解禁が決定!\nぜひチェックしてください!\nhttps://teapawt.org/t.co/MMkSYvmr0n\n#fav795\n#nack5\n#ReoNa\n#ReoNa_ALIEN\n#ReoNa_BEST #ReoNaベスト",
+      "links": []
+    },
+    {
+      "id": "suggest-399274a54db0",
+      "title": "【TV】\n明日12/31（木）22:00〜『TYPE-MOON Project 大晦日TVスペシャル2026』 に #ReoNa が出演します！\nスペシャルパフォーマンス映像をお届け！\nぜひチェックしてください！\n\n▼放送日時\n2026/12/31（木）22:00～\n▼放送局\nT…",
+      "categorySuggestion": "未分類",
+      "categoryBasis": "無法判斷",
+      "dateCandidates": [
+        {
+          "date": "2026-12-31",
+          "originalText": "2026/12/31",
+          "yearInferred": false,
+          "yearCorrectedByExplicitDate": false,
+          "role": "影片或節目公開日",
+          "dateStatus": "今天",
+          "context": "▼放送日時\n2026/12/31(木)22:00~",
+          "sourceLine": "2026/12/31(木)22:00~",
+          "sectionHeading": "▼放送日時"
+        },
+        {
+          "date": "2026-12-31",
+          "originalText": "12/31",
+          "yearInferred": true,
+          "yearCorrectedByExplicitDate": true,
+          "role": "用途待確認",
+          "dateStatus": "今天",
+          "context": "【TV】\n明日12/31(木)22:00〜『TYPE-MOON Project 大晦日TVスペシャル2026』 に #ReoNa が出演します!",
+          "sourceLine": "明日12/31(木)22:00〜『TYPE-MOON Project 大晦日TVスペシャル2026』 に #ReoNa が出演します!",
+          "sectionHeading": "【TV】"
+        }
+      ],
+      "publicationDate": "2026-12-30",
+      "sourceTitle": "【TV】\n明日12/31（木）22:00〜『TYPE-MOON Project 大晦日TVスペシャル2026』 に #ReoNa が出演します！\nスペシャルパフォーマンス映像をお届け！\nぜひチェックしてください！\n\n▼放送日時\n2026/12/31（木）22:00～\n▼放送局\nT…",
+      "sourceUrl": "https://x.com/ReoNaStaff/status/2138198413174825267",
+      "source": "ReoNaStaff X",
+      "contentStatus": "success",
+      "existingEventMatches": [],
+      "reviewStatus": "待人工確認",
+      "contentPreview": "【TV】\n明日12/31(木)22:00〜『TYPE-MOON Project 大晦日TVスペシャル2026』 に #ReoNa が出演します!\nスペシャルパフォーマンス映像をお届け!\nぜひチェックしてください!\n▼放送日時\n2026/12/31(木)22:00~\n▼放送局\nTOKYO MX・BS11・群馬テレビ・とちぎテレビ\n▼配信\nニコニコ生放送・ABEMA\n※配信は放送終了後、1週間のアーカイブ配信あり\n▼詳細はこちら\nhttps://teapawt.org/t.co/X8HmT0BpIy\n#TM大晦日TVSP\n#月姫",
+      "links": []
     },
     {
       "id": "suggest-04dfe170d646",
@@ -1341,89 +1409,6 @@
       "existingEventMatches": [],
       "reviewStatus": "待人工確認",
       "contentPreview": "【 #ふあんくらぶ 】\nMerry Christmas✩ ̊。\n#ReoNa オフィシャルFC「ふあんくらぶ」 にて、\n期間限定クリスマスコンテンツを公開中🎄\nReoNa からのクリスマスボイスメッセージが届いています!\n公開は本日23:59まで!\nふあんくらぶだけの特別なクリスマス、ぜひお受け取りください!\nhttps://teapawt.org/t.co/l2kyxDSsPn",
-      "links": []
-    },
-    {
-      "id": "suggest-c259b49c9ccf",
-      "title": "【Movie】\n♪ReoNa「SWEET HURT」\n（TVアニメ『ハッピーシュガーライフ』EDテーマ）\n\n📣期間限定公開は本日23:59まで\n═════════════════\n　　　　　   #ReoNa\n  ANIME & GAME SONG BEST ALBUM\n  『ハ…",
-      "categorySuggestion": "未分類",
-      "categoryBasis": "無法判斷",
-      "dateCandidates": [
-        {
-          "date": "2026-12-18",
-          "originalText": "12/18",
-          "yearInferred": true,
-          "yearCorrectedByExplicitDate": false,
-          "role": "音樂作品發售日",
-          "dateStatus": "已過期",
-          "context": "『ハロー、アンハッピー』発売記念\n期間 》12/18(金)21:00〜12/24(木)23:59",
-          "sourceLine": "期間 》12/18(金)21:00〜12/24(木)23:59",
-          "sectionHeading": "『ハロー、アンハッピー』発売記念"
-        },
-        {
-          "date": "2026-12-24",
-          "originalText": "12/24",
-          "yearInferred": true,
-          "yearCorrectedByExplicitDate": false,
-          "role": "音樂作品發售日",
-          "dateStatus": "已過期",
-          "context": "『ハロー、アンハッピー』発売記念\n期間 》12/18(金)21:00〜12/24(木)23:59",
-          "sourceLine": "期間 》12/18(金)21:00〜12/24(木)23:59",
-          "sectionHeading": "『ハロー、アンハッピー』発売記念"
-        }
-      ],
-      "publicationDate": "2026-12-24",
-      "sourceTitle": "【Movie】\n♪ReoNa「SWEET HURT」\n（TVアニメ『ハッピーシュガーライフ』EDテーマ）\n\n📣期間限定公開は本日23:59まで\n═════════════════\n　　　　　   #ReoNa\n  ANIME & GAME SONG BEST ALBUM\n  『ハ…",
-      "sourceUrl": "https://x.com/ReoNaStaff/status/2136069381662945386",
-      "source": "ReoNaStaff X",
-      "contentStatus": "success",
-      "existingEventMatches": [],
-      "reviewStatus": "待人工確認",
-      "contentPreview": "【Movie】\n♪ReoNa「SWEET HURT」\n(TVアニメ『ハッピーシュガーライフ』EDテーマ)\n📣期間限定公開は本日23:59まで\n═════════════════\n#ReoNa\nANIME & GAME SONG BEST ALBUM\n『ハロー、アンハッピー』発売記念\n\\ ライブ映像 期間限定公開🎥 /\n═════════════════\nReoNa ONE-MAN Concert Tour \"unknown\"\nLive at PACIFICO YOKOHAMA Part.2\n🎥YouTubeにて期間限定公開!\nhttps://teapawt.org/t.co/Dm5dJQR9G6\n期間 》12/18(金)21:00〜12/24(木)23:59\n#ReoNa_BEST #ReoNaベスト\nVideo",
-      "links": [
-        {
-          "text": "Video",
-          "url": "https://teapawt.org/ReoNaStaff/status/2136069381662945386"
-        }
-      ]
-    },
-    {
-      "id": "suggest-4096a307b55b",
-      "title": "【#ReoNa_BEST #ReoNaベスト】\n📣本日23:59まで期間限定公開！\n═════════════════\n　　　　　　 #ReoNa\n ANIME & GAME SONG BEST ALBUM\n　『ハロー、アンハッピー』発売記念\n    ＼ ライブ映像 期間限定公開…",
-      "categorySuggestion": "音樂作品及發售",
-      "categoryBasis": "標題判斷",
-      "dateCandidates": [
-        {
-          "date": "2026-12-18",
-          "originalText": "12/18",
-          "yearInferred": true,
-          "yearCorrectedByExplicitDate": false,
-          "role": "音樂作品發售日",
-          "dateStatus": "已過期",
-          "context": "『ハロー、アンハッピー』発売記念\n期間 》12/18(金)21:00〜12/24(木)23:59",
-          "sourceLine": "期間 》12/18(金)21:00〜12/24(木)23:59",
-          "sectionHeading": "『ハロー、アンハッピー』発売記念"
-        },
-        {
-          "date": "2026-12-24",
-          "originalText": "12/24",
-          "yearInferred": true,
-          "yearCorrectedByExplicitDate": false,
-          "role": "音樂作品發售日",
-          "dateStatus": "已過期",
-          "context": "『ハロー、アンハッピー』発売記念\n期間 》12/18(金)21:00〜12/24(木)23:59",
-          "sourceLine": "期間 》12/18(金)21:00〜12/24(木)23:59",
-          "sectionHeading": "『ハロー、アンハッピー』発売記念"
-        }
-      ],
-      "publicationDate": "2026-12-24",
-      "sourceTitle": "【#ReoNa_BEST #ReoNaベスト】\n📣本日23:59まで期間限定公開！\n═════════════════\n　　　　　　 #ReoNa\n ANIME & GAME SONG BEST ALBUM\n　『ハロー、アンハッピー』発売記念\n    ＼ ライブ映像 期間限定公開…",
-      "sourceUrl": "https://x.com/ReoNaStaff/status/2136054292846961108",
-      "source": "ReoNaStaff X",
-      "contentStatus": "success",
-      "existingEventMatches": [],
-      "reviewStatus": "待人工確認",
-      "contentPreview": "【#ReoNa_BEST #ReoNaベスト】\n📣本日23:59まで期間限定公開!\n═════════════════\n#ReoNa\nANIME & GAME SONG BEST ALBUM\n『ハロー、アンハッピー』発売記念\n\\ ライブ映像 期間限定公開🎥 /\n═════════════════\nReoNa ONE-MAN Concert Tour \"unknown\"\nLive at PACIFICO YOKOHAMA Part.2\n🎥YouTubeにて期間限定公開!\nhttps://teapawt.org/t.co/Dm5dJQQBQy\n期間 》12/18(金)21:00〜12/24(木)23:59",
       "links": []
     }
   ],
